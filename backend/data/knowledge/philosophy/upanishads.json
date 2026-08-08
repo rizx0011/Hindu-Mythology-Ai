@@ -1,0 +1,86 @@
+{
+  "category": "philosophy",
+  "subcategory": "upanishads",
+  "entries": [
+    {
+      "id": "uph_001",
+      "title": "Upanishads — Overview",
+      "type": "scripture",
+      "tags": ["upanishads", "vedanta", "brahman", "atman", "philosophy", "knowledge", "108 upanishads"],
+      "content": "The Upanishads are the philosophical texts forming the basis of Hindu philosophy, particularly Vedanta. The word 'Upanishad' means 'sitting near a teacher' (upa = near, ni = down, shad = sit). There are 108 Upanishads, of which 12-13 are considered the principal (mukhya) Upanishads. They explore the nature of Brahman (ultimate reality), Atman (individual soul), and their relationship (which led to Advaita, Dvaita, and Vishishtadvaita schools). The four Mahavakyas (great sayings) are the essence of Upanishadic wisdom: 'Prajnanam Brahma' (Consciousness is Brahman), 'Aham Brahmasmi' (I am Brahman), 'Tat Tvam Asi' (Thou art That), 'Ayam Atma Brahma' (This Self is Brahman).",
+      "crossRefs": ["uph_002", "phi_002"]
+    },
+    {
+      "id": "uph_002",
+      "title": "Brihadaranyaka Upanishad",
+      "type": "scripture",
+      "tags": ["brihadaranyaka", "yajnavalkya", "largest upanishad", "gargi", "maitreyi", "tat tvam asi"],
+      "content": "The Brihadaranyaka Upanishad is the largest and one of the most ancient of the principal Upanishads. It is part of the Shukla Yajurveda. Key content: The dialogues of Sage Yajnavalkya — considered the greatest philosopher of the Upanishadic age. His wife Maitreyi asks about immortality and he teaches the nature of Atman. He answers 300+ questions in the court of King Janaka. His famous dialogue with Gargi (a woman philosopher) who pressed him with the question 'What is Brahman woven upon?' He teaches: Brahman is pure consciousness, beyond description, the ground of all reality.",
+      "crossRefs": ["uph_001", "phi_002"]
+    },
+    {
+      "id": "uph_003",
+      "title": "Chandogya Upanishad",
+      "type": "scripture",
+      "tags": ["chandogya", "tat tvam asi", "shvetaketu", "uddalaka", "om", "samaveda"],
+      "content": "The Chandogya Upanishad is one of the largest and most important Upanishads, belonging to the Samaveda. Key teachings: The dialogue between Uddalaka Aruni and his son Shvetaketu. Uddalaka teaches the nature of Brahman through 9 parables, including placing salt in water (dissolves but is present everywhere). The climactic statement: 'Tat Tvam Asi' (That Thou Art) — you, Shvetaketu, are identical with the universal Brahman. The story of Nachiketa and Yama (also in Katha Upanishad). The glory of 'Om' as the sound of Brahman.",
+      "crossRefs": ["uph_001", "phi_002"]
+    },
+    {
+      "id": "uph_004",
+      "title": "Katha Upanishad",
+      "type": "scripture",
+      "tags": ["katha upanishad", "nachiketa", "yama", "death", "soul", "immortality"],
+      "content": "The Katha Upanishad tells the story of Nachiketa, a young boy who was sent to the house of Yama (the god of death) by his angry father. Yama was not home for 3 days. When he returned, he offered Nachiketa 3 boons for the discourtesy of making him wait. Nachiketa asked his third boon: the secret of death and what happens after. Yama tried to dissuade him with wealth, beautiful women, and kingdoms. But Nachiketa insisted. Yama then revealed the Atma-Vidya (Self-Knowledge): the Atman is never born, never dies; it is immortal, indestructible, and beyond the reach of weapons, fire, water, or wind.",
+      "crossRefs": ["uph_001", "gita_005"]
+    },
+    {
+      "id": "uph_005",
+      "title": "Mandukya Upanishad — Four States of Consciousness",
+      "type": "scripture",
+      "tags": ["mandukya", "four states", "waking", "dreaming", "deep sleep", "turiya", "om", "AUM"],
+      "content": "The Mandukya Upanishad is the shortest of the principal Upanishads (12 verses) but is considered the most profound. It analyzes consciousness through the sacred syllable AUM (Om). The four states of consciousness: 1. Jagrat (Waking State) — 'A' of AUM, gross body, ordinary experience. 2. Svapna (Dreaming State) — 'U' of AUM, subtle body, dream experience. 3. Sushupti (Deep Sleep) — 'M' of AUM, causal body, formless bliss. 4. Turiya (The Fourth) — the silence beyond AUM, pure consciousness, unchanging witness of all three states — this is Brahman itself. Adi Shankaracharya wrote the famous Mandukya Karika commentary on this Upanishad.",
+      "crossRefs": ["uph_001"]
+    },
+    {
+      "id": "uph_006",
+      "title": "Isha Upanishad",
+      "type": "scripture",
+      "tags": ["isha upanishad", "shortest", "isavasyam", "shukla yajurveda", "all is god"],
+      "content": "The Isha Upanishad is one of the shortest principal Upanishads (18 verses) and contains the most profound ethical and spiritual teaching. Its opening verse: 'Isavasyam idam sarvam' — 'All this (universe) is pervaded by God (Isha).' Key teaching: renounce the ego's claim on objects; enjoy life while offering everything to the Divine. Do your duties without attachment. There is no contradiction between the spiritual and the worldly — everything is sacred. Mahatma Gandhi called this Upanishad the most important scripture.",
+      "crossRefs": ["uph_001"]
+    },
+    {
+      "id": "uph_007",
+      "title": "Mundaka Upanishad",
+      "type": "scripture",
+      "tags": ["mundaka", "para vidya", "apara vidya", "higher knowledge", "lower knowledge", "Atharvaveda"],
+      "content": "The Mundaka Upanishad (from the Atharvaveda) contains the famous distinction between Para Vidya (higher knowledge — knowledge of Brahman, leading to liberation) and Apara Vidya (lower knowledge — all worldly sciences, Vedas, grammar, astrology, etc., which help in life but not liberation). It contains the beautiful metaphor of two birds sitting on the same tree: one eats the fruits (the individual soul experiencing pleasures and pains) while the other just watches without eating (the Supreme Soul/Brahman). This is one of the most cited metaphors in Vedantic philosophy.",
+      "crossRefs": ["uph_001", "phi_002"]
+    },
+    {
+      "id": "uph_008",
+      "title": "Taittiriya Upanishad — Five Sheaths",
+      "type": "scripture",
+      "tags": ["taittiriya", "pancha kosha", "five sheaths", "ananda", "brahman", "anandavalli"],
+      "content": "The Taittiriya Upanishad (Krishna Yajurveda) contains the famous teaching of the Pancha Koshas (five sheaths/layers of being): 1. Annamaya Kosha (food body — physical body), 2. Pranamaya Kosha (vital energy body — breath), 3. Manomaya Kosha (mental body — thoughts, emotions), 4. Vijnanamaya Kosha (intellectual body — discrimination, wisdom), 5. Anandamaya Kosha (bliss body — deep joy beyond thought). Beyond all these sheaths is pure Brahman — the true Self. This framework is fundamental to Yoga and Vedanta therapy. The famous statement 'Aham Brahmasmi' (I am Brahman) comes from this Upanishad.",
+      "crossRefs": ["uph_001", "phi_002"]
+    },
+    {
+      "id": "uph_009",
+      "title": "Shvetashvatara Upanishad",
+      "type": "scripture",
+      "tags": ["shvetashvatara", "shiva", "shaivism", "savishesa brahman", "personal god"],
+      "content": "The Shvetashvatara Upanishad is unique among principal Upanishads as it promotes a personal God (Ishvara) — identified as Rudra/Shiva — rather than an impersonal Brahman. It bridges the Upanishadic tradition with Shaivism and bhakti. It teaches that through devotion, knowledge, and yoga, one can realize the Supreme Shiva who is both the creator of the universe and the inner dweller of all beings. It contains the definition: 'God is both the universe's creator and the inner controller of the individual soul.' This Upanishad influenced the Shaiva Siddhanta philosophical school.",
+      "crossRefs": ["uph_001", "god_003"]
+    },
+    {
+      "id": "uph_010",
+      "title": "Adi Shankaracharya — Advaita Vedanta",
+      "type": "philosophy",
+      "tags": ["shankaracharya", "advaita", "non-dual", "maya", "brahman only", "smartism", "vedanta"],
+      "content": "Adi Shankaracharya (788–820 CE) was the greatest philosopher of Advaita Vedanta. He taught that Brahman (Ultimate Reality) alone exists — the universe is Maya (illusion/superimposition). The individual Atman is not different from Brahman. Ignorance (Avidya) creates the false sense of separation. Liberation (Moksha) is realizing the identity of Atman with Brahman. He traveled across India, debating and establishing the Smarta tradition. He founded four Mathas (monasteries): Sringeri (South), Dwaraka (West), Badrinath (North), Puri (East). He wrote commentaries on the Upanishads, Bhagavad Gita, Brahma Sutras, and composed devotional hymns.",
+      "crossRefs": ["uph_001", "phi_002"]
+    }
+  ]
+}

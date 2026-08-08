@@ -1,0 +1,227 @@
+{
+  "category": "epics",
+  "subcategory": "ramayana",
+  "entries": [
+    {
+      "id": "ram_001",
+      "title": "Ramayana",
+      "type": "scripture",
+      "tags": ["ramayana", "valmiki", "epic", "itihasa", "rama", "sita", "hanuman", "ravana"],
+      "content": "The Ramayana is one of the two great Sanskrit epics of ancient India (the other being the Mahabharata). It was composed by Maharishi Valmiki (the Adi Kavi — first poet) and contains approximately 24,000 shlokas in 7 Kandas (books). It narrates the life of Shri Rama, the 7th Avatar of Vishnu, from his birth in Ayodhya to his final departure from the world. The story centers on the abduction of Sita by the demon king Ravana and her rescue by Rama with the help of Hanuman and the Vanara army. The Ramayana teaches the ideals of dharma, loyalty, devotion, and righteousness.",
+      "crossRefs": ["ram_002", "ram_010", "ava_007"]
+    },
+    {
+      "id": "ram_002",
+      "title": "Seven Kandas of Ramayana",
+      "type": "reference",
+      "tags": ["kandas", "ramayana books", "bala kanda", "ayodhya kanda", "aranya kanda", "kishkindha kanda", "sundara kanda", "yuddha kanda", "uttara kanda"],
+      "content": "The Ramayana is divided into 7 Kandas (books): 1. Bala Kanda — Birth and childhood of Rama, his marriage to Sita. 2. Ayodhya Kanda — Rama's exile, Bharata's grief. 3. Aranya Kanda — Forest life, abduction of Sita by Ravana. 4. Kishkindha Kanda — Alliance with the Vanaras, Sugriva's story. 5. Sundara Kanda — Hanuman's heroic journey to Lanka, discovery of Sita. 6. Yuddha Kanda (Lanka Kanda) — War between Rama and Ravana, Ravana's defeat. 7. Uttara Kanda — Return to Ayodhya, Ram Rajya, Sita's exile, and Rama's return to Vaikuntha.",
+      "crossRefs": ["ram_001", "ram_003"]
+    },
+    {
+      "id": "ram_003",
+      "title": "Shri Rama",
+      "type": "character",
+      "tags": ["rama", "ram", "raghava", "dasharatha son", "avatar", "maryada purushottam", "ayodhya", "7th avatar"],
+      "content": "Shri Rama (also called Raghava, Raghuvir, Maryada Purushottam — the Perfect Man) was the 7th Avatar of Shri Vishnu. He was born in Ayodhya to King Dasharatha and Queen Kaushalya as the eldest of four sons. He is revered as the ideal son, ideal husband, ideal king, and ideal human being. He was trained by Sage Vishwamitra in divine weapons. He won Sita's hand by stringing the mighty Shiva Dhanush (Pinaka bow) in her swayamvara. He accepted 14 years of forest exile with grace to honor his father's promise to Kaikeyi. He defeated Ravana and returned to establish Ram Rajya (the golden age of righteous rule).",
+      "parents": "King Dasharatha (father), Kaushalya (mother)",
+      "spouse": "Sita (daughter of King Janaka)",
+      "children": "Lava and Kusha (twin sons, born in Valmiki's ashram)",
+      "teacher": "Sage Vishwamitra (divine weapons), Vasishtha (early education)",
+      "weapons": "Kodanda (bow), Brahmastra, various astras given by Vishwamitra",
+      "kingdom": "Ayodhya (Kosala Kingdom)",
+      "crossRefs": ["ram_004", "ram_006", "ava_007"]
+    },
+    {
+      "id": "ram_004",
+      "title": "Sita",
+      "type": "character",
+      "tags": ["sita", "janaki", "vaidehi", "mythili", "janaka daughter", "earth goddess"],
+      "content": "Sita (also called Janaki, Vaidehi, and Mythili) was the wife of Shri Rama and a central figure of the Ramayana. She was found as an infant by King Janaka while plowing a field — she emerged from the earth (she is considered a daughter of Bhumi Devi, the Earth Goddess). She was the princess of Mithila (Videha kingdom). She chose Rama as her husband after he strung the Shiva Dhanush. She accompanied Rama into his 14-year exile. In Lanka, she was held captive by Ravana in the Ashoka Vatika, but remained devoted to Rama. After Ravana's defeat, she proved her purity through the Agni Pariksha (fire test). She was later exiled by Rama due to public gossip. She gave birth to Lava and Kusha in Valmiki's ashram. At the end, she returned to the earth (Bhumi Devi).",
+      "parents": "Bhumi Devi (Earth Goddess, born from earth), King Janaka (adoptive father)",
+      "spouse": "Shri Rama",
+      "children": "Lava and Kusha (twin sons)",
+      "crossRefs": ["ram_003", "ram_007"]
+    },
+    {
+      "id": "ram_005",
+      "title": "Hanuman",
+      "type": "character",
+      "tags": ["hanuman", "maruti", "anjaneya", "pavanaputra", "chiranjeevi", "devotee", "vanara", "rama bhakta"],
+      "content": "Hanuman (also called Maruti, Anjaneya, Pavanaputra, Bajarangbali) is one of the most beloved deities in Hinduism. He was born to Anjana and Kesari and is considered the son of Vayudeva (God of Wind). He is a Chiranjivi (immortal), a perfect devotee of Shri Rama, and a mighty warrior. His feats include flying across the ocean to Lanka to find Sita, burning Lanka's golden city, lifting the Dronagiri mountain carrying Sanjeevani herb to revive Lakshmana, and countless others. He is the living example of bhakti (devotion), strength, wisdom, and selfless service.",
+      "parents": "Anjana (mother), Kesari (father), Vayudeva (spiritual father)",
+      "spouse": "Traditionally described as a brahmachari (celibate)",
+      "teacher": "Surya Deva (the Sun God)",
+      "abilities": "Flight, immense strength, shapeshifting (small to enormous), Brahmacharya (celibacy power), vast knowledge of scriptures",
+      "crossRefs": ["ram_003", "ram_012"]
+    },
+    {
+      "id": "ram_006",
+      "title": "Ravana",
+      "type": "character",
+      "tags": ["ravana", "dashanan", "ten heads", "lanka", "demon king", "rakshasa", "shiva devotee", "brahmin"],
+      "content": "Ravana was the mighty demon king of Lanka, the primary antagonist of the Ramayana. He had 10 heads (Dashanan) and 20 arms. He was the grandson of Brahma (through Pulastya Rishi) and had done severe penance to receive boons of near-invincibility from Brahma and Shiva. He was also a great scholar of the Vedas, an expert musician (he played the Veena), and a devoted worshipper of Shri Shiva. He composed the Shiva Tandava Stotram. His arrogance (trying to lift Mount Kailash) led to Shiva crushing his arm under the mountain. His abduction of Sita led to his death at the hands of Shri Rama. His navel contained the nectar of immortality (amrita), which had to be depleted before he could be killed.",
+      "parents": "Vishrava (father, a Brahmin sage), Kaikesi (mother, a Rakshasi)",
+      "siblings": "Kumbhakarna, Vibhishana (brothers), Surpanakha (sister)",
+      "spouse": "Mandodari (chief queen)",
+      "children": "Indrajit (Meghanada) — his most powerful son",
+      "kingdom": "Lanka (Sri Lanka)",
+      "crossRefs": ["ram_003", "ram_009"]
+    },
+    {
+      "id": "ram_007",
+      "title": "Lakshmana",
+      "type": "character",
+      "tags": ["lakshmana", "lakshman", "rama brother", "shesha avatar", "sumitra son", "loyal brother"],
+      "content": "Lakshmana was the third son of King Dasharatha and Queen Sumitra. He is considered an avatar of Adi Shesha (the divine serpent on which Vishnu rests). He was completely devoted to Shri Rama and voluntarily accompanied him into exile for 14 years, leaving behind his wife Urmila. He cut off Surpanakha's nose, which triggered Ravana's abduction of Sita. He was severely wounded by Indrajit's Shakti weapon during the war, and was revived by the Sanjeevani herb brought by Hanuman. He killed Indrajit (Meghanada). His devotion to Rama is held as the perfect example of brotherly love and service.",
+      "parents": "King Dasharatha (father), Sumitra (mother)",
+      "spouse": "Urmila (daughter of King Janaka)",
+      "children": "Angada and Chandraketu",
+      "crossRefs": ["ram_003", "ram_006"]
+    },
+    {
+      "id": "ram_008",
+      "title": "Bharata and Shatrughna",
+      "type": "character",
+      "tags": ["bharata", "shatrughna", "dasharatha sons", "kaikeyi son", "sumitra son", "brothers"],
+      "content": "Bharata and Shatrughna were two of Dasharatha's four sons. Bharata was the son of Kaikeyi (Dasharatha's favorite queen) and Shatrughna was son of Sumitra. Bharata is celebrated as the ideal of devotion to duty — when his mother Kaikeyi's wish caused Rama's exile, Bharata was overcome with grief and refused to become king. He placed Rama's padukas (sandals) on the throne and ruled as regent for 14 years, waiting for Rama's return. Shatrughna was devoted to Bharata just as Lakshmana was devoted to Rama.",
+      "crossRefs": ["ram_003", "ram_011"]
+    },
+    {
+      "id": "ram_009",
+      "title": "Vibhishana",
+      "type": "character",
+      "tags": ["vibhishana", "ravana brother", "righteous demon", "lanka king", "chiranjeevi", "rama ally"],
+      "content": "Vibhishana was the younger brother of Ravana, but unlike his brother, he was virtuous and righteous. He repeatedly advised Ravana to return Sita to Rama and avoid war, but was ignored. When Ravana refused, Vibhishana left Lanka and surrendered to Shri Rama, who accepted him and made him king of Lanka. He revealed the secret of Ravana's immortality (amrita in the navel) to Rama, enabling Ravana's defeat. He is one of the seven Chiranjivi (immortals) in Hinduism. He is worshipped by devotees who believe in righteousness over family ties.",
+      "crossRefs": ["ram_006", "ram_003"]
+    },
+    {
+      "id": "ram_010",
+      "title": "Sundara Kanda",
+      "type": "reference",
+      "tags": ["sundara kanda", "hanuman", "lanka", "sita search", "beauty"],
+      "content": "The Sundara Kanda (Book of Beauty) is the 5th and most celebrated Kanda of the Ramayana, dedicated to Hanuman's heroic journey to Lanka. It describes how Hanuman leapt across the ocean to Lanka, found Sita in Ashoka Vatika (though she was a prisoner), delivered Rama's message to her, received Sita's message (Choodamani — a hair jewel) for Rama, set Lanka on fire (Lanka Dahan), and returned to bring the news. The Sundara Kanda is considered the most auspicious part of the Ramayana. Reciting it is believed to remove all obstacles and bring Hanuman's blessings.",
+      "crossRefs": ["ram_005", "ram_004"]
+    },
+    {
+      "id": "ram_011",
+      "title": "Kaikeyi and the 14-Year Exile",
+      "type": "event",
+      "tags": ["kaikeyi", "exile", "dasharatha", "two boons", "manthara", "14 years"],
+      "content": "Kaikeyi was King Dasharatha's favorite wife and the mother of Bharata. She had saved Dasharatha's life in battle, and he had granted her two boons in gratitude. Persuaded by her wicked maidservant Manthara, Kaikeyi used those boons: (1) to crown Bharata as king instead of Rama, and (2) to send Rama into forest exile for 14 years. Dasharatha, bound by his word, was heartbroken but complied. Rama accepted the exile without complaint to honor his father's word. The grief-stricken Dasharatha died shortly after Rama's departure. Kaikeyi later deeply regretted her actions.",
+      "crossRefs": ["ram_003", "ram_008"]
+    },
+    {
+      "id": "ram_012",
+      "title": "Lanka Dahan — Burning of Lanka",
+      "type": "event",
+      "tags": ["lanka dahan", "hanuman", "fire", "lanka", "ravana palace"],
+      "content": "After Hanuman found Sita in Lanka, he was captured and brought before Ravana. Ravana ordered Hanuman's tail to be set on fire. However, Hanuman (having the power to control his size) shrunk himself and slipped free from the bonds, then used his burning tail to set fire to Lanka's golden city. He leapt from building to building, burning the city — the Lanka Dahan. He then doused his tail in the ocean and returned to the Ashoka Vatika to reassure Sita that her tail was saved from the fire, then flew back to Rama with news.",
+      "crossRefs": ["ram_005", "ram_006"]
+    },
+    {
+      "id": "ram_013",
+      "title": "Sugriva and the Vanara Kingdom",
+      "type": "character",
+      "tags": ["sugriva", "vali", "kishkindha", "vanara", "monkey king", "alliance with rama"],
+      "content": "Sugriva was the king of the Vanaras (monkey people) of Kishkindha. He was the son of the Sun God (Surya). His brother Vali had exiled him unjustly after a misunderstanding. Sugriva formed an alliance with Rama — Rama killed Vali (who had many boons of invincibility in direct combat), and Sugriva provided his entire Vanara army to help rescue Sita. Sugriva's generals — Hanuman, Angada, Jambavan, Nila, Nala — played crucial roles in building the Ram Setu (bridge to Lanka) and the war.",
+      "crossRefs": ["ram_003", "ram_005"]
+    },
+    {
+      "id": "ram_014",
+      "title": "Ram Setu — Bridge to Lanka",
+      "type": "event",
+      "tags": ["ram setu", "bridge", "vanara army", "nala", "nila", "ocean crossing", "setu bandham"],
+      "content": "Ram Setu (also called Adam's Bridge) was the miraculous bridge built across the ocean from the southern tip of India to Lanka. The Vanara (monkey) army, led by engineers Nala and Nila (who had divine blessings that stones would float if they touched them), built the bridge in 5 days. The stones floated after 'Rama' was written on them. The bridge was approximately 100 yojanas (miles) long. This allowed Rama's army to march to Lanka and fight Ravana.",
+      "crossRefs": ["ram_013", "ram_003"]
+    },
+    {
+      "id": "ram_015",
+      "title": "Valmiki",
+      "type": "character",
+      "tags": ["valmiki", "adi kavi", "ramayana author", "sage", "ratnakar"],
+      "content": "Maharishi Valmiki is the author (Adi Kavi — first poet) of the Ramayana. He was originally a highway robber named Ratnakar but was transformed through the teachings of Narada Muni. He meditated on 'Rama' (which he first chanted as 'Mara Mara' — kill kill — in reverse) for thousands of years. After his enlightenment, he composed the Ramayana of 24,000 verses. Sita took refuge in his ashram after her exile by Rama, and their twin sons Lava and Kusha were born and raised there. Valmiki taught them the Ramayana.",
+      "crossRefs": ["ram_001", "ram_004"]
+    },
+    {
+      "id": "ram_016",
+      "title": "Indrajit (Meghanada)",
+      "type": "character",
+      "tags": ["indrajit", "meghanada", "ravana son", "brahmastra", "nagastra", "powerful warrior"],
+      "content": "Indrajit (also called Meghanada, meaning 'thunder') was the eldest and most powerful son of Ravana. He was named Indrajit ('conqueror of Indra') after he captured the king of gods, Indra, in battle. He was a master of maya (illusion) warfare and brahmastra. He wounded both Rama and Lakshmana multiple times with his serpent-arrows (Nagastra) and weapons. He was killed by Lakshmana on the 9th day of the Lanka war when Lakshmana attacked him while he was performing a yajna (fire sacrifice) that would have made him invincible.",
+      "crossRefs": ["ram_006", "ram_007"]
+    },
+    {
+      "id": "ram_017",
+      "title": "Kumbhakarna",
+      "type": "character",
+      "tags": ["kumbhakarna", "ravana brother", "giant", "sleep", "boon"],
+      "content": "Kumbhakarna was the giant middle brother of Ravana. He was so enormous that the gods feared him. When he prayed for 'Nirdevatvam' (to be rid of gods), Indra caused his tongue to falter and he asked for 'Nidratvam' (excessive sleep) instead. He slept for six months at a stretch and ate voraciously for one day. Ravana woke him for the battle, and he initially advised Ravana to return Sita, but ultimately fought for his brother out of family loyalty. He was killed by Rama in battle.",
+      "crossRefs": ["ram_006", "ram_003"]
+    },
+    {
+      "id": "ram_018",
+      "title": "Jatayu and Sampati",
+      "type": "character",
+      "tags": ["jatayu", "sampati", "vulture", "sita abduction", "dying hero"],
+      "content": "Jatayu was an old and loyal vulture who was a close friend of King Dasharatha. When Ravana was carrying Sita through the air in his Pushpaka Vimana, Jatayu confronted him. Despite being old and badly wounded, he fought Ravana valiantly to protect Sita. Ravana cut off his wings and left him dying. Rama and Lakshmana found him and performed his last rites. His brother Sampati (who had lost his wings while protecting Jatayu in their youth) later helped the Vanara army locate Lanka by spotting it from atop a mountain.",
+      "crossRefs": ["ram_004", "ram_006"]
+    },
+    {
+      "id": "ram_019",
+      "title": "Agni Pariksha — Sita's Fire Test",
+      "type": "event",
+      "tags": ["agni pariksha", "sita", "fire test", "purity", "agni", "after ravana defeat"],
+      "content": "After Ravana's defeat, Shri Rama initially refused to accept Sita back, citing that she had lived in another's home. Sita, deeply hurt, requested Lakshmana to prepare a funeral pyre and she willingly entered the fire to prove her purity. The fire god Agni himself appeared, holding Sita unharmed, and testified to her absolute purity. This event — the Agni Pariksha — is one of the most debated episodes in the Ramayana. Some scholars interpret it as a metaphor for truth's triumph over doubt; others view it as highlighting the injustice faced by women.",
+      "crossRefs": ["ram_004", "ram_003"]
+    },
+    {
+      "id": "ram_020",
+      "title": "Ram Rajya — The Golden Age",
+      "type": "reference",
+      "tags": ["ram rajya", "golden age", "ideal kingdom", "perfect governance", "dharma", "ayodhya"],
+      "content": "Ram Rajya refers to the reign of Shri Rama after his return to Ayodhya — considered the epitome of perfect, righteous governance. During Ram Rajya: there was no poverty, no disease, no injustice; every person performed their duty without fail; nature was in perfect balance; no one died prematurely; there was neither drought nor flood. Ram Rajya is still invoked in India as an ideal of perfect governance. Mahatma Gandhi used it as his vision for independent India — a state of truth, non-violence, and welfare for all.",
+      "crossRefs": ["ram_003", "ram_004"]
+    },
+    {
+      "id": "ram_021",
+      "title": "Vishwamitra and Rama's Training",
+      "type": "event",
+      "tags": ["vishwamitra", "guru", "rama", "weapons", "demons", "siddhasrama"],
+      "content": "Sage Vishwamitra visited King Dasharatha and requested that young Rama (and Lakshmana) accompany him to protect his yajna from demons. Though Dasharatha was reluctant to send his young sons, Vasishtha advised him to agree. Vishwamitra trained Rama and Lakshmana, teaching them divine weapons — the Bala and Atibala mantras, and many astras. Rama killed the demoness Tadaka and subdued Subahu, while Lakshmana drove away Maricha. They then visited Mithila, where Rama won Sita's hand by stringing the Shiva Dhanush.",
+      "crossRefs": ["ram_003", "ram_004"]
+    },
+    {
+      "id": "ram_022",
+      "title": "Lava and Kusha",
+      "type": "character",
+      "tags": ["lava", "kusha", "rama sons", "sita sons", "valmiki ashram", "ashvamedha"],
+      "content": "Lava and Kusha were the twin sons of Shri Rama and Sita, born in the ashram of Maharishi Valmiki after Sita's exile. They were raised by Valmiki and trained in archery and warfare. Valmiki taught them the entire Ramayana, and they sang it in front of Rama (unknowingly, since Rama did not know they were his sons). During Rama's Ashvamedha Yajna, they captured his sacred horse and fought his entire army (including Hanuman and Lakshmana) single-handedly, proving their extraordinary valor.",
+      "crossRefs": ["ram_003", "ram_004"]
+    },
+    {
+      "id": "ram_023",
+      "title": "Tulsidas Ramcharitmanas",
+      "type": "scripture",
+      "tags": ["ramcharitmanas", "tulsidas", "awadhi", "hindi ramayana", "doha", "chaupai"],
+      "content": "The Ramcharitmanas is a 16th-century epic poem composed by the saint-poet Goswami Tulsidas in the Awadhi language (a dialect of Hindi). It is one of the most beloved and widely read Hindu scriptures. Unlike Valmiki's Sanskrit Ramayana, the Ramcharitmanas is accessible to common people and describes Rama in bhakti (devotional) terms. It is also called the 'Hindi Ramayana.' It is divided into 7 Kandas (matching Valmiki's) and contains around 10,902 verses including dohas and chaupais. The Ramlila (theatrical performance of the Ramayana) is based primarily on the Ramcharitmanas.",
+      "crossRefs": ["ram_001", "ram_003"]
+    },
+    {
+      "id": "ram_024",
+      "title": "Dasharatha",
+      "type": "character",
+      "tags": ["dasharatha", "king", "ayodhya", "father of rama", "solar dynasty"],
+      "content": "Dasharatha was the king of Ayodhya (Kosala kingdom) and the father of the four princes — Rama, Bharata, Lakshmana, and Shatrughna. He was of the Solar Dynasty (Suryavansha). His name means 'one who rides ten chariots simultaneously' — indicating his extraordinary prowess. He had three queens — Kaushalya (Rama's mother), Kaikeyi (Bharata's mother), and Sumitra (Lakshmana and Shatrughna's mother). He died of a broken heart after sending Rama into exile. He was a deeply devoted father and righteous king.",
+      "crossRefs": ["ram_003", "ram_011"]
+    },
+    {
+      "id": "ram_025",
+      "title": "Sanjeevani — The Life-Restoring Herb",
+      "type": "reference",
+      "tags": ["sanjeevani", "herb", "hanuman", "lakshmana", "dronagiri mountain", "medicine"],
+      "content": "Sanjeevani is a legendary life-restoring herb (aushadhi) that features prominently in the Ramayana. When Lakshmana was struck unconscious by Indrajit's weapon and was near death, the Vaidya (physician) Sushena instructed Hanuman to fetch the Sanjeevani herb from the Dronagiri mountain in the Himalayas before dawn. Unable to identify the specific herb among many glowing plants on the mountain, Hanuman uprooted the entire Dronagiri mountain and flew with it to Lanka before sunrise. Lakshmana was revived. Many other warriors were also healed. Hanuman then returned the mountain to its place.",
+      "crossRefs": ["ram_005", "ram_007"]
+    }
+  ]
+}

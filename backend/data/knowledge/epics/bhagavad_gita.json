@@ -1,0 +1,86 @@
+{
+  "category": "epics",
+  "subcategory": "bhagavad_gita",
+  "entries": [
+    {
+      "id": "gita_001",
+      "title": "Bhagavad Gita",
+      "type": "scripture",
+      "tags": ["bhagavad gita", "gita", "krishna", "arjuna", "18 chapters", "yoga", "dharma", "philosophy"],
+      "content": "The Bhagavad Gita (Song of the Divine) is one of the most sacred and universally respected texts of Hinduism and world philosophy. It is a 700-verse dialogue between Shri Krishna and Arjuna on the battlefield of Kurukshetra, found in the Bhishma Parva of the Mahabharata. When Arjuna was overwhelmed with grief and refused to fight against his relatives, Shri Krishna delivered the Gita. It covers the paths of Karma Yoga (action), Jnana Yoga (knowledge), Bhakti Yoga (devotion), and Raja Yoga (meditation) as routes to liberation (moksha). It synthesizes Vedanta, Samkhya, and Yoga philosophies.",
+      "crossRefs": ["gita_002", "mbh_005", "mbh_010"]
+    },
+    {
+      "id": "gita_002",
+      "title": "18 Chapters of Bhagavad Gita",
+      "type": "reference",
+      "tags": ["chapters", "gita", "vishada yoga", "sankhya yoga", "karma yoga", "jnana yoga", "bhakti yoga"],
+      "content": "The 18 chapters of the Bhagavad Gita: 1. Arjuna Vishada Yoga (Arjuna's grief), 2. Sankhya Yoga (Philosophy of knowledge), 3. Karma Yoga (Yoga of action), 4. Jnana Karma Sanyasa Yoga (Yoga of wisdom and renunciation of action), 5. Karma Sanyasa Yoga (Yoga of renunciation), 6. Dhyana Yoga / Atmasanyama Yoga (Yoga of meditation), 7. Jnana Vijnana Yoga (Yoga of knowledge and realization), 8. Aksara Brahma Yoga (Yoga of the Imperishable Brahman), 9. Raja Vidya Raja Guhya Yoga (The royal knowledge), 10. Vibhuti Yoga (The yoga of divine manifestations), 11. Vishvarupa Darshana Yoga (Vision of the cosmic form), 12. Bhakti Yoga (The yoga of devotion), 13. Kshetra Kshetrajna Vibhaga Yoga (The field and the knower), 14. Gunatraya Vibhaga Yoga (Three qualities of nature), 15. Purushottama Yoga (The supreme person), 16. Daivasura Sampad Vibhaga Yoga (Divine and demonic natures), 17. Shraddhatraya Vibhaga Yoga (Three kinds of faith), 18. Moksha Sanyasa Yoga (Liberation through renunciation).",
+      "crossRefs": ["gita_001"]
+    },
+    {
+      "id": "gita_003",
+      "title": "Karma Yoga — Gita Chapter 3",
+      "type": "philosophy",
+      "tags": ["karma yoga", "action", "duty", "nishkama karma", "selfless action", "gita"],
+      "content": "Karma Yoga is the yoga of selfless action, primarily explained in Chapter 3 of the Bhagavad Gita. Its central teaching: 'Do your duty without attachment to the results.' (Nishkama Karma — desireless action). Shri Krishna says: 'You have the right to perform your prescribed duties, but you are not entitled to the fruits of your actions. Never consider yourself the cause of the results of your activities, and never be attached to not doing your duty.' (Gita 2.47). The key idea is to act rightly, dedicating all actions to the Divine, without personal desire for reward or outcome.",
+      "crossRefs": ["gita_001", "phi_001"]
+    },
+    {
+      "id": "gita_004",
+      "title": "Bhakti Yoga — Gita Chapter 12",
+      "type": "philosophy",
+      "tags": ["bhakti yoga", "devotion", "love", "god", "supreme path", "gita chapter 12"],
+      "content": "Bhakti Yoga (Yoga of Devotion) is explained in Chapter 12. Arjuna asks whether it is better to worship the formless Brahman or the personal form of God. Krishna says that devotion to the personal form (Saguna Brahman) is easier and more accessible. The qualities of a perfect devotee: free from envy, friendly to all, free from ego, equanimous in joy and sorrow, forgiving, self-controlled, content, devoted, with mind and intellect fixed on God. Bhakti Yoga is described as the highest and most direct path to liberation. 'Fix your mind on Me alone, let your intellect dwell in Me; you shall live in Me hereafter.' (Gita 12.8)",
+      "crossRefs": ["gita_001", "phi_003"]
+    },
+    {
+      "id": "gita_005",
+      "title": "Jnana Yoga — Path of Knowledge",
+      "type": "philosophy",
+      "tags": ["jnana yoga", "knowledge", "wisdom", "atman", "brahman", "self-realization"],
+      "content": "Jnana Yoga (Yoga of Knowledge) involves the pursuit of self-knowledge and understanding the true nature of reality. Key teachings from the Gita: The soul (Atman) is eternal, unborn, and cannot be killed — 'Weapons cannot cleave it, fire cannot burn it, water cannot wet it, wind cannot dry it.' (Gita 2.23). The body is perishable, but the Atman continues after death. The highest knowledge is the recognition that individual Atman is identical with the Universal Brahman (Aham Brahmasmi). This path requires discrimination (viveka), renunciation (vairagya), and contemplation.",
+      "crossRefs": ["gita_001", "phi_002"]
+    },
+    {
+      "id": "gita_006",
+      "title": "Vishvarupa Darshana — Cosmic Form",
+      "type": "event",
+      "tags": ["vishvarupa", "cosmic form", "universal form", "arjuna", "gita chapter 11"],
+      "content": "In Chapter 11 of the Bhagavad Gita, at Arjuna's request, Shri Krishna revealed his cosmic form (Vishvarupa) — the Universal Form encompassing all of existence. Arjuna saw countless gods, suns, and all beings contained within Krishna's infinite form. He saw time itself as the destroyer of worlds. Arjuna was overwhelmed with awe, fear, and wonder. This vision is considered the climax of the Gita. Krishna then resumed his gentle human form at Arjuna's request. This chapter is often called the 'Theophany' — the divine self-revelation.",
+      "crossRefs": ["gita_001", "mbh_010"]
+    },
+    {
+      "id": "gita_007",
+      "title": "Three Gunas — Sattva, Rajas, Tamas",
+      "type": "philosophy",
+      "tags": ["gunas", "sattva", "rajas", "tamas", "prakriti", "nature", "gita chapter 14"],
+      "content": "In Chapter 14, Krishna explains the three gunas (qualities) of Prakriti (material nature) that bind the soul: 1. Sattva (goodness/purity) — leads to knowledge, happiness, and upward movement; binds through attachment to joy and knowledge. 2. Rajas (passion/activity) — leads to craving, action, and restlessness; binds through attachment to action and desire. 3. Tamas (ignorance/inertia) — leads to darkness, laziness, and confusion; binds through negligence and sleep. The goal is to transcend all three gunas through devotion and be established in the Triguna-atita (beyond three qualities) state of pure consciousness.",
+      "crossRefs": ["gita_001", "phi_002"]
+    },
+    {
+      "id": "gita_008",
+      "title": "Famous Quotes from Bhagavad Gita",
+      "type": "reference",
+      "tags": ["quotes", "shlokas", "gita", "krishna", "wisdom"],
+      "content": "Most famous Bhagavad Gita shlokas: 1. 'Karmanye vadhikaraste, Ma phaleshu kadachana' (2.47) — You have right to work but never to the fruit of the work. 2. 'Yada yada hi dharmasya, glanir bhavati Bharata...' (4.7-8) — Whenever dharma declines and adharma rises, I manifest. 3. 'Nainam chhindanti shastrani...' (2.23) — The soul cannot be cut, burned, wetted, or dried. 4. 'Sarva-dharman parityajya, mam ekam sharanam vraja' (18.66) — Abandon all varieties of dharma and surrender to Me alone. 5. 'Mahatmanas tu mam Partha, daivim prakritim ashritah...' (9.13) — Great souls, who have taken shelter of the divine nature, know Me. 6. 'Om tat sat' — The sacred syllable signifying the eternal truth.",
+      "crossRefs": ["gita_001", "gita_003"]
+    },
+    {
+      "id": "gita_009",
+      "title": "Sthitaprajna — The Steady Wisdom Person",
+      "type": "philosophy",
+      "tags": ["sthitaprajna", "steady wisdom", "equanimity", "gita chapter 2", "krishna", "ideal person"],
+      "content": "In Chapter 2, Arjuna asks Krishna how to recognize a Sthitaprajna (person of steady wisdom). Krishna describes: One who has completely abandoned all desires of the mind; who is satisfied in the self alone; whose mind is not disturbed even in triple misery, who does not desire happiness; who is free from attachment, fear, and anger; who is unaffected by good fortune or bad; who is not overjoyed receiving something pleasant or disturbed receiving something unpleasant; who controls the senses like a tortoise withdraws its limbs. The Sthitaprajna is the ideal of the liberated being living in the world.",
+      "crossRefs": ["gita_001", "phi_002"]
+    },
+    {
+      "id": "gita_010",
+      "title": "Raja Yoga — Dhyana Yoga (Chapter 6)",
+      "type": "philosophy",
+      "tags": ["raja yoga", "dhyana yoga", "meditation", "asana", "breath control", "mind control"],
+      "content": "Chapter 6 of the Bhagavad Gita describes Raja Yoga (Dhyana Yoga — Yoga of Meditation). Key teachings: The yogi should sit in a clean, isolated place on a steady seat (kusha grass, deerskin, cloth). He should make the mind focused on one point, controlling thoughts. The yogi should be moderate in eating, sleeping, recreation, and work. A disciplined yogi whose mind rests on the Self is like a lamp in a windless place that does not flicker. When the mind is restrained by yoga, the yogi sees the Self and rejoices — the ultimate happiness beyond all senses. Krishna says the yoga path is difficult for the undisciplined mind but achievable through practice and renunciation.",
+      "crossRefs": ["gita_001", "phi_004"]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "category": "beings",
+  "subcategory": "mythological_beings",
+  "entries": [
+    {
+      "id": "bei_001",
+      "title": "Asuras — Demons",
+      "type": "beings",
+      "tags": ["asuras", "demons", "anti-gods", "darkness", "maya", "daityas", "danavas"],
+      "content": "Asuras are the divine beings who stand in opposition to the Devas (gods) in Hindu mythology. They are not necessarily 'evil' in the Western sense — many Asuras were great scholars, devotees, and warriors. They are the sons of Sage Kashyapa and Diti (Daityas) or Danu (Danavas). Famous Asuras: Hiranyakashipu (father of Prahlada), Hiranyaksha (killed by Varaha), Mahishasura (killed by Durga), Ravana (Lanka king), Kumbhakarna, Bali (Mahabali), Banasura, Vritra, Tarakasura, Andhakasura, Shumabasura, Nishumbhasura, Madhu, Kaitabha, Raktabija. Many Asuras received powerful boons from Brahma or Shiva through intense penance.",
+      "crossRefs": ["ava_005", "god_007"]
+    },
+    {
+      "id": "bei_002",
+      "title": "Rakshasas — Demon Warriors",
+      "type": "beings",
+      "tags": ["rakshasas", "demons", "night stalkers", "lanka", "ravana", "kumbhakarna"],
+      "content": "Rakshasas are a class of beings in Hindu mythology, often described as powerful, shape-shifting demons who stalked the night. They are associated with destruction of yajnas (sacrifices), cannibalism, and illusion. Famous Rakshasas include Ravana (10-headed king of Lanka), Kumbhakarna (his giant brother), Surpanakha (his sister), Maricha (the golden deer), Tataka/Tadaka (demoness killed by Rama), Hidimba (killed by Bhima in Mahabharata), and Bakasura. Not all Rakshasas are evil — Vibhishana was a righteous Rakshasa who served Rama.",
+      "crossRefs": ["ram_006", "bei_001"]
+    },
+    {
+      "id": "bei_003",
+      "title": "Yakshas — Forest Spirits",
+      "type": "beings",
+      "tags": ["yakshas", "nature spirits", "kubera", "treasure", "forest", "riddles"],
+      "content": "Yakshas are nature spirits in Hindu mythology, typically associated with forests, lakes, and natural treasures. They serve Kubera (the god of wealth) and guard hidden treasures. They are generally benevolent but can be mischievous. The most famous Yaksha episode is in the Mahabharata — the Yaksha Prashna, where a Yaksha (actually Yama in disguise) asked Yudhishthira profound philosophical questions and revived his brothers when Yudhishthira answered correctly. Kubera himself is the king of Yakshas. Yaksha-gana (a dance-drama tradition of Karnataka) is named after them.",
+      "crossRefs": ["god_019", "mbh_004"]
+    },
+    {
+      "id": "bei_004",
+      "title": "Gandharvas — Divine Musicians",
+      "type": "beings",
+      "tags": ["gandharvas", "musicians", "celestial", "apsaras", "chitraratha", "tumburu"],
+      "content": "Gandharvas are the celestial musicians of the heavens (Svarga). They are associated with divine music, arts, and fragrance. They often dwell in the sky and are guardians of the divine soma (ritual drink). Famous Gandharvas: Chitraratha (king of Gandharvas, appeared in Mahabharata), Tumburu, Vishvavasu, Narada. They often appear alongside Apsaras (celestial dancers). In the Mahabharata, the Gandharva Chitraseana was a friend of Arjuna who helped him in several instances.",
+      "crossRefs": ["bei_005"]
+    },
+    {
+      "id": "bei_005",
+      "title": "Apsaras — Celestial Dancers",
+      "type": "beings",
+      "tags": ["apsaras", "celestial dancers", "menaka", "rambha", "urvashi", "tilottama", "heavenly beauties"],
+      "content": "Apsaras are the beautiful celestial dancing women of Svarga (heaven). They were born during the Samudra Manthan. Indra often sent Apsaras to distract sages performing intense penance (tapasya) who might threaten the gods' power. Famous Apsaras: Menaka (seduced Vishwamitra — mother of Shakuntala), Rambha (tried to distract Vishwamitra), Urvashi (who cursed Arjuna), Tilottama (created to distract demons Sunda and Upasunda), Ghritachi. They are described as perfectly beautiful, skilled in dance, music, and arts.",
+      "crossRefs": ["bei_004", "god_011"]
+    },
+    {
+      "id": "bei_006",
+      "title": "Nagas — Serpent Beings",
+      "type": "beings",
+      "tags": ["nagas", "serpents", "shesha", "vasuki", "takshaka", "patala", "nagaloka"],
+      "content": "Nagas are semi-divine serpent beings who dwell in Patala (underworld) and also appear on earth and in water. They are the sons of Sage Kashyapa and Kadru. Famous Nagas: Adi Shesha (Ananta — the cosmic serpent on whom Vishnu rests), Vasuki (used as the rope during Samudra Manthan, wears around Shiva's neck), Takshaka (killed Parikshit — son of Abhimanyu), Karkotaka, Ulupi (married Arjuna), Naga Kanya (serpent maidens). Nagas are worshipped throughout India on Nag Panchami. Many regional kings trace their ancestry to Nagas.",
+      "crossRefs": ["mbh_017", "god_022"]
+    },
+    {
+      "id": "bei_007",
+      "title": "Vanaras — Monkey People",
+      "type": "beings",
+      "tags": ["vanaras", "monkey people", "kishkindha", "hanuman", "sugriva", "angada", "jambavan"],
+      "content": "Vanaras are a race of intelligent, powerful monkey-people in Hindu mythology, primarily featured in the Ramayana. They inhabit the Kishkindha kingdom (located in present-day Hampi, Karnataka). Famous Vanaras: Hanuman (son of Vayu), Sugriva (king, son of Surya), Vali (elder brother of Sugriva), Angada (son of Vali, warrior), Jambavan (bear-king, ancient being), Nila (divine architect who built Ram Setu), Nala (engineer of Ram Setu). The Vanara army played a crucial role in building the bridge to Lanka and fighting Ravana's forces.",
+      "crossRefs": ["ram_005", "ram_013"]
+    },
+    {
+      "id": "bei_008",
+      "title": "Siddhas — Perfected Beings",
+      "type": "beings",
+      "tags": ["siddhas", "perfected", "yogic powers", "siddhis", "supernatural"],
+      "content": "Siddhas are beings who have attained supernatural perfection (siddhi) through yogic practice and austerity. They possess 8 great siddhis: Anima (becoming minute), Mahima (becoming huge), Garima (becoming heavy), Laghima (becoming weightless), Prapti (reaching anywhere), Prakamya (fulfilling any wish), Ishitva (controlling others), and Vashitva (controlling all). Siddhas roam the skies and can appear anywhere. They are neither fully divine nor human, existing in a perfected state between the two. The 18 Tamil Siddhas (Siddhars) are a famous group in South Indian tradition.",
+      "crossRefs": ["phi_004"]
+    },
+    {
+      "id": "bei_009",
+      "title": "Kinnaras — Celestial Beings",
+      "type": "beings",
+      "tags": ["kinnaras", "celestial", "music", "half human half horse", "gandharvas"],
+      "content": "Kinnaras are celestial beings in Hindu mythology, often depicted as half-human and half-horse (or bird). They are associated with music and are companions of the Gandharvas. They serve Kubera and dwell in the mountains of Kailash and Himalayas. They represent the intermediate realm between humans and gods and are known for their sweet singing voices.",
+      "crossRefs": ["bei_004", "god_019"]
+    },
+    {
+      "id": "bei_010",
+      "title": "Chiranjivi — The Seven Immortals",
+      "type": "reference",
+      "tags": ["chiranjeevi", "immortals", "seven immortals", "ashwatthama", "bali", "vyasa", "hanuman", "vibhishana", "parashurama", "kripa"],
+      "content": "Chiranjivi means 'One who lives forever' in Sanskrit. The seven Chiranjivi (immortals) of Hinduism are: 1. Ashwatthama (son of Drona — cursed to wander with painful wounds forever), 2. Mahabali (the righteous demon king, granted immortality by Vishnu in Patala), 3. Vyasa (the sage-author of Mahabharata and Puranas), 4. Hanuman (the perfect devotee of Rama), 5. Vibhishana (the righteous brother of Ravana, king of Lanka), 6. Parashurama (the 6th avatar of Vishnu), 7. Kripa (the royal teacher of the Kuru princes in Mahabharata). All are said to still exist and will be present until the end of Kali Yuga.",
+      "crossRefs": ["mbh_012", "ram_009", "mbh_021"]
+    }
+  ]
+}

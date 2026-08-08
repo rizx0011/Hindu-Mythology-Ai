@@ -1,0 +1,102 @@
+{
+  "category": "deities",
+  "subcategory": "avatars",
+  "entries": [
+    {
+      "id": "ava_001",
+      "title": "Dashavatar — Ten Avatars of Vishnu",
+      "type": "reference",
+      "tags": ["dashavatar", "ten avatars", "vishnu", "incarnations", "evolution", "matsya", "kurma", "varaha", "narasimha", "vamana", "parashurama", "rama", "krishna", "balarama", "kalki"],
+      "content": "The Dashavataras are the ten primary incarnations (avatars) of Shri Vishnu who descended to restore dharma at different cosmic ages. They represent an evolutionary progression: 1. Matsya (Fish) — Aquatic life. 2. Kurma (Tortoise) — Amphibious life. 3. Varaha (Boar) — Land mammals. 4. Narasimha (Man-Lion) — Transition from animal to human. 5. Vamana (Dwarf) — First fully human form (small). 6. Parashurama (Warrior) — Primitive man/warrior. 7. Rama (Perfect Man) — Ideal human and king. 8. Krishna (Divine Philosopher) — Complete divine wisdom. 9. Balarama (or Buddha) — Spiritual teaching. 10. Kalki (Future Warrior) — Yet to come at the end of Kali Yuga. This sequence is often compared to Darwin's theory of evolution.",
+      "crossRefs": ["ava_002", "ava_007", "ava_008"]
+    },
+    {
+      "id": "ava_002",
+      "title": "Matsya Avatar — The Fish",
+      "type": "avatar",
+      "tags": ["matsya", "fish", "first avatar", "great flood", "vedas rescue", "manu"],
+      "content": "Matsya (Fish) is the first avatar of Shri Vishnu. During the time of Manu (the first man), a great flood was about to destroy all creation. A small fish approached Manu asking for protection. Manu kept the fish, which grew larger and larger until it was enormous. The fish revealed itself as Vishnu and warned Manu about the coming deluge. It instructed him to build a great boat, load all the species of life and the seven sages (Saptarishis) aboard. Matsya then pulled the boat safely using a rope tied to its horn until the floods receded. This story (similar to Noah's Ark) represents preservation of life and sacred knowledge.",
+      "crossRefs": ["ava_001"]
+    },
+    {
+      "id": "ava_003",
+      "title": "Kurma Avatar — The Tortoise",
+      "type": "avatar",
+      "tags": ["kurma", "tortoise", "samudra manthan", "mandara", "second avatar"],
+      "content": "Kurma (Tortoise) is the second avatar of Shri Vishnu. During the Samudra Manthan (churning of the cosmic ocean), the gods and demons were using Mount Mandara as a churning rod. The mountain began to sink into the ocean floor. Vishnu took the form of a giant Kurma and placed himself at the bottom of the ocean, supporting the mountain on his back so the churning could continue. This act of support led to the emergence of amrita (nectar of immortality) and other divine gifts from the ocean.",
+      "crossRefs": ["ava_001", "god_023"]
+    },
+    {
+      "id": "ava_004",
+      "title": "Varaha Avatar — The Divine Boar",
+      "type": "avatar",
+      "tags": ["varaha", "boar", "third avatar", "hiranyaksha", "earth rescue", "prithvi"],
+      "content": "Varaha (Boar) is the third avatar of Vishnu. The demon Hiranyaksha dragged the Earth (Prithvi Devi) to the bottom of the cosmic ocean. Vishnu took the form of a giant cosmic boar, dove into the ocean, defeated Hiranyaksha in a thousand-year battle, and carried the Earth back to its position on one of his tusks. Goddess Earth is often depicted sitting on the tusk of Varaha. The Varaha form is also associated with Bhumi Devi (Earth Goddess) as the consort of this avatar form.",
+      "crossRefs": ["ava_001"]
+    },
+    {
+      "id": "ava_005",
+      "title": "Narasimha Avatar — The Man-Lion",
+      "type": "avatar",
+      "tags": ["narasimha", "man-lion", "hiranyakashipu", "prahlada", "fourth avatar", "pillar", "dusk"],
+      "content": "Narasimha (Man-Lion) is the fourth avatar of Vishnu and one of the most dramatic. The demon king Hiranyakashipu was granted immunity from death by Brahma: neither by man nor beast, neither inside nor outside, neither day nor night, neither on land nor water, neither by animate nor inanimate weapon. He persecuted his own son Prahlada for his devotion to Vishnu. When Hiranyakashipu demanded proof of Vishnu's omnipresence and struck a pillar, Narasimha (man + lion — neither purely one) burst forth from the pillar, killed Hiranyakashipu at dusk (neither day nor night) at the threshold (neither inside nor outside) on his lap (neither land nor water) with his claws (neither animate nor inanimate weapon), fulfilling every condition of the boon.",
+      "crossRefs": ["ava_001", "pur_001"]
+    },
+    {
+      "id": "ava_006",
+      "title": "Parashurama Avatar",
+      "type": "avatar",
+      "tags": ["parashurama", "sixth avatar", "brahmin warrior", "axe", "kshatriya destroyer", "immortal"],
+      "content": "Parashurama (Rama with the axe) is the sixth avatar of Vishnu and one of the seven Chiranjivi (immortals). He was born into a Brahmin family (son of Sage Jamadagni and Renuka) but was a fierce warrior. He cleared the earth of corrupt and arrogant Kshatriyas 21 times. He was the guru of Bhishma, Drona, and Karna. He gifted the Konkan coast by throwing his parashu (axe) into the sea, which receded — this land is called Parashurama Kshetra (Kerala, Goa, coastal Karnataka). He still lives on the Mahendra mountain, awaiting Kalki (the final Avatar).",
+      "crossRefs": ["ava_001", "mbh_021"]
+    },
+    {
+      "id": "ava_007",
+      "title": "Rama Avatar — The Seventh",
+      "type": "avatar",
+      "tags": ["rama", "seventh avatar", "maryada purushottam", "ayodhya", "ideal king"],
+      "content": "Shri Rama is the seventh and most celebrated Avatar of Vishnu. As detailed in the Ramayana, Rama descended to establish the ideal of dharma (righteousness) in human life. He is called Maryada Purushottam — the Supreme Man of Righteous Conduct. He exemplified the perfect son (accepting exile for his father's promise), the perfect husband (devoted to Sita), the perfect brother (loved by Lakshmana, Bharata, Shatrughna), the perfect friend (loyal to Sugriva), and the perfect king (Ram Rajya). His story is the central theme of the Ramayana.",
+      "crossRefs": ["ava_001", "ram_003"]
+    },
+    {
+      "id": "ava_008",
+      "title": "Krishna Avatar — The Eighth",
+      "type": "avatar",
+      "tags": ["krishna", "eighth avatar", "complete avatar", "purna avatar", "bhagavad gita", "dwarka"],
+      "content": "Shri Krishna is the eighth Avatar of Vishnu and is considered the most complete (Purna Avatar) — all 16 divine qualities (Kalas) were fully manifested in him. As described in the Mahabharata, Bhagavata Purana, and Harivamsa, his life is the most complete divine biography in Hinduism. From his birth in prison to his childhood in Gokul/Vrindavan, to his elimination of Kamsa, establishing Dwarka, and his role in the Kurukshetra War, Krishna's life embodies the complete human-divine experience. He delivered the Bhagavad Gita — the greatest philosophical work of Hinduism.",
+      "crossRefs": ["ava_001", "mbh_010", "gita_001"]
+    },
+    {
+      "id": "ava_009",
+      "title": "Vamana Avatar — The Dwarf",
+      "type": "avatar",
+      "tags": ["vamana", "dwarf", "fifth avatar", "bali", "three steps", "trivikrama", "mahabali"],
+      "content": "Vamana (Dwarf) is the fifth Avatar of Vishnu. The benevolent demon king Mahabali (Bali) had conquered the three worlds through his virtue and power. The gods, displaced from heaven, asked Vishnu for help. Vishnu took the form of a Brahmin dwarf (Vamana) and approached Bali, asking for only three steps of land. Bali generously agreed. Vamana then grew to cosmic proportions (Trivikrama) — covering the entire earth with one step, the heavens with the second step, and placed the third on Bali's head, sending him to the underworld (Patala). But impressed by Bali's generosity, Vishnu granted him immortality and the kingdom of Patala. Onam festival in Kerala celebrates Mahabali's annual return.",
+      "crossRefs": ["ava_001", "fest_004"]
+    },
+    {
+      "id": "ava_010",
+      "title": "Kalki Avatar — The Future",
+      "type": "avatar",
+      "tags": ["kalki", "future avatar", "10th avatar", "kali yuga", "end times", "white horse", "sword"],
+      "content": "Kalki is the tenth and final Avatar of Vishnu, yet to appear. He is prophesied to arrive at the end of the Kali Yuga (the current dark age) to destroy evil and adharma, and to establish a new Satya Yuga (golden age). He is depicted as a warrior riding a white horse (Devadatta), wielding a blazing sword, with blazing eyes. He will be born in Sambhala village (some say in the future). After his mission, Brahma will initiate a new cycle of cosmic time. The Kalki Purana describes his life and mission in detail.",
+      "crossRefs": ["ava_001", "tim_001"]
+    },
+    {
+      "id": "ava_011",
+      "title": "Mohini Avatar",
+      "type": "avatar",
+      "tags": ["mohini", "female avatar", "vishnu", "amrita distribution", "enchantress", "bhasmasura"],
+      "content": "Mohini is a female avatar of Shri Vishnu — the enchantress. She appeared at the Samudra Manthan to deceive the Asuras and distribute the amrita (nectar of immortality) only to the Devas. She distracted Bhasmasura (a demon with the power to turn anything to ash by touching its head) and tricked him into placing his own hand on his head. She also seduced Shiva (with Parvati's permission) to produce a son — Hariharaputra (also called Ayyappa), worshipped especially in Kerala.",
+      "crossRefs": ["ava_001", "god_023"]
+    },
+    {
+      "id": "ava_012",
+      "title": "Narada Muni",
+      "type": "character",
+      "tags": ["narada", "narada muni", "messenger", "divine sage", "storyteller", "vina", "narayan narayana"],
+      "content": "Narada Muni is a divine sage who appears in virtually every major Hindu scripture. He is the son of Brahma and a Saptarishi (seven great sages). He travels freely between the three worlds (Svarga, Earth, Patala) and is the divine messenger and storyteller. He is often seen causing trouble (mischief) that ultimately serves a higher divine purpose. He always holds a Veena and chants 'Narayan Narayan.' He converted the robber Ratnakar into Sage Valmiki by teaching him Rama's name. He is the author of Narada Bhakti Sutras.",
+      "crossRefs": ["ram_015"]
+    }
+  ]
+}

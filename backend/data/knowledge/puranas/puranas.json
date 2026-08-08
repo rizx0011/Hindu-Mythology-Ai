@@ -1,0 +1,166 @@
+{
+  "category": "puranas",
+  "subcategory": "major_puranas",
+  "entries": [
+    {
+      "id": "pur_001",
+      "title": "Bhagavata Purana",
+      "type": "scripture",
+      "tags": ["bhagavata purana", "bhagavatam", "shrimad bhagavatam", "krishna", "vishnu", "12 cantos", "shuka", "parikshit"],
+      "content": "The Bhagavata Purana (Shrimad Bhagavatam) is one of the eighteen major Puranas and is considered the greatest of all Puranas in Vaishnavism. It was narrated by Sage Shuka to King Parikshit (grandson of Arjuna) seven days before Parikshit's death (from a serpent bite). It contains 12 Skandhas (cantos) with 18,000 verses. The most beloved section is the 10th Skanda, describing the life of Shri Krishna from birth to departure. It covers creation, the avatars of Vishnu, devotional philosophy (Bhakti), stories of devotees (Prahlada, Dhruva, Ambarisha), and the path to liberation.",
+      "crossRefs": ["mbh_010", "ava_008", "ava_005"]
+    },
+    {
+      "id": "pur_002",
+      "title": "Shiva Purana",
+      "type": "scripture",
+      "tags": ["shiva purana", "mahadev", "parvati", "shivalinga", "12 jyotirlingas", "shaiva"],
+      "content": "The Shiva Purana is one of the eighteen major Puranas and the primary scripture of Shaivism. It contains approximately 24,000 shlokas. It describes the greatness of Shri Shiva, the origin of Shivalinga worship, stories of Shiva's avatars (including Dakshinamurti, Veerabhadra, Bhairava), his marriage to Parvati, the birth of Ganesha and Kartikeya, the 12 Jyotirlingas (sacred Shiva shrines across India), the story of Sati's immolation and its aftermath (Shakti Peethas), and the philosophy of Shaivism. Key stories: Shiva drinking the Halahala poison, Banasura and Krishna's battle, Daksha's yajna.",
+      "crossRefs": ["god_003", "god_004"]
+    },
+    {
+      "id": "pur_003",
+      "title": "Vishnu Purana",
+      "type": "scripture",
+      "tags": ["vishnu purana", "vaishnava", "vishnu", "narayana", "creation", "lineages"],
+      "content": "The Vishnu Purana is one of the most important Vaishnava Puranas. It is structured into 6 Amshas (parts) with 23,000 verses, narrated by Sage Parashara (father of Vyasa) to Maitreya Rishi. It covers: cosmic creation and dissolution, the solar and lunar dynasties, stories of Vishnu's avatars (especially Varaha, Narasimha, Vamana, Krishna), the story of Dhruva (the pole star), Prahlada's devotion, descriptions of the four Yugas, and the future Kalki avatar. It also contains the lineage of Bharata (from whom India gets its name Bharatavarsha).",
+      "crossRefs": ["god_001", "ava_001", "ava_004"]
+    },
+    {
+      "id": "pur_004",
+      "title": "Devi Bhagavata Purana",
+      "type": "scripture",
+      "tags": ["devi bhagavata", "shakti", "goddess", "maha lakshmi", "devi mahatmya", "shakta"],
+      "content": "The Devi Bhagavata Purana is the primary scripture of Shaktism (worship of the Divine Feminine). It contains 18,000 verses in 12 Skandhas. It glorifies the Devi (Divine Mother/Adi Shakti) as the Supreme Being. Key stories: the origin of the universe from the Devi, the story of Mahishasura (killed by Durga), the stories of the Sapta Matrikas (seven mother goddesses), creation myths from Devi's perspective, the description of Shakti Peethas (sacred sites where parts of Sati's body fell), and detailed worship procedures for the Goddess.",
+      "crossRefs": ["god_007", "god_004", "god_008"]
+    },
+    {
+      "id": "pur_005",
+      "title": "Skanda Purana",
+      "type": "scripture",
+      "tags": ["skanda purana", "kartikeya", "murugan", "largest purana", "pilgrimage", "sacred sites"],
+      "content": "The Skanda Purana is the largest of the 18 major Puranas, containing approximately 81,000 verses. It is named after Kartikeya (Skanda). It is encyclopedic in nature, containing detailed descriptions of sacred pilgrimage sites (tirthas), temple origins, rivers, mountains, and stories of devotees. It is divided into numerous Khandas (sections) each covering a geographic region of India. It contains the Kashi Khanda (about Varanasi), the Avanti Khanda (about Ujjain), and the Dharmaranya Khanda among others. It is a primary source for the history and mythology of many Indian pilgrimage sites.",
+      "crossRefs": ["god_010", "loc_001"]
+    },
+    {
+      "id": "pur_006",
+      "title": "Brahma Purana",
+      "type": "scripture",
+      "tags": ["brahma purana", "creator", "brahma", "oldest purana", "creation", "puri"],
+      "content": "The Brahma Purana is considered the first (Adi) of the 18 major Puranas. It contains approximately 10,000 verses. It describes the creation of the universe, the stories of the solar and lunar dynasties, the geography of the earth, and the sacred sites of Odisha (particularly the Jagannath temple in Puri). It contains the Dharma-Shastra sections with social and moral codes. The Brahma Purana is also notable for containing many stories from the Ramayana and Mahabharata within its text.",
+      "crossRefs": ["god_005", "loc_005"]
+    },
+    {
+      "id": "pur_007",
+      "title": "Padma Purana",
+      "type": "scripture",
+      "tags": ["padma purana", "lotus creation", "vishnu", "devotion", "ekadashi"],
+      "content": "The Padma Purana contains approximately 55,000 verses and is divided into 5 Khandas. It derives its name from the creation of the universe from a lotus (padma). It is a Vaishnava Purana, glorifying Vishnu and promoting Bhakti (devotion). Key content: stories of devotees, the glory of tirthas (pilgrimage sites), descriptions of the 24 Ekadashi fasts and their importance, the story of Shiva accepting Vishnu supremacy (in Parvati-Khanda), and descriptions of various hells (Naraka).",
+      "crossRefs": ["god_001"]
+    },
+    {
+      "id": "pur_008",
+      "title": "Narada Purana",
+      "type": "scripture",
+      "tags": ["narada purana", "narada muni", "music", "devotion", "vedic knowledge"],
+      "content": "The Narada Purana contains approximately 25,000 verses. It is narrated by Narada Muni. It covers the glory of the Vedas, descriptions of various sacred texts and their benefits, worship procedures, yoga, grammar, and music. It contains one of the most comprehensive sections on Vedic grammar, phonetics, and prosody among all the Puranas. It also covers the duties of the four varnas and four ashrama stages of life.",
+      "crossRefs": ["ava_012"]
+    },
+    {
+      "id": "pur_009",
+      "title": "Garuda Purana",
+      "type": "scripture",
+      "tags": ["garuda purana", "death", "afterlife", "funeral rites", "naraka", "svarga", "karma"],
+      "content": "The Garuda Purana is the primary Hindu text on death, afterlife, funeral rites, and karma. It is narrated by Vishnu to his vehicle Garuda. It describes: what happens to the soul after death, the journey of the soul (preta) through the afterlife, the various Narakas (hells) and their specific punishments for different sins, Svarga (heaven) and its rewards, the importance of Shraddha (ancestor rites), and guidelines for proper funeral procedures. It is traditionally read during death rites and mourning periods in Hindu families. It also contains sections on medicine, gemology, and astrology.",
+      "crossRefs": ["god_022", "god_014"]
+    },
+    {
+      "id": "pur_010",
+      "title": "Agni Purana",
+      "type": "scripture",
+      "tags": ["agni purana", "fire god", "encyclopedia", "grammar", "ayurveda", "archery", "kingship"],
+      "content": "The Agni Purana is an encyclopedic Purana containing approximately 15,000 verses, narrated by the fire god Agni to Sage Vasishtha. It is one of the most versatile Puranas, covering: theology, ritual, cosmology, grammar, medicine (Ayurveda), archery, statecraft, political science, astrology, gemology, and poetics. It contains detailed descriptions of avatars, temple construction procedures, the science of mantras, and the duties of kings. It is considered a mini-encyclopedia of Hindu knowledge.",
+      "crossRefs": ["god_015"]
+    },
+    {
+      "id": "pur_011",
+      "title": "Matsya Purana",
+      "type": "scripture",
+      "tags": ["matsya purana", "fish avatar", "flood", "manu", "creation"],
+      "content": "The Matsya Purana contains approximately 14,000 verses and is one of the oldest Puranas. It is narrated by Matsya (the fish avatar of Vishnu) to Manu. It covers: creation cosmology, the great deluge (flood) story, lineages of kings (Surya Vamsha and Chandra Vamsha), stories of various deities, descriptions of tirthas, temple construction guidelines, and rituals. It contains the Devi Mahatmya version of the Durga story (similar to Markandeya Purana).",
+      "crossRefs": ["ava_002"]
+    },
+    {
+      "id": "pur_012",
+      "title": "Markandeya Purana — Devi Mahatmya",
+      "type": "scripture",
+      "tags": ["markandeya purana", "devi mahatmya", "durga saptashati", "chandi path", "durga", "mahishasura"],
+      "content": "The Markandeya Purana contains approximately 9,000 verses. It includes the famous Devi Mahatmya (also called Durga Saptashati or Chandi Path) — 700 verses glorifying Goddess Durga. The Devi Mahatmya describes three major battles: Devi vs. Madhu-Kaitabha (Vishnu-born demons), Devi as Durga vs. Mahishasura (buffalo demon), and Devi vs. Shumbha-Nishumbha (with episodes involving Kali and the Matrikas). The Devi Mahatmya is recited during Navratri and is considered the most important text of Shaktism. The Purana also contains the story of Markandeva's immortality through his devotion to Shiva.",
+      "crossRefs": ["god_007", "god_008", "fest_002"]
+    },
+    {
+      "id": "pur_013",
+      "title": "Kurma Purana",
+      "type": "scripture",
+      "tags": ["kurma purana", "tortoise avatar", "lakshmi", "samudra manthan", "shaiva"],
+      "content": "The Kurma Purana contains approximately 18,000 verses narrated by Vishnu in the form of Kurma (tortoise). It is unique as it balances Vaishnavism and Shaivism, placing Shiva as the supreme in many contexts. It contains the Lakshmi Stotra (praise of Lakshmi), versions of creation myths, the story of the Samudra Manthan, and the Ishvara Gita (a dialogue between Shiva and sages, similar to the Bhagavad Gita but with Shiva as the teacher).",
+      "crossRefs": ["ava_003", "god_023"]
+    },
+    {
+      "id": "pur_014",
+      "title": "Linga Purana",
+      "type": "scripture",
+      "tags": ["linga purana", "shivalinga", "shiva", "jyotirlinga", "worship"],
+      "content": "The Linga Purana contains approximately 11,000 verses and is a major Shaiva text. It describes: the origin and glory of the Shivalinga (the cosmic pillar representing Shiva), the 28 avatars of Shiva, descriptions of the 12 Jyotirlingas (self-manifested Shiva shrines), the story of the cosmic pillar of fire (Jyotirlinga — which Brahma and Vishnu could not find the beginning and end of), and detailed worship procedures for Shiva. The Shivalinga is explained as the symbol of the beginningless and endless cosmos.",
+      "crossRefs": ["god_003"]
+    },
+    {
+      "id": "pur_015",
+      "title": "12 Jyotirlingas — Sacred Shiva Shrines",
+      "type": "reference",
+      "tags": ["jyotirlinga", "12 jyotirlingas", "shiva shrines", "pilgrimage", "sacred"],
+      "content": "The 12 Jyotirlingas are the most sacred shrines of Shri Shiva, where he is said to have manifested as a column of light: 1. Somnath (Gujarat), 2. Mallikarjuna (Srisailam, Andhra Pradesh), 3. Mahakaleshwar (Ujjain, Madhya Pradesh), 4. Omkareshwar (Madhya Pradesh), 5. Kedarnath (Uttarakhand), 6. Bhimashankar (Maharashtra), 7. Kashi Vishwanath (Varanasi, Uttar Pradesh), 8. Trimbakeshwar (Nashik, Maharashtra), 9. Vaidyanath (Jharkhand), 10. Nageshwar (Gujarat), 11. Rameshwaram (Tamil Nadu), 12. Grishneshwar (Aurangabad, Maharashtra). Visiting all 12 is considered the supreme pilgrimage for Shiva devotees.",
+      "crossRefs": ["pur_014", "god_003", "loc_001"]
+    },
+    {
+      "id": "pur_016",
+      "title": "Vamana Purana",
+      "type": "scripture",
+      "tags": ["vamana purana", "dwarf avatar", "bali", "vishnu", "shakti"],
+      "content": "The Vamana Purana contains approximately 10,000 verses and is named after the Vamana (dwarf) avatar of Vishnu. It covers: the Vamana-Mahabali episode in detail, stories of Vishnu's other avatars, the origin of Shakti Peethas (sacred sites of the Goddess), stories of various demons and their defeat by gods, and descriptions of pilgrimage sites. It also contains a version of the story of Parvati's penance to win Shiva.",
+      "crossRefs": ["ava_009"]
+    },
+    {
+      "id": "pur_017",
+      "title": "Varaha Purana",
+      "type": "scripture",
+      "tags": ["varaha purana", "boar avatar", "vishnu", "earth", "bhumi devi"],
+      "content": "The Varaha Purana contains approximately 24,000 verses narrated by Vishnu in Varaha (boar) form to Bhumi Devi (Earth Goddess). It covers: cosmological descriptions, stories of devotees, pilgrimage sites (especially those near rivers), duties of different varnas, descriptions of festivals, yoga practices, and stories of Shiva and Vishnu. It contains an important section on the geography of Bharatavarsha (ancient India) and its sacred rivers.",
+      "crossRefs": ["ava_004"]
+    },
+    {
+      "id": "pur_018",
+      "title": "Brahmanda Purana",
+      "type": "scripture",
+      "tags": ["brahmanda purana", "cosmic egg", "universe", "devi", "lalita sahasranama"],
+      "content": "The Brahmanda Purana contains approximately 12,000 verses and is one of the ancient Puranas. It is named after the Brahmanda — the cosmic egg or universe. It contains the celebrated Lalita Sahasranama (1000 names of Goddess Lalita/Tripura Sundari) in the Lalitopakhyana section, one of the most revered texts in Tantra and Shaktism. It also covers cosmology, genealogies, the story of Parashurama, and descriptions of the cosmos.",
+      "crossRefs": ["god_004"]
+    },
+    {
+      "id": "pur_019",
+      "title": "Prahlada — Devotion Defying Death",
+      "type": "story",
+      "tags": ["prahlada", "devotee", "hiranyakashipu", "vishnu", "narasimha", "bhakti"],
+      "content": "Prahlada was the son of the demon king Hiranyakashipu but was born a pure devotee of Shri Vishnu. Despite his father's hatred for Vishnu, Prahlada continued his devotion from childhood. Hiranyakashipu tried to kill him in countless ways — throwing him from a cliff (caught by Vishnu), trampled by elephants (unharmed), drowned in the ocean (survived), sent serpents (slept among them peacefully), burned in fire (unharmed), given poison (turned to nectar), placed in boiling oil (unharmed). Each time, Vishnu protected him. Finally, when Hiranyakashipu challenged Prahlada's belief in Vishnu's omnipresence and struck a pillar, Narasimha appeared. Prahlada is celebrated as the supreme example of unshakeable devotion.",
+      "crossRefs": ["ava_005", "pur_001"]
+    },
+    {
+      "id": "pur_020",
+      "title": "Dhruva — The Pole Star",
+      "type": "story",
+      "tags": ["dhruva", "polar star", "devotee", "vishnu", "penance", "child devotee"],
+      "content": "Dhruva was a young prince who was insulted by his stepmother and not allowed to sit on his father's lap. His mother told him that only Vishnu could grant him what he desired. The 5-year-old Dhruva went to the forest and performed intense tapasya (austerity) meditating on Vishnu. Narada Muni guided him with the Dvadasha-akshari mantra ('Om Namo Bhagavate Vasudevaya'). After months of intense penance, Vishnu appeared and blessed him. Rather than asking for kingdom or revenge, Dhruva asked for a permanent place — and Vishnu placed him as the pole star (Dhruva Tara), which never moves and around which all stars revolve eternally.",
+      "crossRefs": ["pur_003", "god_001"]
+    }
+  ]
+}

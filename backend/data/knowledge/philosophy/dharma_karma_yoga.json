@@ -1,0 +1,94 @@
+{
+  "category": "philosophy",
+  "subcategory": "vedas_dharma_karma_yoga",
+  "entries": [
+    {
+      "id": "ved_001",
+      "title": "The Four Vedas",
+      "type": "scripture",
+      "tags": ["vedas", "rigveda", "yajurveda", "samaveda", "atharvaveda", "shruti", "four vedas"],
+      "content": "The four Vedas are the most ancient sacred scriptures of Hinduism and are considered Shruti (directly heard/revealed — not authored by humans). They were compiled by Veda Vyasa from an original single Veda. 1. Rigveda — The oldest (c. 1500–1200 BCE), containing 10,552 verses (mantras) in 10 Mandalas (books). Praises of gods, particularly Indra and Agni. 2. Yajurveda — Prose mantras for ritual yajnas. Divided into Shukla Yajurveda and Krishna Yajurveda. 3. Samaveda — Musical rendering of Rigvedic hymns; basis of Indian classical music. 4. Atharvaveda — Mantras for everyday life, healing, protection, and philosophy. Contains early references to Brahman (cosmic principle).",
+      "crossRefs": ["ved_002", "uph_001"]
+    },
+    {
+      "id": "ved_002",
+      "title": "Gayatri Mantra",
+      "type": "mantra",
+      "tags": ["gayatri mantra", "most sacred mantra", "surya", "vishwamitra", "rigveda", "daily prayer"],
+      "content": "The Gayatri Mantra is the most sacred and universal mantra of Hinduism, composed by Sage Vishwamitra. It is from the Rigveda (3.62.10). Full mantra: 'Om Bhur Bhuvaḥ Swaḥ | Tat Savitur Vareṇyaṃ | Bhargo Devasya Dhīmahi | Dhiyo Yo Naḥ Prachodayāt.' Meaning: 'We meditate on the transcendent glory of the Divine Light (Savitur — the Sun). May it illuminate our intellects (inspire our thoughts).' It is addressed to Savita (the Sun as the divine light of wisdom). It is chanted during Sandhyavandanam (morning/evening prayers), initiations (Upanayana), and spiritual practice.",
+      "crossRefs": ["ved_001", "rsh_002"]
+    },
+    {
+      "id": "phi_001",
+      "title": "Dharma — The Cosmic Law",
+      "type": "philosophy",
+      "tags": ["dharma", "righteousness", "duty", "cosmic law", "sanatana dharma", "moral order"],
+      "content": "Dharma is one of the four Purusharthas (goals of human life) and the foundational concept of Hinduism. It means: righteous conduct, duty, moral law, cosmic order, and truth. Different types: 1. Sanatana Dharma (eternal cosmic law — the foundation of the universe). 2. Varna Dharma (duties according to one's social role — Brahmin, Kshatriya, Vaishya, Shudra). 3. Ashrama Dharma (duties according to life stage — Brahmacharya, Grihastha, Vanaprastha, Sannyasa). 4. Svadharma (one's own personal duty). The Bhagavad Gita's core teaching is to follow one's Svadharma without attachment to results. 'Dharmo Rakshati Rakshitah' — Dharma protects those who protect it.",
+      "crossRefs": ["phi_002", "gita_003"]
+    },
+    {
+      "id": "phi_002",
+      "title": "Karma — The Law of Action",
+      "type": "philosophy",
+      "tags": ["karma", "action", "consequence", "rebirth", "samsara", "sanchita", "prarabdha", "kriyamana"],
+      "content": "Karma (from Sanskrit 'kri' = to do) is the law of cause and effect governing all action. Every action (physical, verbal, mental) creates a corresponding reaction. Types of Karma: 1. Sanchita Karma — accumulated karma from all past lives. 2. Prarabdha Karma — the portion of Sanchita that is 'ripe' and will be experienced in this life (cannot be changed, is the basis of one's birth circumstances). 3. Kriyamana/Agami Karma — karma being created right now through current actions. 4. Karma determines the cycle of rebirth (Samsara). The path to liberation (Moksha) is to exhaust Prarabdha while creating no new Agami Karma through selfless, egoless action (Nishkama Karma).",
+      "crossRefs": ["phi_001", "gita_003"]
+    },
+    {
+      "id": "phi_003",
+      "title": "Bhakti — The Path of Devotion",
+      "type": "philosophy",
+      "tags": ["bhakti", "devotion", "love", "god", "seva", "japa", "kirtan", "surrender"],
+      "content": "Bhakti (from Sanskrit 'bhaj' = to share, to love) is devotion and love for the Divine. It is considered the most accessible path to liberation in Kali Yuga. The Narada Bhakti Sutras define Bhakti as 'parama prema swarupa' — the form of supreme love. Nine forms of Bhakti (Navadha Bhakti): 1. Shravana (listening to God's stories), 2. Kirtana (singing praises), 3. Smarana (remembering), 4. Pada Sevana (serving the feet), 5. Archana (worship), 6. Vandana (bowing/prayer), 7. Dasya (servitude), 8. Sakhya (friendship), 9. Atma-nivedana (total surrender). Bhakti saints: Mirabai, Kabir, Tukaram, Chaitanya Mahaprabhu, Tulsidas, Surdas.",
+      "crossRefs": ["gita_004", "phi_001"]
+    },
+    {
+      "id": "phi_004",
+      "title": "Yoga — The Paths to Union",
+      "type": "philosophy",
+      "tags": ["yoga", "union", "karma yoga", "jnana yoga", "bhakti yoga", "raja yoga", "ashtanga"],
+      "content": "Yoga (from Sanskrit 'yuj' = to unite) means union of the individual consciousness with the Divine/Universal Consciousness. The four main paths: 1. Karma Yoga (Yoga of Action) — performing duties without attachment to results. 2. Jnana Yoga (Yoga of Knowledge) — discriminating between real and unreal, realizing Atman = Brahman. 3. Bhakti Yoga (Yoga of Devotion) — loving surrender to God. 4. Raja Yoga (Royal Yoga) — systematic meditation (Patanjali's 8 limbs: Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana, Samadhi). Hatha Yoga focuses on the body and energy. Kundalini Yoga works with the chakras (energy centers).",
+      "crossRefs": ["phi_001", "gita_003", "gita_010", "rsh_012"]
+    },
+    {
+      "id": "phi_005",
+      "title": "Moksha — Liberation",
+      "type": "philosophy",
+      "tags": ["moksha", "liberation", "freedom", "samsara", "nirvana", "mukti", "purushartha"],
+      "content": "Moksha (also called Mukti, liberation) is the fourth and ultimate Purushartha (goal of human life), beyond Artha (wealth), Kama (desire), and Dharma (duty). It is the permanent freedom from the cycle of birth and death (Samsara). Different philosophical schools define Moksha differently: Advaita Vedanta (Shankara) — realizing the non-dual identity of Atman with Brahman. Dvaita (Madhva) — eternal loving service to God in His divine abode. Vishishtadvaita (Ramanuja) — union with God while maintaining distinction. Yoga — Kaivalya (isolation of pure consciousness from Prakriti). Bhakti — dwelling in the presence of the Divine.",
+      "crossRefs": ["phi_002", "uph_010"]
+    },
+    {
+      "id": "phi_006",
+      "title": "Four Yugas — Cosmic Time Cycles",
+      "type": "reference",
+      "tags": ["yugas", "satya yuga", "treta yuga", "dvapara yuga", "kali yuga", "cosmic time", "ages"],
+      "content": "The four Yugas (cosmic ages) form one Mahayuga (great cycle): 1. Satya Yuga (Krita Yuga) — Golden Age (1,728,000 years). Dharma is complete (four feet). Humans live for 100,000 years. No disease, no sin. 2. Treta Yuga — Silver Age (1,296,000 years). Dharma has three feet. Rituals required for dharma. Ramayana occurred in this age. 3. Dvapara Yuga — Bronze Age (864,000 years). Dharma has two feet. Mahabharata occurred at its end. Krishna departed, beginning Kali Yuga. 4. Kali Yuga — Iron Age (432,000 years, started c. 3102 BCE). Dharma has one foot. Our current age — characterized by spiritual decline, materialism, and conflict. Kalki Avatar will end it.",
+      "crossRefs": ["ava_010", "phi_001"]
+    },
+    {
+      "id": "phi_007",
+      "title": "Atman and Brahman",
+      "type": "philosophy",
+      "tags": ["atman", "brahman", "self", "universal consciousness", "vedanta", "advaita"],
+      "content": "Atman is the individual self or soul — the pure, unchanging consciousness that is the true identity of every being. It is distinct from the body, mind, and ego (which are all temporary). Brahman is the ultimate reality — the infinite, eternal, all-pervading consciousness that is the source and ground of all existence. The relationship between Atman and Brahman is the central question of Vedanta. Advaita: Atman = Brahman (there is only one consciousness). Dvaita: Atman is eternal but separate from God (Brahman). Vishishtadvaita: Atman is a mode/attribute of Brahman, distinct but inseparable. The Upanishadic Mahavakya 'Aham Brahmasmi' directly asserts their identity.",
+      "crossRefs": ["uph_001", "uph_010", "phi_005"]
+    },
+    {
+      "id": "phi_008",
+      "title": "Vedic Cosmology — Creation of the Universe",
+      "type": "philosophy",
+      "tags": ["cosmology", "creation", "brahma", "hiranyagarbha", "cosmic egg", "shristi", "pralaya"],
+      "content": "Hindu cosmology describes an infinite, cyclically created and dissolved universe. In the beginning, there was only the Absolute (Brahman/Purush). From it arose Prakriti (material energy). Creation (Shristi) occurs when Brahma wakes from his sleep — one 'day of Brahma' lasts 4.32 billion years (1 Kalpa), during which the universe exists. One 'night of Brahma' lasts equally long — during which the universe is dissolved (Pralaya). Brahma's lifetime is 100 such 'years' = ~311 trillion years. After that, even Brahma dissolves and a new Brahma is born. The current universe is in the 51st year of Brahma. The Hiranyagarbha (golden cosmic egg) was the first form of the manifesting universe.",
+      "crossRefs": ["god_005", "phi_006"]
+    },
+    {
+      "id": "phi_009",
+      "title": "Chakras — Energy Centers",
+      "type": "philosophy",
+      "tags": ["chakras", "energy centers", "kundalini", "muladhara", "anahata", "sahasrara", "yoga"],
+      "content": "The chakra system describes seven primary energy centers (vortices of prana/life force) aligned along the spine, used in yoga and tantra. 1. Muladhara (Root Chakra) — at the base of spine; survival, grounding, earth element. 2. Svadhisthana (Sacral) — reproductive area; creativity, water. 3. Manipura (Solar Plexus) — navel; willpower, fire. 4. Anahata (Heart) — center; love, air. 5. Vishuddha (Throat) — communication, space/ether. 6. Ajna (Third Eye) — brow; intuition, light. 7. Sahasrara (Crown) — top of head; pure consciousness, liberation. Kundalini (the dormant cosmic energy coiled at Muladhara) is awakened through yoga and rises through all chakras to Sahasrara, leading to Samadhi.",
+      "crossRefs": ["phi_004"]
+    }
+  ]
+}

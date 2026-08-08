@@ -1,0 +1,217 @@
+{
+  "category": "deities",
+  "subcategory": "gods_goddesses",
+  "entries": [
+    {
+      "id": "god_001",
+      "title": "Shri Vishnu",
+      "type": "deity",
+      "tags": ["vishnu", "preserver", "narayan", "vaikuntha", "lakshmi", "trimurti", "dashavatar"],
+      "content": "Shri Vishnu (also called Narayan, Hari) is the Preserver of the universe and one of the Trinity (Trimurti) of Hinduism. His primary role is to preserve cosmic order (dharma) and restore balance when evil rises. He resides in Vaikuntha (celestial abode) resting on the cosmic serpent Adi Shesha in the Kshira Sagara (Ocean of Milk), with Goddess Lakshmi serving at his feet. He holds four attributes: Shankha (conch — Panchajanya), Chakra (discus — Sudarshana), Gada (mace — Kaumodaki), and Padma (lotus). He descends as Avatars (incarnations) to restore dharma — the most celebrated being the Dashavataras (10 Avatars).",
+      "spouse": "Goddess Lakshmi (Goddess of Wealth and Fortune)",
+      "abode": "Vaikuntha",
+      "vehicle": "Garuda (divine eagle)",
+      "crossRefs": ["god_002", "ava_001"]
+    },
+    {
+      "id": "god_002",
+      "title": "Goddess Lakshmi",
+      "type": "deity",
+      "tags": ["lakshmi", "goddess", "wealth", "fortune", "beauty", "vishnu wife", "shri", "padma"],
+      "content": "Goddess Lakshmi (also called Shri, Padma, Kamala) is the goddess of wealth, fortune, prosperity, beauty, and grace. She is the divine consort of Shri Vishnu. She is often depicted seated on a lotus flower, holding lotus flowers, and flanked by elephants pouring water over her. She emerged from the Samudra Manthan (churning of the cosmic ocean) and chose Vishnu as her husband. Her eight forms are called Ashta Lakshmi: Adi Lakshmi, Dhana Lakshmi, Dhanya Lakshmi, Gaja Lakshmi, Santana Lakshmi, Veera Lakshmi, Vijaya Lakshmi, and Vidya Lakshmi. Diwali is her most important festival.",
+      "spouse": "Shri Vishnu",
+      "abode": "Vaikuntha",
+      "crossRefs": ["god_001", "fest_001"]
+    },
+    {
+      "id": "god_003",
+      "title": "Shri Shiva",
+      "type": "deity",
+      "tags": ["shiva", "mahadev", "shankar", "neelkantha", "destroyer", "yogi", "trimurti", "kailash"],
+      "content": "Shri Shiva (also called Mahadev, Shankar, Maheshwara, Neelkantha) is the Destroyer (and Regenerator) in the Hindu Trinity. He is the Supreme Being in Shaivism. He is depicted as a yogi meditating on Mount Kailash, with a crescent moon on his matted hair, the Ganga flowing from his hair, a third eye on his forehead, a blue throat (Neelkantha — from drinking the Halahala poison during Samudra Manthan), a serpent Vasuki around his neck, tiger skin clothing, and ash on his body. He holds the Trishul (trident) and Damaru (drum). He is the husband of Goddess Parvati (and her fierce forms Kali and Durga). He is the father of Ganesha and Kartikeya.",
+      "spouse": "Goddess Parvati (Sati in earlier incarnation)",
+      "children": "Ganesha and Kartikeya (Murugan/Skanda)",
+      "abode": "Mount Kailash",
+      "vehicle": "Nandi (sacred bull)",
+      "crossRefs": ["god_004", "god_006", "pur_002"]
+    },
+    {
+      "id": "god_004",
+      "title": "Goddess Parvati",
+      "type": "deity",
+      "tags": ["parvati", "uma", "gauri", "shiva wife", "mother goddess", "shakti", "himavat daughter"],
+      "content": "Goddess Parvati (also called Uma, Gauri, Haimavati, Aparna) is the wife of Shri Shiva and the mother of Ganesha and Kartikeya. She is the daughter of Himavat (king of the Himalayas) and Mena. In her previous birth she was Sati (who immolated herself after her father Daksha insulted Shiva). She is the gentle, nurturing aspect of Shakti (divine feminine power). Her fierce manifestations include Durga, Kali, and Chamunda. She is considered the divine mother (Adi Shakti) and the personification of nature and the universe. The Shiva Parvati union represents the harmony of masculine and feminine cosmic principles.",
+      "spouse": "Shri Shiva",
+      "children": "Ganesha, Kartikeya (Skanda)",
+      "abode": "Mount Kailash",
+      "crossRefs": ["god_003", "god_005", "god_007"]
+    },
+    {
+      "id": "god_005",
+      "title": "Shri Brahma",
+      "type": "deity",
+      "tags": ["brahma", "creator", "trimurti", "four faces", "vedas", "lotus", "saraswati"],
+      "content": "Shri Brahma is the Creator of the universe and one of the Hindu Trinity (Trimurti). He has four heads (representing the four Vedas — Rig, Yajur, Sama, Atharva), four faces, and four arms. He is born from a lotus emerging from Vishnu's navel. He sits on a lotus, holds a water pot, rosary, and the Vedas. He is married to Goddess Saraswati (Goddess of Knowledge). Unlike Vishnu and Shiva, Brahma is worshipped in very few temples — legend says he was cursed by Shiva for lying. The most notable Brahma temple is at Pushkar, Rajasthan.",
+      "spouse": "Goddess Saraswati",
+      "abode": "Brahmaloka (Satyaloka)",
+      "vehicle": "Hamsa (swan)",
+      "crossRefs": ["god_006", "god_001"]
+    },
+    {
+      "id": "god_006",
+      "title": "Goddess Saraswati",
+      "type": "deity",
+      "tags": ["saraswati", "knowledge", "arts", "music", "veena", "white", "brahma wife", "learning"],
+      "content": "Goddess Saraswati is the goddess of knowledge, wisdom, arts, music, language, and speech. She is the consort of Shri Brahma. She is depicted wearing white, seated on a white lotus or a swan, holding a veena (musical instrument), a book (representing Vedas), a rosary, and sometimes a water pot. She is called Vani (speech), Sharada (giver of essence), and Vagdevi (goddess of speech). Her festival is Vasant Panchami (celebrated in spring). Students, artists, and scholars worship her for wisdom and creative inspiration. The river Saraswati (a dried sacred river mentioned in the Vedas) is named after her.",
+      "spouse": "Shri Brahma",
+      "vehicle": "Hamsa (swan) or peacock",
+      "crossRefs": ["god_005"]
+    },
+    {
+      "id": "god_007",
+      "title": "Goddess Durga",
+      "type": "deity",
+      "tags": ["durga", "mahishasura mardini", "goddess", "shakti", "navratri", "warrior goddess", "9 forms"],
+      "content": "Goddess Durga is the supreme warrior goddess and a fierce manifestation of Adi Shakti (divine feminine power). She was created by the combined energy (shakti) of all the gods to defeat the demon Mahishasura (the buffalo demon) who had conquered heaven and could not be killed by any male. Durga is depicted riding a lion or tiger, with 8 or 10 arms holding weapons given by various gods (Trishul, Chakra, Gada, Sword, Bow, etc.). She fought Mahishasura for 9 days and killed him on the 10th (Vijayadashami/Dussehra). The nine forms of Durga (Navadurga) are worshipped during Navratri: Shailputri, Brahmacharini, Chandraghanta, Kushmanda, Skandamata, Katyayani, Kalaratri, Mahagauri, and Siddhidatri.",
+      "crossRefs": ["god_004", "god_008", "fest_002"]
+    },
+    {
+      "id": "god_008",
+      "title": "Goddess Kali",
+      "type": "deity",
+      "tags": ["kali", "mahakali", "fierce", "time", "raktabija", "black goddess", "shakti"],
+      "content": "Goddess Kali is the most fierce and powerful form of Goddess Shakti (Parvati). She is the goddess of time, death, and transformation. She is depicted with dark blue or black skin, wild hair, a garland of severed heads, wearing a skirt of severed arms, with a sword dripping blood, standing on Shiva's body. She emerged from Durga's forehead to destroy the demon Raktabija (who multiplied from each drop of his blood). She drank all his blood before it could touch the ground, destroying him completely. She danced in victory until Shiva lay at her feet to calm her. She is worshipped especially in Bengal and is the patron goddess of Kolkata.",
+      "crossRefs": ["god_007", "god_004"]
+    },
+    {
+      "id": "god_009",
+      "title": "Shri Ganesha",
+      "type": "deity",
+      "tags": ["ganesha", "ganesh", "ganapati", "vinayaka", "elephant head", "first worshipped", "shiva son", "remover of obstacles"],
+      "content": "Shri Ganesha (also called Ganapati, Vinayaka, Vighnaharta) is the elephant-headed son of Shri Shiva and Parvati. He is the god of beginnings, wisdom, and the remover of obstacles. He is always worshipped first before any puja or auspicious event. He was created by Parvati from sandalwood paste while bathing, to guard her door. When Shiva's attendants (Ganas) could not stop him, Shiva himself confronted the boy and beheaded him. Heartbroken Parvati demanded his restoration. Shiva replaced his head with that of an elephant. He holds a modak (sweet), an ankusha (goad), a broken tusk (with which he wrote the Mahabharata), and a noose. His festival is Ganesh Chaturthi.",
+      "spouse": "Riddhi and Siddhi (prosperity and achievement)",
+      "children": "Shubha (auspiciousness) and Labha (profit)",
+      "vehicle": "Mushaka (mouse)",
+      "crossRefs": ["god_003", "god_004"]
+    },
+    {
+      "id": "god_010",
+      "title": "Shri Kartikeya (Murugan/Skanda)",
+      "type": "deity",
+      "tags": ["kartikeya", "murugan", "skanda", "kumara", "war god", "peacock", "vel", "south india"],
+      "content": "Shri Kartikeya (also called Murugan, Skanda, Kumara, Subramanya) is the god of war and the commander of the divine army (Devasena). He is the son of Shri Shiva and Parvati. He was born to kill the demon Tarakasura who could only be defeated by a son of Shiva. He is depicted riding a peacock, holding a Vel (divine spear/lance). He has six faces (Shanmukha — six-faced) representing his divine wisdom covering all directions. He is especially popular in South India (Tamil Nadu, Karnataka, Sri Lanka) where he is called Murugan. His major festivals are Thaipusam and Skanda Sashti.",
+      "parents": "Shri Shiva (father), Parvati (mother)",
+      "spouse": "Devasena (daughter of Indra) and Valli",
+      "vehicle": "Peacock (Paravani)",
+      "crossRefs": ["god_003", "god_004"]
+    },
+    {
+      "id": "god_011",
+      "title": "Shri Indra",
+      "type": "deity",
+      "tags": ["indra", "devendra", "king of gods", "rain", "thunderbolt", "vajra", "svarga", "devas"],
+      "content": "Shri Indra (also called Devendra, Sakra) is the king of the gods (Devas) and the ruler of Svarga (heaven). He is the god of rain, thunder, storms, and lightning. His weapon is the Vajra (thunderbolt), made from the bones of Sage Dadhichi. He rides the divine white elephant Airavata. He is often depicted in golden armor, holding the Vajra. In the Rigveda, he is the most important deity — the destroyer of Vritra (the drought demon). In the Puranas, he is often portrayed as jealous and insecure, frequently disturbing the penance of sages out of fear of being dethroned.",
+      "vehicle": "Airavata (white elephant)",
+      "weapon": "Vajra (thunderbolt)",
+      "abode": "Amaravati (capital of Svarga)",
+      "crossRefs": ["mbh_005", "god_001"]
+    },
+    {
+      "id": "god_012",
+      "title": "Shri Hanuman (as Deity)",
+      "type": "deity",
+      "tags": ["hanuman", "bajrangbali", "chiranjeevi", "rama devotee", "strength", "worship"],
+      "content": "Shri Hanuman is not just a character of the Ramayana but one of the most widely worshipped deities in Hinduism, especially for strength, courage, protection from evil, and removal of obstacles. He is a Chiranjivi (immortal) who lives in the current age (Kali Yuga) among devotees who chant Rama's name. The Hanuman Chalisa (40 verses) by Tulsidas is the most recited prayer in his honor. Tuesday is considered his day. Worshipping him is said to protect from negative energies, black magic, and fear. He bestows physical strength and mental endurance.",
+      "crossRefs": ["ram_005"]
+    },
+    {
+      "id": "god_013",
+      "title": "Surya — Sun God",
+      "type": "deity",
+      "tags": ["surya", "sun god", "solar", "aditya", "karna father", "savitri", "sandhyavandana"],
+      "content": "Shri Surya (also called Aditya, Savita, Ravi, Bhaskara) is the sun god and one of the primary deities of Hinduism. He is the father of Karna (from Kunti), Sugriva (from monkey mother), and Shani (Saturn). He rides a chariot pulled by 7 white horses, driven by Aruna (the dawn). He is the source of all light, life, and energy. The Gayatri Mantra is the most sacred prayer to Surya. Surya Namaskar (sun salutation) is a series of yoga postures performed at sunrise as worship. His temples include Konark (Odisha) and Modhera (Gujarat).",
+      "crossRefs": ["mbh_008", "ram_013"]
+    },
+    {
+      "id": "god_014",
+      "title": "Shri Yama — God of Death",
+      "type": "deity",
+      "tags": ["yama", "yamadeva", "dharmaraja", "death", "afterlife", "chitragupta", "dharma"],
+      "content": "Shri Yama (also called Yamadeva, Dharmaraja, Pitrupati) is the god of death and the lord of the dead. He maintains the records of all living beings and judges their deeds after death. His assistant Chitragupta keeps detailed accounts of all actions (karma) of every soul. After death, Yama sends souls to Swarga (heaven), Naraka (hell), or back to earth (rebirth) based on their karma. He is depicted with green skin, riding a buffalo, holding a Danda (staff) and Pasha (noose). He is considered the first mortal who died and therefore became the king of the dead. Yudhishthira of Mahabharata was his son.",
+      "vehicle": "Buffalo",
+      "crossRefs": ["mbh_004", "phi_001"]
+    },
+    {
+      "id": "god_015",
+      "title": "Shri Agni — Fire God",
+      "type": "deity",
+      "tags": ["agni", "fire god", "havan", "yajna", "messenger", "vedic deity"],
+      "content": "Shri Agni (Fire) is one of the most important Vedic deities and is invoked in every yajna (fire ritual). He is the divine messenger who carries offerings from earth to the gods. He is depicted with two heads, red-orange color, 7 tongues for consuming offerings. He rides a ram (Mesha). He is described as born from water (lightning), born in the forest (through fire sticks), and born in heaven (sun). He consumed the Khandava Forest in the Mahabharata at Arjuna's help (in exchange, he gave Arjuna the Gandiva bow and divine quiver). The Agni Pariksha (fire test) by Sita was conducted in his presence.",
+      "crossRefs": ["mbh_005", "ram_019"]
+    },
+    {
+      "id": "god_016",
+      "title": "Shri Varuna",
+      "type": "deity",
+      "tags": ["varuna", "water god", "ocean", "cosmic law", "rta", "vedic deity"],
+      "content": "Shri Varuna is the Vedic god of water, oceans, cosmic law (Rta), and truth. He is one of the Adityas. In the Rigveda, he is second only to Indra in importance — he is the all-seeing god who monitors human behavior and maintains cosmic order. He punishes those who break Rta (universal law) with disease. He rides a Makara (sea monster/crocodile). In the Puranic period, his importance shifted to that of the god of oceans and rivers. Arjuna obtained divine weapons and the Gandiva bow from Agni (with Varuna's assistance) in the Mahabharata.",
+      "crossRefs": ["god_015", "god_011"]
+    },
+    {
+      "id": "god_017",
+      "title": "Shri Vayu — Wind God",
+      "type": "deity",
+      "tags": ["vayu", "wind god", "prana", "bhima father", "hanuman father", "vital breath"],
+      "content": "Shri Vayu (also called Pavan, Maruta, Pranacharya) is the god of wind and the vital breath (Prana). He is the father of Bhima (through Kunti) and of Hanuman (through Anjana). He is the fastest of the gods. In the Vedas, he is closely associated with Indra. He is the carrier of fragrances and the giver of life-breath. The concept of Prana (vital energy) in yoga is an extension of his domain.",
+      "crossRefs": ["mbh_006", "ram_005"]
+    },
+    {
+      "id": "god_018",
+      "title": "Goddess Saraswati",
+      "type": "deity",
+      "tags": ["saraswati", "knowledge", "learning", "music", "arts", "brahma wife", "vasant panchami"],
+      "content": "Goddess Saraswati is the divine embodiment of knowledge, learning, arts, wisdom, and eloquence. As the wife of Brahma, she is the mother of the Vedas and all forms of knowledge. She is dressed in pure white (purity of knowledge), seated on a white lotus, and holds a veena (music), a book (scripture), and a rosary (japa). The swan (Hamsa) is her vehicle — symbolizing discrimination between the permanent and impermanent. Vasant Panchami (spring's fifth day) is her festival, when students worship books and instruments.",
+      "crossRefs": ["god_005", "god_006"]
+    },
+    {
+      "id": "god_019",
+      "title": "Shri Kubera",
+      "type": "deity",
+      "tags": ["kubera", "wealth", "treasurer", "yaksha", "north", "alaka", "lord of treasury"],
+      "content": "Shri Kubera (also called Dhanpati — Lord of Wealth) is the treasurer of the gods and the lord of Yakshas. He is one of the Ashtadikpalas (guardians of the eight directions), presiding over the North. He lives in the city of Alaka (in the Himalayas). He is depicted with a pot-belly, holding a money bag (or pomegranate), and riding Pushpaka Vimana (the flying vehicle later taken by Ravana). He is the half-brother of Ravana (both being grandsons of Pulastya Rishi).",
+      "crossRefs": ["ram_006"]
+    },
+    {
+      "id": "god_020",
+      "title": "Goddess Lakshmi — Eight Forms (Ashtalakshmi)",
+      "type": "deity",
+      "tags": ["ashtalakshmi", "eight lakshmi", "dhana", "dhanya", "gaja", "santana", "veera", "vijaya", "vidya", "adi"],
+      "content": "The eight forms of Goddess Lakshmi (Ashtalakshmi) represent eight types of prosperity: 1. Adi Lakshmi (Primal Lakshmi) — the original, primordial form. 2. Dhana Lakshmi — Goddess of monetary wealth and prosperity. 3. Dhanya Lakshmi — Goddess of agricultural wealth and food. 4. Gaja Lakshmi — Goddess of power and royal abundance (flanked by elephants). 5. Santana Lakshmi — Goddess of progeny and fertility. 6. Veera Lakshmi — Goddess of courage and valor. 7. Vijaya Lakshmi — Goddess of victory. 8. Vidya Lakshmi — Goddess of knowledge and education. All eight aspects are worshipped during Diwali and Fridays.",
+      "crossRefs": ["god_002"]
+    },
+    {
+      "id": "god_021",
+      "title": "Shri Nandi — Sacred Bull of Shiva",
+      "type": "deity",
+      "tags": ["nandi", "sacred bull", "shiva vehicle", "gatekeeper", "kailash"],
+      "content": "Shri Nandi (or Nandikeshvara) is the sacred bull who serves as the vehicle (vahana) and gatekeeper of Shri Shiva. He sits facing the Shivalinga in every Shiva temple, meditating on Shiva. He is considered the chief devotee and most intimate companion of Shiva. He is also the lord of all animals (Pashu-pati meaning Shiva = lord of animals, and Nandi = the loyal animal companion). In some traditions, Nandi was the son of Sage Shilada, who performed penance to get a child who would never die. Shiva himself became his son in the form of Nandi.",
+      "crossRefs": ["god_003"]
+    },
+    {
+      "id": "god_022",
+      "title": "Shri Garuda — Vehicle of Vishnu",
+      "type": "deity",
+      "tags": ["garuda", "eagle", "vishnu vehicle", "vinata son", "snake enemy", "nagaari"],
+      "content": "Shri Garuda is the divine eagle who serves as the vehicle (vahana) of Shri Vishnu. He is the son of Sage Kashyapa and Vinata (making him a half-brother to the Nagas/serpents, whom he is their natural enemy). He obtained amrita (nectar of immortality) from heaven to free his mother from servitude to Kadru (mother of serpents). Vishnu intercepted him and granted him immortality in exchange for becoming his vehicle. Garuda is the symbol of speed, power, freedom, and divine protection. Garuda Purana (about death and afterlife) is named after him.",
+      "crossRefs": ["god_001", "pur_009"]
+    },
+    {
+      "id": "god_023",
+      "title": "Samudra Manthan — The Cosmic Ocean Churning",
+      "type": "event",
+      "tags": ["samudra manthan", "ocean churning", "amrita", "nectar", "devas", "asuras", "mandara", "vasuki"],
+      "content": "The Samudra Manthan (Churning of the Cosmic Ocean) is one of the most famous events in Hindu mythology, described in the Vishnu Purana and Bhagavata Purana. The gods (Devas) and demons (Asuras) jointly churned the Kshira Sagara (Ocean of Milk) using Mount Mandara as a churning rod and the serpent Vasuki as a rope. Many treasures emerged: 1. Halahala (deadly poison) — drunk by Shiva, making his throat blue (Neelkantha). 2. Kamadhenu (wish-fulfilling cow). 3. Parijata (divine tree). 4. Airavata (divine elephant). 5. Ucchaihshravas (divine horse). 6. Dhanvantari (divine physician with amrita). 7. Goddess Lakshmi. 8. Amrita (nectar of immortality). Vishnu disguised as Mohini and distributed the amrita only to the gods.",
+      "crossRefs": ["god_001", "god_003", "god_002"]
+    }
+  ]
+}

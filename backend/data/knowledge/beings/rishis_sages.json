@@ -1,0 +1,102 @@
+{
+  "category": "beings",
+  "subcategory": "rishis_sages",
+  "entries": [
+    {
+      "id": "rsh_001",
+      "title": "Saptarishis — The Seven Great Sages",
+      "type": "reference",
+      "tags": ["saptarishis", "seven sages", "great rishis", "stars", "knowledge keepers"],
+      "content": "The Saptarishis (Seven Great Sages) are the supreme sages of Hinduism, who are said to be the mental sons of Brahma. They are responsible for preserving and transmitting the knowledge of the Vedas across cosmic cycles. In the current Manvantara (cosmic age), the Saptarishis are: 1. Kashyapa (progenitor of all beings), 2. Atri (father of Chandra/Moon), 3. Bharadvaja (father of Dronacharya), 4. Vishvamitra (sage who became Brahmarishi, teacher of Rama), 5. Gautama (husband of Ahalya), 6. Jamadagni (father of Parashurama), 7. Vasishtha (family priest of Rama). The seven stars of the Ursa Major (Big Dipper) are called Saptarishi Mandal in honor of them.",
+      "crossRefs": ["rsh_002", "rsh_003"]
+    },
+    {
+      "id": "rsh_002",
+      "title": "Vishwamitra",
+      "type": "character",
+      "tags": ["vishwamitra", "brahmarishi", "kshatriya sage", "gayatri mantra", "rama guru", "shakuntala"],
+      "content": "Vishwamitra (originally King Kaushika) is one of the most celebrated sages of Hinduism. He was born a Kshatriya king but performed such intense tapasya that he rose to the status of Brahmarishi (the highest sage rank), which was initially refused by Vasishtha but eventually granted. He composed the Gayatri Mantra (considered the most sacred mantra of Hinduism). He was the Guru of Shri Rama and Lakshmana, giving them divine weapons. He was also the father-figure of Shakuntala (born to Menaka). His rivalry with Vasishtha is one of the great spiritual contests of Hindu tradition.",
+      "crossRefs": ["rsh_001", "ram_021", "rsh_003"]
+    },
+    {
+      "id": "rsh_003",
+      "title": "Vasishtha",
+      "type": "character",
+      "tags": ["vasishtha", "brahmarishi", "kamadhenu", "brahmin", "rama guru", "arundhati"],
+      "content": "Sage Vasishtha is one of the Saptarishis and one of the most revered sages in Hinduism. He was the family priest (Rajguru) of the Solar Dynasty (Suryavansha), including Shri Rama. He is the author of many Rigvedic hymns. His wish-fulfilling cow Kamadhenu was the source of his conflict with Vishwamitra. He was the husband of the virtuous Arundhati (whose star appears beside the Saptarishis constellation). The Yoga Vasishtha (a philosophical text) records his teachings to young Rama on the nature of reality.",
+      "crossRefs": ["rsh_001", "rsh_002"]
+    },
+    {
+      "id": "rsh_004",
+      "title": "Sage Kashyapa",
+      "type": "character",
+      "tags": ["kashyapa", "progenitor", "all beings", "devas", "asuras", "nagas", "creator"],
+      "content": "Sage Kashyapa is one of the most important Saptarishis — considered the progenitor of all living beings. He was married to the 13 daughters of Daksha Prajapati. His wives gave birth to: Devas (from Aditi), Asuras/Daityas (from Diti), Nagas (from Kadru), Garuda and other birds (from Vinata), Gandharvas, trees, and all other beings. He is essentially the father of the entire creation. The Kashmir valley (Kashyapa-ira/Kashyap-mir) is named after him.",
+      "crossRefs": ["rsh_001", "bei_006", "god_022"]
+    },
+    {
+      "id": "rsh_005",
+      "title": "Sage Narada",
+      "type": "character",
+      "tags": ["narada", "divine messenger", "mischief", "devotion", "vina", "cosmic traveler"],
+      "content": "Sage Narada is the divine wandering sage who acts as a cosmic messenger and catalyst in Hindu stories. He is the son of Brahma, and a master of music and devotion. He carries a veena (lute) and constantly chants 'Narayan Narayan.' He travels freely between the three worlds and often triggers events that serve a higher cosmic purpose — leading devotees to divine grace. He converted the robber Ratnakar into Sage Valmiki. He is the author of the Narada Bhakti Sutras (the definitive text on devotion/Bhakti). Despite being sometimes seen as a troublemaker, he always acts for dharma.",
+      "crossRefs": ["ava_012", "pur_008"]
+    },
+    {
+      "id": "rsh_006",
+      "title": "Sage Durvasa",
+      "type": "character",
+      "tags": ["durvasa", "short temper", "curses", "boons", "amsha", "shiva"],
+      "content": "Sage Durvasa is a fierce sage known for his extremely short temper and powerful curses, but also for giving great boons to those who please him. He is considered a partial manifestation (amsha) of Shri Shiva. Famous incidents: He gave Kunti the mantra to invoke any deity (which she used to have the Pandavas). He cursed Shakuntala (causing King Dushyanta to forget her). He tested Yudhishthira's hospitality with his 10,000 disciples when the Pandavas had the Akshaya Patra (inexhaustible vessel). He cursed Indra's elephant for disrespecting a flower garland he had given — this led to the Samudra Manthan.",
+      "crossRefs": ["mbh_018", "god_023"]
+    },
+    {
+      "id": "rsh_007",
+      "title": "Sage Shukracharya",
+      "type": "character",
+      "tags": ["shukracharya", "shukra", "guru of asuras", "mritasanjivani", "planets", "venus"],
+      "content": "Shukracharya (also called Kavyamata, Shukra) is the preceptor (Guru) of the Asuras (demons). He possesses the secret of Mritasanjivani Vidya — the art of reviving the dead — which the gods' preceptor Brihaspati does not have. He is the son of Sage Bhrigu. He is identified with the planet Venus (Shukra). He was swallowed by Shiva but survived through Shiva's grace after his father Bhrigu's intense tapasya. He is the author of Shukra Niti, an important text on statecraft and ethics.",
+      "crossRefs": ["rsh_001"]
+    },
+    {
+      "id": "rsh_008",
+      "title": "Sage Agastya",
+      "type": "character",
+      "tags": ["agastya", "vindhya", "south india", "sage", "potbellied", "vatapi", "illvala"],
+      "content": "Sage Agastya is one of the most important sages in Hindu tradition, particularly revered in South India. He is a Saptarishi (in some lists). Key feats: He forced the Vindhya mountains to bow down and stay low (so the sun could travel), preventing them from blocking the sky. He drank the entire ocean to expose demons hiding there. He killed the demons Vatapi and Illvala (who turned guests into food and ate them). He was one of the earliest Vedic sages to settle in South India, spreading Vedic culture. The Agastya Muni temple in the Vindhyas is named after him. He is also associated with early Tamil grammar (Agattiyam).",
+      "crossRefs": ["rsh_001"]
+    },
+    {
+      "id": "rsh_009",
+      "title": "Sage Valmiki",
+      "type": "character",
+      "tags": ["valmiki", "adi kavi", "ramayana", "ratnakar", "transformation"],
+      "content": "Sage Valmiki is the Adi Kavi (First Poet) and composer of the Ramayana. Born as a Brahmin, he became a highway robber named Ratnakar due to his environment. After encountering Narada, he chanted Rama's name through years of meditation. When his meditation ended, an ant colony (valmika) had grown around him — he took the name Valmiki. He then composed the Ramayana in 24,000 verses. He gave Sita shelter when Rama exiled her, and his ashram was where Lava and Kusha were born and raised. He taught them the Ramayana they performed before Rama.",
+      "crossRefs": ["ram_015", "ram_004"]
+    },
+    {
+      "id": "rsh_010",
+      "title": "Sage Vyasa — Veda Vyasa",
+      "type": "character",
+      "tags": ["vyasa", "veda vyasa", "mahabharata author", "puranas compiler", "krishna dvaipayana"],
+      "content": "Maharishi Veda Vyasa (Krishna Dvaipayana Vyasa) is one of the seven Chiranjivi (immortals) of Hinduism. He compiled the four Vedas (Rigveda, Yajurveda, Samaveda, Atharvaveda), composed the Mahabharata (including the Bhagavad Gita), wrote the 18 Puranas and 18 Upapuranas, and the Brahma Sutras. He was born to Sage Parashara and Satyavati (on an island in the Yamuna river). His son Shuka narrated the Bhagavata Purana to Parikshit. He appears as an active character in the Mahabharata, blessing Sanjaya with divine vision to narrate the war to Dhritarashtra.",
+      "crossRefs": ["mbh_002", "mbh_010"]
+    },
+    {
+      "id": "rsh_011",
+      "title": "Sage Parashara",
+      "type": "character",
+      "tags": ["parashara", "vyasa father", "brihat parashara", "astrology", "jyotish"],
+      "content": "Sage Parashara is the father of Veda Vyasa and one of the great sages of Hinduism. He is the author of the Parashara Smriti (law codes) and the Brihat Parashara Hora Shastra — the foundational text of Hindu astrology (Jyotish). He was the grandson of Sage Vasishtha. He encountered Satyavati (daughter of a fisherman) while crossing the Yamuna river and with her blessing, fathered Vyasa in divine circumstances. He is remembered as one of the greatest compilers of the Vedas before Vyasa.",
+      "crossRefs": ["rsh_010", "rsh_003"]
+    },
+    {
+      "id": "rsh_012",
+      "title": "Maharishi Patanjali",
+      "type": "character",
+      "tags": ["patanjali", "yoga sutras", "grammar", "ayurveda", "ashtanga yoga"],
+      "content": "Maharishi Patanjali is one of the greatest sages of Hinduism, celebrated as the compiler of the Yoga Sutras — the foundational text of classical yoga. He also wrote the Mahabhashya (great commentary on Panini's grammar). The Yoga Sutras contain 196 aphorisms organized into 4 chapters (Padas) covering: Samadhi Pada (contemplation), Sadhana Pada (practice including Ashtanga Yoga — 8 limbs), Vibhuti Pada (superpowers through yoga), and Kaivalya Pada (liberation). Ashtanga Yoga: Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana, Samadhi.",
+      "crossRefs": ["phi_004"]
+    }
+  ]
+}

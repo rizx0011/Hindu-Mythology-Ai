@@ -1,0 +1,86 @@
+{
+  "category": "festivals",
+  "subcategory": "hindu_festivals",
+  "entries": [
+    {
+      "id": "fest_001",
+      "title": "Diwali — Festival of Lights",
+      "type": "festival",
+      "tags": ["diwali", "deepawali", "festival of lights", "lakshmi", "rama return", "kali puja"],
+      "content": "Diwali (Deepawali — 'row of lights') is the most widely celebrated Hindu festival. It is a 5-day festival celebrated in October/November (Kartik month). Origins and meanings: 1. Shri Rama's return to Ayodhya after 14 years of exile and defeating Ravana — people lit diyas (clay lamps) to welcome him. 2. Goddess Lakshmi's birthday (born from Samudra Manthan) — worshipped on Diwali night for wealth. 3. Victory of Narasimha over Hiranyakashipu. 4. Krishna killing Narakasura (celebrated as Naraka Chaturdashi). 5 days: Dhanteras (buy gold/silver), Naraka Chaturdashi, Diwali (main night — Lakshmi puja), Govardhan Puja, Bhai Dooj. Fireworks, sweets, and lighting of diyas are traditions.",
+      "crossRefs": ["god_002", "ram_003", "ava_005"]
+    },
+    {
+      "id": "fest_002",
+      "title": "Navratri and Durga Puja",
+      "type": "festival",
+      "tags": ["navratri", "durga puja", "nine nights", "nine goddesses", "devi", "garba", "vijayadashami"],
+      "content": "Navratri ('Nine Nights') is celebrated twice a year: Chaitra Navratri (spring, March/April) and Sharada Navratri (autumn, October). It celebrates the nine forms of Goddess Durga (Navadurga). Each day is dedicated to one form: 1. Shailputri, 2. Brahmacharini, 3. Chandraghanta, 4. Kushmanda, 5. Skandamata, 6. Katyayani, 7. Kalaratri, 8. Mahagauri, 9. Siddhidatri. The 10th day is Vijayadashami (Dussehra) — celebrates Durga's victory over Mahishasura and Rama's victory over Ravana. In Bengal, Durga Puja is a massive 4-day celebration with elaborate idols. Garba (dance) is performed in Gujarat during Navratri.",
+      "crossRefs": ["god_007", "pur_012"]
+    },
+    {
+      "id": "fest_003",
+      "title": "Mahashivaratri",
+      "type": "festival",
+      "tags": ["mahashivaratri", "shiva night", "great night", "fasting", "vigil", "shivalinga worship"],
+      "content": "Mahashivaratri ('Great Night of Shiva') is one of the most important Hindu festivals, dedicated to Shri Shiva. It falls on the 14th night of the dark fortnight in Phalguna month (February/March). Significance: The night when Shiva performed the cosmic dance (Tandava). The night when Shiva and Parvati were married. The night when Shiva swallowed the Halahala poison. Devotees fast all day, stay awake all night (jagarana), chant Om Namah Shivaya, and offer milk, honey, bel leaves (Bilva), and water to the Shivalinga. The 4 praharas (watches of the night) each represent one aspect of the cosmic cycle.",
+      "crossRefs": ["god_003"]
+    },
+    {
+      "id": "fest_004",
+      "title": "Onam — Kerala's Harvest Festival",
+      "type": "festival",
+      "tags": ["onam", "kerala", "mahabali", "vamana", "harvest", "pookkalam", "vallamkali"],
+      "content": "Onam is the most important festival of Kerala, celebrated in August/September (Chingam month — Malayalam new year). It celebrates the annual homecoming of the legendary demon king Mahabali (Bali), who was pushed to the underworld by the Vamana Avatar of Vishnu but granted permission to visit his beloved people once a year. Traditions: 10-day celebration, Pookkalam (flower rangoli), Vallam Kali (snake boat races), Onasadya (grand feast of 26+ dishes), Puli Kali (tiger dance), and folk songs. Onam represents Kerala's cultural identity and is celebrated by all communities.",
+      "crossRefs": ["ava_009"]
+    },
+    {
+      "id": "fest_005",
+      "title": "Holi — Festival of Colors",
+      "type": "festival",
+      "tags": ["holi", "colors", "spring", "holika", "prahlada", "radha krishna", "phalguna"],
+      "content": "Holi is the festival of colors, celebrated in February/March (Phalguna Purnima). Origins: 1. Prahlada's survival from Holika (who tried to burn him but was herself burned in a protective fire). Holika Dahan (bonfire) the night before Holi represents the burning of evil. 2. Krishna's playful celebration of spring with Radha and the Gopis (milkmaids) of Vrindavan. On Holi day, people celebrate with colored water and gulal (colored powder), forgetting social hierarchies. The Lathmar Holi of Barsana (near Mathura) is a famous traditional celebration.",
+      "crossRefs": ["pur_019", "mbh_010"]
+    },
+    {
+      "id": "fest_006",
+      "title": "Ganesh Chaturthi",
+      "type": "festival",
+      "tags": ["ganesh chaturthi", "ganesha festival", "vinayaka chaturthi", "maharashtra", "modak"],
+      "content": "Ganesh Chaturthi is the birthday festival of Shri Ganesha, celebrated in August/September (Bhadra Shukla Chaturthi). It is especially elaborate in Maharashtra and Goa. Traditions: Elaborate clay idols of Ganesha are installed in homes and public pandals for 1 to 11 days. Daily worship with 21 modaks (Ganesha's favorite sweet), chanting of Ganapati Atharvashirsha, cultural events. On the final day, idols are taken in procession and immersed in water (Ganesh Visarjan) — symbolizing Ganesha's return to Mount Kailash. The festival was popularized as a public event by Bal Gangadhar Tilak in 1893.",
+      "crossRefs": ["god_009"]
+    },
+    {
+      "id": "fest_007",
+      "title": "Janmashtami — Krishna's Birthday",
+      "type": "festival",
+      "tags": ["janmashtami", "krishna birthday", "midnight", "mathura", "vrindavan", "dahi handi"],
+      "content": "Janmashtami celebrates the birth of Shri Krishna on the 8th day of the dark fortnight in Bhadra month (August/September). Shri Krishna was born at midnight (the darkest hour of the night) in a prison in Mathura. Celebrations: Fasting all day until midnight, reading/listening to Krishna's stories (Bhagavata), elaborate 'raaslilas' (dramatic performances of Krishna's life), at midnight — the birth is celebrated with great joy, ringing of bells, blowing conch. Dahi Handi — human pyramid to break a pot of curd hanging high (imitating Krishna's butter-stealing). Mathura and Vrindavan have the most spectacular celebrations.",
+      "crossRefs": ["mbh_010", "ava_008"]
+    },
+    {
+      "id": "fest_008",
+      "title": "Ram Navami — Rama's Birthday",
+      "type": "festival",
+      "tags": ["ram navami", "rama birthday", "chaitra", "navami", "ayodhya", "solar dynasty"],
+      "content": "Ram Navami celebrates the birth of Shri Rama on the 9th day (Navami) of the bright fortnight of Chaitra (March/April). Shri Rama was born in Ayodhya to King Dasharatha and Queen Kaushalya at noon. Celebrations: Fasting, recitation of Ramayana or Ramcharitmanas, kirtans (devotional singing), processions with images of Rama, Sita, Lakshmana, and Hanuman. In Ayodhya (Rama's birthplace), celebrations are especially elaborate with chariot processions. The festival concludes the Chaitra Navratri celebrations.",
+      "crossRefs": ["ram_003", "ram_024"]
+    },
+    {
+      "id": "fest_009",
+      "title": "Kumbh Mela — World's Largest Gathering",
+      "type": "festival",
+      "tags": ["kumbh mela", "pilgrimage", "amrita kumbh", "prayagraj", "haridwar", "nashik", "ujjain"],
+      "content": "The Kumbh Mela is the world's largest religious gathering, held at four sacred river locations in rotation: Prayagraj (Triveni Sangam of Ganga, Yamuna, Saraswati), Haridwar (Ganga), Nashik (Godavari), and Ujjain (Shipra). The Maha Kumbh occurs every 12 years at Prayagraj; Ardh Kumbh every 6 years. Origin: During the Samudra Manthan, drops of amrita (nectar) fell at these four places. The most auspicious bath (Shahi Snan) on specific dates is believed to wash away all sins and free from the cycle of rebirth. The 2013 Kumbh Mela at Prayagraj was attended by 120 million people — the largest peaceful gathering in human history.",
+      "crossRefs": ["god_023", "loc_001"]
+    },
+    {
+      "id": "fest_010",
+      "title": "Makar Sankranti",
+      "type": "festival",
+      "tags": ["makar sankranti", "uttarayan", "sun festival", "harvest", "pongal", "lohri"],
+      "content": "Makar Sankranti is the festival celebrating the Sun's transit into Capricorn (Makar Rashi), marking the end of winter and the beginning of longer days (Uttarayan — northward journey of the sun). It is celebrated on January 14/15. Regional names: Pongal (Tamil Nadu — 4-day harvest festival), Lohri (Punjab — bonfire festival, usually day before), Uttarayan (Gujarat — kite festival), Bihu (Assam). Mythological significance: Bhishma waited on his bed of arrows for Uttarayan (northward sun) to depart his body — Uttarayan is considered the most auspicious time for death (Devayan marg — path of the gods).",
+      "crossRefs": ["mbh_013", "god_013"]
+    }
+  ]
+}

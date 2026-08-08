@@ -1,0 +1,102 @@
+{
+  "category": "weapons",
+  "subcategory": "astras_shastras",
+  "entries": [
+    {
+      "id": "wep_001",
+      "title": "Brahmastra",
+      "type": "weapon",
+      "tags": ["brahmastra", "brahma weapon", "most powerful", "ultimate weapon", "drona", "ashwatthama"],
+      "content": "The Brahmastra is the most devastating weapon in Hindu mythology, created by Brahma (the Creator). It is capable of destroying all creation if misused. It was invoked through specific mantras (not physical shooting). Famous uses: Drona used it, taught it to Arjuna and Ashwatthama. After the Kurukshetra War, Ashwatthama released Brahmastra against Uttara's womb (to destroy Parikshit, the Pandava heir). Arjuna also released Brahmastra in response. The gods intervened. Both were commanded to recall their weapons. Arjuna could recall it; Ashwatthama could not, so Vyasa directed the weapon to abort the child. Shri Krishna revived Parikshit in the womb. Ashwatthama was cursed.",
+      "crossRefs": ["mbh_012", "mbh_011"]
+    },
+    {
+      "id": "wep_002",
+      "title": "Pashupatastra",
+      "type": "weapon",
+      "tags": ["pashupatastra", "shiva weapon", "arjuna", "ultimate", "destructive"],
+      "content": "The Pashupatastra is the most powerful personal weapon of Shri Shiva (Pashupati — Lord of Animals). It can destroy all creation if released without proper cause. Arjuna received this weapon directly from Shiva after performing tapasya (penance) in the Himalayas during the Pandavas' exile. Shiva first tested Arjuna disguised as a hunter, and Arjuna fought him believing it was a human. When Arjuna's arrows had no effect, he recognized Shiva. Shiva granted him the Pashupatastra and other divine weapons. Arjuna never used it in the Kurukshetra War as it was too destructive.",
+      "crossRefs": ["mbh_005", "god_003"]
+    },
+    {
+      "id": "wep_003",
+      "title": "Sudarshana Chakra",
+      "type": "weapon",
+      "tags": ["sudarshana chakra", "vishnu", "krishna", "discus", "divine weapon", "spinning"],
+      "content": "The Sudarshana Chakra is the spinning discus weapon of Shri Vishnu (and Shri Krishna). It is described as a blazing, golden, spinning disc of divine energy that can cut through anything. It is a self-returning weapon — after striking the target it returns to Vishnu's finger. 'Sudarshana' means 'auspicious vision.' It was used by Krishna in the Mahabharata and Bhagavata Purana. The Sudarshana Chakra cannot be stopped by any ordinary force.",
+      "crossRefs": ["god_001", "mbh_010"]
+    },
+    {
+      "id": "wep_004",
+      "title": "Gandiva — Arjuna's Divine Bow",
+      "type": "weapon",
+      "tags": ["gandiva", "arjuna", "bow", "agni", "varuna", "divine bow", "never tired"],
+      "content": "Gandiva is the divine bow of Arjuna — the most powerful bow in the Mahabharata. It was originally owned by Brahma (1,000 years), then Prajapati (503 years), Indra (85 years), Soma (500 years), and then Varuna (100 years). Agni gifted it to Arjuna (along with an inexhaustible quiver and two white horses) when Arjuna helped him burn the Khandava forest. Gandiva never tired the archer, never missed the target, and was the equal of one hundred thousand ordinary bows. Arjuna's epithet Gandivi ('bearer of Gandiva') derives from this bow.",
+      "crossRefs": ["mbh_005"]
+    },
+    {
+      "id": "wep_005",
+      "title": "Trishul — Shiva's Trident",
+      "type": "weapon",
+      "tags": ["trishul", "trident", "shiva", "three prongs", "divine weapon", "parvati"],
+      "content": "The Trishul (trident) is the primary weapon of Shri Shiva. Its three prongs represent: creation (Brahma), preservation (Vishnu), and destruction (Shiva) — the three aspects of divine power. Also: past, present, and future; or the three qualities (sattva, rajas, tamas). Shiva used the Trishul to kill the demon Andhaka and also to destroy the Tripura (three aerial cities of the demons). Goddess Durga received the Trishul as her weapon from Shiva when she was created to fight Mahishasura. The Trishul is one of the most recognizable symbols of Shiva.",
+      "crossRefs": ["god_003", "god_007"]
+    },
+    {
+      "id": "wep_006",
+      "title": "Kaumodaki — Vishnu's Mace",
+      "type": "weapon",
+      "tags": ["kaumodaki", "gada", "mace", "vishnu", "krishna", "shakti"],
+      "content": "Kaumodaki is the divine mace (gada) of Shri Vishnu and Shri Krishna. It is a personified weapon (considered a devi/goddess). It is described as golden with jeweled rings and capable of destroying entire armies with a single blow. The Gada (mace) is also the primary weapon of Bhima in the Mahabharata. Bhima killed all 100 Kauravas and ultimately Duryodhana with his mace.",
+      "crossRefs": ["god_001", "mbh_006"]
+    },
+    {
+      "id": "wep_007",
+      "title": "Pinaka — Shiva's Bow and Rama's Test",
+      "type": "weapon",
+      "tags": ["pinaka", "shiva bow", "rama", "sita swayamvara", "bow breaking"],
+      "content": "Pinaka is the divine bow of Shri Shiva, also called the Shiva Dhanus. Shri Rama strung (and broke) this bow at Sita's swayamvara in Mithila, winning her hand in marriage. No other suitor could even lift the bow. This bow was kept by King Janaka, entrusted to him by the gods. A second Pinaka (Saranga) — Vishnu's bow — was later given to Rama by Parashurama as a challenge, and Rama effortlessly strung it, proving his divine nature to the surprised Parashurama.",
+      "crossRefs": ["ram_003", "mbh_021"]
+    },
+    {
+      "id": "wep_008",
+      "title": "Vajra — Indra's Thunderbolt",
+      "type": "weapon",
+      "tags": ["vajra", "thunderbolt", "indra", "dadhichi", "demon vritra", "lightning"],
+      "content": "The Vajra (thunderbolt) is the primary weapon of Shri Indra — the king of gods. It was created from the bones of Sage Dadhichi (who willingly gave his bones to the gods when Indra's old thunderbolt was not powerful enough). The Vajra was used to slay the great demon Vritra who had blocked all the rivers of the world. Vritra's death released the pent-up waters and restored life to the earth. The Vajra also represents the ultimate indestructibility — the adamantine quality of enlightened awareness in Buddhist philosophy (Diamond/Vajrayana).",
+      "crossRefs": ["god_011"]
+    },
+    {
+      "id": "wep_009",
+      "title": "Vel — Kartikeya's Divine Lance",
+      "type": "weapon",
+      "tags": ["vel", "lance", "spear", "kartikeya", "murugan", "parvati gift", "tarakasura"],
+      "content": "The Vel is the divine lance/spear of Shri Kartikeya (Murugan). It was given to Kartikeya by Goddess Parvati as a weapon to destroy the demon Tarakasura. The Vel is one of the most important sacred objects in South Indian Shaiva tradition. In Tamil tradition, the Vel represents Jnana Shakti (the power of wisdom that destroys ignorance). During Thaipusam, devotees carry Vel-shaped kavadis (burdens) as an act of devotion to Murugan.",
+      "crossRefs": ["god_010"]
+    },
+    {
+      "id": "wep_010",
+      "title": "Nagastra — Serpent Missile",
+      "type": "weapon",
+      "tags": ["nagastra", "serpent weapon", "karna", "arjuna", "serpent king", "ashvasen"],
+      "content": "The Nagastra is a missile that transforms into a massive serpent upon release. In the Mahabharata, the serpent Ashvasen (whose mother was killed in the burning of Khandava forest) asked Karna to use the Nagastra against Arjuna. Karna agreed but promised to use it only once (as per warrior's code). During the battle, Karna launched the Nagastra at Arjuna's neck. Shri Krishna pressed down on the chariot with his foot, sinking it a hand's breadth into the ground — the Nagastra grazed Arjuna's crown (Kiriti) instead of killing him, and missed its target.",
+      "crossRefs": ["mbh_008", "mbh_005"]
+    },
+    {
+      "id": "wep_011",
+      "title": "Vasavi Shakti — Karna's One-Time Divine Spear",
+      "type": "weapon",
+      "tags": ["vasavi shakti", "karna", "indra", "ghatotkacha", "one-time", "divine spear"],
+      "content": "The Vasavi Shakti was a divine spear given to Karna by Indra in exchange for Karna's Kavach and Kundala (divine armor and earrings). Indra granted this one-time weapon that could kill any single target unerringly. Karna had saved it specifically to kill Arjuna. However, on the 14th night of the war, Ghatotkacha was causing massive destruction of the Kaurava army. Under pressure, Karna used the Vasavi Shakti to kill Ghatotkacha. This preserved Arjuna's life but left Karna without his ultimate weapon when he faced Arjuna.",
+      "crossRefs": ["mbh_008", "mbh_028"]
+    },
+    {
+      "id": "wep_012",
+      "title": "Parashu — Parashurama's Axe",
+      "type": "weapon",
+      "tags": ["parashu", "axe", "parashurama", "divine axe", "shiva gift"],
+      "content": "The Parashu (divine battle-axe) is the primary weapon of Parashurama — the sixth Avatar of Vishnu. It was given to him by Shri Shiva after he performed intense tapasya. With this axe, Parashurama single-handedly cleared the earth of all corrupt Kshatriyas 21 times. He also threw it into the sea to claim the Konkan coastal land (Kerala/Goa/Karnataka). His name 'Parashu-Rama' literally means 'Rama (joyful one) with the Parashu (axe).' The axe is a symbol of cutting through the ego and worldly attachments.",
+      "crossRefs": ["mbh_021", "ava_006"]
+    }
+  ]
+}

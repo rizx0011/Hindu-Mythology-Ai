@@ -1,0 +1,46 @@
+{
+  "category": "timelines",
+  "subcategory": "hindu_timelines",
+  "entries": [
+    {
+      "id": "tim_001",
+      "title": "Four Yugas — Cosmic Timeline",
+      "type": "timeline",
+      "tags": ["yugas", "timeline", "satya yuga", "treta yuga", "dvapara yuga", "kali yuga", "cosmic time"],
+      "content": "The cosmic timeline of the four Yugas in one Mahayuga (4,320,000 years total): Satya Yuga (1,728,000 years) — no sin, dharma complete, humans live 100,000 years. Treta Yuga (1,296,000 years) — Ramayana, Vamana avatar, Parashurama. Dvapara Yuga (864,000 years) — Mahabharata, Krishna's life, end of Dwapara marks Krishna's departure (c. 3102 BCE by traditional reckoning). Kali Yuga (432,000 years) — current age, began when Krishna left earth (~3102 BCE). As of 2024, about 5,126 years of Kali Yuga have elapsed, with 426,874 years remaining. Kalki Avatar will come at the end of Kali Yuga.",
+      "crossRefs": ["phi_006", "ava_010"]
+    },
+    {
+      "id": "tim_002",
+      "title": "Ramayana Timeline",
+      "type": "timeline",
+      "tags": ["ramayana timeline", "treta yuga", "rama life", "events sequence"],
+      "content": "Key Ramayana events in sequence: Rama's birth in Ayodhya (Chaitra Navami) → Training under Vishwamitra, killing Tadaka → Sita's swayamvara (Rama strings Pinaka bow) → Marriage → Kaikeyi's boon, 14-year exile decree → Rama, Sita, Lakshmana enter forest → Forest life (Chitrakoot, Panchavati) → Surpanakha's nose cut → Ravana's plan, golden deer Maricha → Sita abducted → Jatayu's sacrifice → Shabari meets Rama → Meeting Hanuman and Sugriva → Killing Vali → Hanuman's ocean leap (Sundara Kanda) → Lanka Dahan → War: 9 days of fighting, Lakshmana revived, Kumbhakarna and Indrajit killed → Ravana's death on 10th day → Return to Ayodhya (Pushpaka Vimana) → Ram Rajya → Sita's exile → Lava-Kusha born → Ramayana sung before Rama → Sita's return to earth.",
+      "crossRefs": ["ram_001", "ram_002"]
+    },
+    {
+      "id": "tim_003",
+      "title": "Mahabharata Timeline",
+      "type": "timeline",
+      "tags": ["mahabharata timeline", "kurukshetra war", "events sequence", "pandavas"],
+      "content": "Key Mahabharata events: Shantanu-Ganga union, Bhishma's birth and oath → Shantanu-Satyavati, Chitrangada, Vichitravirya → Vyasa fathers Dhritarashtra, Pandu, Vidura (Niyoga) → Pandu's curse, Pandavas born in forest → Kuru princes' education (Dronacharya) → Ekalavya's thumb → Swayamvara of Draupadi, Arjuna wins → Khandavaprastha gifted, Indraprastha built → Rajasuya Yajna, Yudhishthira becomes emperor → Dice game, Draupadi's humiliation → 12 years forest exile + 1 year incognito (Virata kingdom) → Failed peace talks (Krishna as Shanti Doot) → Kurukshetra War (18 days): Bhishma (10 days), Drona (5 days), Karna (2 days), Shalya (1 day), Duryodhana's final battle → Post-war: Ashwatthama's night raid, Pandava victory → Yudhishthira crowned → Ashvamedha Yajna → Mausala Parva (Yadavas destroyed) → Pandavas' Great Journey, ascent to heaven.",
+      "crossRefs": ["mbh_001", "mbh_003"]
+    },
+    {
+      "id": "tim_004",
+      "title": "Kurukshetra War — 18 Days",
+      "type": "timeline",
+      "tags": ["kurukshetra", "18 days", "day by day", "war timeline", "commanders"],
+      "content": "The 18-day Kurukshetra War day by day: Days 1-10 (Bhishma as Kaurava commander) — Massive battles, many heroes fall. Day 10: Bhishma falls on a bed of arrows due to Shikhandi-Arjuna. Days 11-15 (Drona as commander) — Abhimanyu killed in Chakravyuha (Day 13). Drona killed by Dhrishtadyumna (Day 15) after false news about Ashwatthama. Days 16-17 (Karna as commander) — Day 17: Karna vs Arjuna — Karna's chariot wheel sinks, Arjuna kills him while his wheel is stuck. Day 18 (Shalya as commander) — Shalya killed. Duryodhana flees to Dvaipayana lake. Final mace battle: Bhima strikes Duryodhana's thigh. Sanjaya narrates the entire war to Dhritarashtra with divine vision given by Vyasa.",
+      "crossRefs": ["mbh_003", "mbh_013"]
+    },
+    {
+      "id": "tim_005",
+      "title": "Krishna's Life Timeline",
+      "type": "timeline",
+      "tags": ["krishna life", "timeline", "mathura", "vrindavan", "dwarka", "mahabharata"],
+      "content": "Shri Krishna's life events: Born in Mathura prison (Devaki + Vasudeva) on Bhadra Krishna Ashtami (Janmashtami) → Transferred secretly to Gokul → Childhood in Gokul/Vrindavan (killing Putana, Trinavarta, Shakatasura, Aghasura, Bakasura, Dhenukasura, lifting Govardhan) → Kamsa's wrestling tournament → Kamsa killed → Mathura freed → Education at Sandipani Muni's ashram → Founded Dwarka (shifted Yadavas from Mathura) → Married Rukmini (kidnapped from Vidarbha) + other queens → Syamantaka jewel episode → Killing Narakasura, freeing 16,100 women → Mahabharata War (as charioteer and guide) → Bhagavad Gita delivered → Post-war events → Balarama and Yadavas fight (Mausala Parva, 36 years after war) → Krishna's departure (arrow in his heel by hunter Jara).",
+      "crossRefs": ["mbh_010", "ava_008"]
+    }
+  ]
+}

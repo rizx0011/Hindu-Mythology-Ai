@@ -1,0 +1,70 @@
+{
+  "category": "locations",
+  "subcategory": "sacred_places",
+  "entries": [
+    {
+      "id": "loc_001",
+      "title": "Char Dham — Four Sacred Abodes",
+      "type": "location",
+      "tags": ["char dham", "four sacred sites", "badrinath", "dwarka", "puri", "rameswaram", "pilgrimage"],
+      "content": "The Char Dham (four divine abodes) are the four most sacred pilgrimage sites in Hinduism, one at each geographical corner of India, established by Adi Shankaracharya: 1. Badrinath (North — Uttarakhand) — Temple of Vishnu in the Himalayas. 2. Dwarka (West — Gujarat) — Krishna's kingdom city by the sea. 3. Puri (East — Odisha) — Jagannath temple, a form of Krishna/Vishnu. 4. Rameswaram (South — Tamil Nadu) — Shiva temple, where Rama worshipped before crossing to Lanka; connected to Ram Setu. Completing the Char Dham pilgrimage is considered to grant liberation (Moksha).",
+      "crossRefs": ["loc_002", "ram_014"]
+    },
+    {
+      "id": "loc_002",
+      "title": "Varanasi (Kashi) — The Eternal City",
+      "type": "location",
+      "tags": ["varanasi", "kashi", "benares", "shiva city", "ganga", "moksha", "oldest city"],
+      "content": "Varanasi (also called Kashi or Benares) is the holiest city in Hinduism and one of the world's oldest continuously inhabited cities. It is the city of Shri Shiva — believed to be the place where even the most sinful person who dies here receives liberation (Moksha) through Shiva whispering the Taraka Mantra in their ear. The city sits on the banks of the sacred Ganga river. Key sites: Kashi Vishwanath Temple (one of the 12 Jyotirlingas), Ganga Ghats (Dashashwamedh Ghat, Manikarnika Ghat), Sarnath (where Buddha gave his first teaching). Mark Twain called it 'older than history, older than tradition, older even than legend.'",
+      "crossRefs": ["god_003", "pur_015"]
+    },
+    {
+      "id": "loc_003",
+      "title": "Ayodhya — Birthplace of Rama",
+      "type": "location",
+      "tags": ["ayodhya", "rama birthplace", "uttar pradesh", "sacred city", "faizabad"],
+      "content": "Ayodhya is the holy city on the banks of the Sarayu river in Uttar Pradesh, revered as the birthplace of Shri Rama. It is one of the seven sacred cities (Sapta Puri) of Hinduism. Key sites: Ram Janmabhoomi (birthplace of Rama), Hanuman Garhi, Kanak Bhavan (Sita Rasoi), and numerous temples. Ram Navami is the biggest festival. The recent Ram Mandir (consecrated January 2024) is a grand temple built at the exact birthplace of Rama. Ayodhya is described in the Valmiki Ramayana as a prosperous city with magnificent palaces.",
+      "crossRefs": ["ram_003", "ram_020"]
+    },
+    {
+      "id": "loc_004",
+      "title": "Mathura and Vrindavan — Krishna's Land",
+      "type": "location",
+      "tags": ["mathura", "vrindavan", "krishna", "govardhan", "braj", "yamuna", "gokul"],
+      "content": "Mathura is the birthplace of Shri Krishna (born in Kamsa's prison). Vrindavan (forest of Vrinda/Tulasi) is where Krishna spent his childhood and youth with Radha and the Gopis. The entire region (Braj Mandal) is considered supremely sacred in Vaishnavism. Key sites: Krishna Janmabhoomi Temple (Mathura), Banke Bihari Temple (Vrindavan), Prem Mandir, Govardhan Hill (which Krishna lifted to protect villagers from Indra's rain), Radha Kund (a sacred lake). The Govardhan Puja (day after Diwali) celebrates Krishna lifting Govardhan Hill.",
+      "crossRefs": ["mbh_010", "ava_008"]
+    },
+    {
+      "id": "loc_005",
+      "title": "Puri — Jagannath Kshetra",
+      "type": "location",
+      "tags": ["puri", "jagannath", "odisha", "rath yatra", "chariot festival", "sea"],
+      "content": "Puri (in Odisha) is the abode of Shri Jagannath (a form of Vishnu/Krishna with a distinctive round-eyed wooden image). It is one of the Char Dhams and a major pilgrimage site. The annual Rath Yatra (Chariot Festival) is the most spectacular event — the three deities (Jagannath, Balabhadra, Subhadra) are placed on three giant wooden chariots (up to 45 feet tall) and pulled through the streets by hundreds of thousands of devotees. The wheels of Jagannath's chariot (Juggernaut) were so massive that the word 'juggernaut' entered the English language.",
+      "crossRefs": ["loc_001", "god_001"]
+    },
+    {
+      "id": "loc_006",
+      "title": "Kedarnath and Badrinath",
+      "type": "location",
+      "tags": ["kedarnath", "badrinath", "uttarakhand", "himalayas", "jyotirlinga", "char dham"],
+      "content": "Kedarnath is one of the 12 Jyotirlingas and among the holiest Shiva shrines, located at 3,583m elevation in the Garhwal Himalayas (Uttarakhand). After the Kurukshetra War, the Pandavas sought Shiva's forgiveness but he eluded them. Shiva dove into the earth at Kedarnath (his hump/back appearing) — the Kedarnath Shivalinga represents Shiva's hump. Other body parts appeared at four more sites (Panch Kedar). Badrinath (dedicated to Vishnu as Badrinarayan) is also nearby — it is the northern Char Dham site at 3,133m. Both are only accessible in summer due to heavy snowfall.",
+      "crossRefs": ["loc_001", "pur_015"]
+    },
+    {
+      "id": "loc_007",
+      "title": "Tirupati — Venkateswara Temple",
+      "type": "location",
+      "tags": ["tirupati", "venkateswara", "balaji", "andhra pradesh", "richest temple", "vishnu"],
+      "content": "The Venkateswara Temple in Tirupati (Tirumala hills, Andhra Pradesh) is the richest and most visited Hindu temple in the world, receiving 50,000-100,000 pilgrims daily. The presiding deity is Shri Venkateswara (a form of Vishnu, also called Balaji or Srinivasa). According to Puranic accounts, Vishnu is said to have taken a loan from Kubera (to fund his marriage to Padmavati) and lives here repaying the debt — devotees offer money/gold to help. The temple receives over 650 crore (6.5 billion) rupees per year in donations.",
+      "crossRefs": ["god_001"]
+    },
+    {
+      "id": "loc_008",
+      "title": "Shakti Peethas",
+      "type": "location",
+      "tags": ["shakti peetha", "devi", "sati", "51 shrines", "goddess", "sacred sites"],
+      "content": "The Shakti Peethas are 51 (or 108) sacred shrines of the Goddess, located across the Indian subcontinent. Their origin: After Sati (Parvati's previous birth) immolated herself at Daksha's yajna, Shiva carried her body in grief across the universe. Vishnu used his Sudarshana Chakra to cut her body into 51 pieces, which fell at different locations — each became a sacred site. Major Shakti Peethas: Kamakhya (Assam — most powerful, seat of Tantric tradition), Kalighat (Kolkata — Kali temple), Vaishno Devi (Jammu), Hinglaj (Pakistan), Ambaji (Gujarat), Jwala Ji (Himachal Pradesh).",
+      "crossRefs": ["god_004", "god_007", "god_008"]
+    }
+  ]
+}

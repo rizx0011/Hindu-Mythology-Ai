@@ -1,0 +1,574 @@
+{
+  "characters": [
+    {
+      "id": "krishna",
+      "name": "Shri Krishna",
+      "parents": "Vasudeva and Devaki (raised by Nanda and Yashoda)",
+      "children": "Pradyumna, Samba, and others",
+      "spouse": "Rukmini, Satyabhama, Jambavati, and others (8 principal wives)",
+      "kingdom": "Dwaraka (originally Mathura)",
+      "teacher": "Sandipani Muni",
+      "weapons": "Sudarshan Chakra, Kaumodaki Gada, Panchajanya Shankha",
+      "important_events": "Cousin and advisor to Pandavas, delivered the Bhagavad Gita to Arjuna on the battlefield of Kurukshetra, served as Arjuna's charioteer, protected Draupadi during Cheer Haran, acted as a peace envoy to Hastinapur.",
+      "death_details": "Died in Prabhas Kshetra due to an arrow shot by a hunter named Jara, which fulfilled Gandhari's curse that his clan (Yadavas) would perish and he would die in a forest.",
+      "relationships": "Cousin of Pandavas and Kauravas, brother of Balarama and Subhadra, best friend of Arjuna."
+    },
+    {
+      "id": "arjuna",
+      "name": "Arjuna",
+      "parents": "Pandu and Kunti (spiritually begotten by Indra)",
+      "children": "Abhimanyu, Iravan, Babruvahana, Shrutakarma",
+      "spouse": "Draupadi, Subhadra, Ulupi, Chitrangada",
+      "kingdom": "Indraprastha (later Hastinapur)",
+      "teacher": "Dronacharya",
+      "weapons": "Gandiva Bow, Pashupatastra, Brahmashira",
+      "important_events": "Won Draupadi's swayamvar, received the Gita from Krishna, undertook a pilgrimage to acquire celestial weapons from Shiva and Indra, killed Bhishma (using Shikhandi), Jayadratha, and Karna during the Kurukshetra War.",
+      "death_details": "Died during the final journey (Mahaprasthanika Parva) of the Pandavas in the Himalayas, falling due to his pride in his archery skills.",
+      "relationships": "Third of the Pandava brothers, close friend and brother-in-law of Krishna, rival of Karna."
+    },
+    {
+      "id": "karna",
+      "name": "Karna (Radheya / Vaikartana)",
+      "parents": "Surya (Sun God) and Kunti (raised by Adhiratha and Radha)",
+      "children": "Vrishasena, Vrishaketu, and others",
+      "spouse": "Vrushali, Supriya",
+      "kingdom": "Anga (gifted by Duryodhana)",
+      "teacher": "Parashurama (obtained training by posing as a Brahmin)",
+      "weapons": "Vijaya Bow, Vasavi Shakti (Indra's dart), Bhargavastra",
+      "important_events": "Cursed by Parashurama (forgetting spells when needed) and a Brahmin (wheel stuck in earth). Donated his Kavach and Kundal (divine armor) to Indra. Participated in the killing of Abhimanyu. Defeated Pandavas except Yudhishthira, whom he spared due to his promise to Kunti.",
+      "death_details": "Killed by Arjuna in the Kurukshetra war while trying to lift his chariot wheel out of the mud, un-armed and unable to recall the mantras of his weapons due to Parashurama's curse.",
+      "relationships": "Eldest Pandava brother (secretly), loyal best friend of Duryodhana, sworn rival of Arjuna."
+    },
+    {
+      "id": "bhishma",
+      "name": "Bhishma (Devavrata)",
+      "parents": "King Shantanu and Goddess Ganga",
+      "children": "None (remained celibate)",
+      "spouse": "None (vow of celibacy)",
+      "kingdom": "Hastinapur",
+      "teacher": "Parashurama, Brihaspati",
+      "weapons": "Excellent bowman, possessor of divine celestial weapons",
+      "important_events": "Took the 'Bhishma Pratigya' (vow of lifelong celibacy and service to the throne) so his father Shantanu could marry Satyavati. Won the princesses of Kashi (Amba, Ambika, Ambalika) for his stepbrothers. Served as commander-in-chief of the Kaurava army for the first 10 days of the Kurukshetra war.",
+      "death_details": "Arjuna pierced him with arrows using Shikhandi as a shield (since Bhishma wouldn't fight a transgender/woman). Lay on a bed of arrows (Sharashayya) and chose his time of death (having the boon of Ichcha-Mrityu) until Uttarayana (auspicious period).",
+      "relationships": "Grandfather (Pitamah) of both Pandavas and Kauravas, grand-uncle to Duryodhana and Arjuna."
+    },
+    {
+      "id": "yudhishthira",
+      "name": "Yudhishthira (Dharmaraja)",
+      "parents": "Pandu and Kunti (spiritually begotten by Yama/Dharma)",
+      "children": "Prativindhya, Yaudheya",
+      "spouse": "Draupadi, Devika",
+      "kingdom": "Indraprastha (later King of Hastinapur)",
+      "teacher": "Dronacharya",
+      "weapons": "Spear, master of righteousness and laws of Dharma",
+      "important_events": "Performed the Rajasuya Yajna. Lost his kingdom, brothers, and Draupadi in the game of dice to Shakuni. Spent 12 years in exile and 1 year incognito (as Kanka in Matsya). Led the Pandava army, told the half-truth 'Ashwatthama Hatah' to disarm Dronacharya, crowned Emperor of Hastinapur after the war.",
+      "death_details": "The only Pandava to reach the gates of Heaven in his human form, accompanied by a dog (who was Dharma in disguise).",
+      "relationships": "Eldest of the five Pandava brothers, known for truthfulness and adhering to Dharma."
+    },
+    {
+      "id": "bhima",
+      "name": "Bhima (Vrikodara)",
+      "parents": "Pandu and Kunti (spiritually begotten by Vayu)",
+      "children": "Ghatotkacha (by Hidimbi), Sutasoma (by Draupadi), Sarvaga",
+      "spouse": "Draupadi, Hidimbi, Valandhara",
+      "kingdom": "Indraprastha (later Hastinapur)",
+      "teacher": "Dronacharya, Balarama (mace fighting)",
+      "weapons": "Heavy Mace (Gada)",
+      "important_events": "Slew demons like Bakasura, Hidimba, and Kirmira. Slew Jarasandha in a wrestling duel. Vowed to drink Duhshasana's blood and break Duryodhana's thigh for insulting Draupadi. Killed Keechaka in Matsya kingdom. Killed all 100 Kaurava brothers, including Duhshasana and Duryodhana.",
+      "death_details": "Fell during the final journey in the Himalayas due to his pride in his physical strength and his overeating habit.",
+      "relationships": "Second Pandava brother, father of the demon-warrior Ghatotkacha."
+    },
+    {
+      "id": "duryodhana",
+      "name": "Duryodhana (Suyodhana)",
+      "parents": "Dhritarashtra and Gandhari",
+      "children": "Lakshmana Kumara, Lakshmanaa",
+      "spouse": "Bhanumati",
+      "kingdom": "Hastinapur",
+      "teacher": "Dronacharya, Balarama (mace fighting)",
+      "weapons": "Heavy Mace (Gada), impenetrable iron-like body (blessed by Gandhari's sight)",
+      "important_events": "Eldest of the Kauravas. Conspired to burn the Pandavas in the Lakshagriha (House of Lac). Orchestrated the dice game with Shakuni to humiliate and exile the Pandavas. Refused to give even five villages to the Pandavas, leading to the Kurukshetra War.",
+      "death_details": "Killed by Bhima on the 18th day of the Kurukshetra war in a mace duel. Bhima broke his thighs (violating standard mace fighting rules but fulfilling his vow), leaving him to die slowly.",
+      "relationships": "Eldest Kaurava brother, close friend and patron of Karna, nephew of Shakuni."
+    },
+    {
+      "id": "draupadi",
+      "name": "Draupadi (Panchali / Yajnaseni)",
+      "parents": "King Drupada of Panchala (born from a sacrificial fire Yajna)",
+      "children": "Prativindhya, Sutasoma, Shrutakirti, Satanika, Shrutakarma (Upapandavas)",
+      "spouse": "The five Pandava brothers (Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva)",
+      "kingdom": "Indraprastha, Hastinapur",
+      "teacher": "None",
+      "weapons": "None (highly strong-willed, determined intellect)",
+      "important_events": "Born from fire with the purpose of bringing destruction to the Kauravas. Won by Arjuna in a swayamvar but married all five brothers due to Kunti's misunderstanding. Humiliated in the assembly hall during the Dice Game when Duhshasana tried to disrobe her, saved by Krishna's divine intervention. Kept her hair untied for 13 years until washed with Duhshasana's blood.",
+      "death_details": "Fell first during the Pandavas' final journey in the Himalayas, due to her partiality (loving Arjuna more than the other husbands).",
+      "relationships": "Wife of the Pandavas, daughter of Drupada, sister of Dhrishtadyumna and Shikhandi."
+    },
+    {
+      "id": "dronacharya",
+      "name": "Dronacharya",
+      "parents": "Sage Bharadwaja",
+      "children": "Ashwatthama",
+      "spouse": "Kripi",
+      "kingdom": "Northern Panchala (after defeating Drupada)",
+      "teacher": "Sage Agnivesha, Parashurama",
+      "weapons": "Master of all celestial weapons (Brahmastra, Brahmashira, etc.)",
+      "important_events": "Royal preceptor (Guru) of both Pandavas and Kauravas. Demanded Ekalavya's thumb as Gurudakshina to ensure Arjuna remained the best archer. Commanded the Kaurava army from the 11th to 15th day of the war. Engineered the Chakravyuha formation that led to Abhimanyu's death.",
+      "death_details": "Decapitated by Dhrishtadyumna while meditating, after laying down his weapons upon hearing the false news of his son Ashwatthama's death ('Ashwatthama Hatah...').",
+      "relationships": "Guru of Pandavas and Kauravas, brother-in-law of Kripacharya, friend-turned-enemy of King Drupada."
+    },
+    {
+      "id": "ashwatthama",
+      "name": "Ashwatthama",
+      "parents": "Dronacharya and Kripi",
+      "children": "None",
+      "spouse": "None",
+      "kingdom": "Northern Panchala",
+      "teacher": "Dronacharya",
+      "weapons": "Brahmashira, Narayana Astra, Vyomasura",
+      "important_events": "One of the few survivors of the Kurukshetra war. Launched a stealth night raid on the Pandava camp on the 18th night, slaughtering the Upapandavas (Draupadi's sons), Dhrishtadyumna, and Shikhandi. Released the Brahmashira astra to kill Uttara's unborn child (Parikshit) in her womb.",
+      "death_details": "Immortally cursed (Chiranjeevi) by Krishna. As punishment for his sinful night massacre and attempt to kill an unborn child, Krishna extracted the divine gem (Mani) from his forehead, cursing him to wander the earth for 3000 years, covered in incurable bleeding sores and leprosy.",
+      "relationships": "Son of Drona, Kaurava general, friend of Duryodhana."
+    },
+    {
+      "id": "nakula",
+      "name": "Nakula",
+      "parents": "Pandu and Madri (spiritually begotten by Ashwini Kumaras)",
+      "children": "Niramitra, Satanika",
+      "spouse": "Draupadi, Karenumati",
+      "kingdom": "Indraprastha (ruled southern region, later King of Madra)",
+      "teacher": "Dronacharya, Kripacharya",
+      "weapons": "Swordsmanship, equestrian skills, bow and arrow",
+      "important_events": "Slew many Kaurava heroes during the war. Served as stable-keeper Granthika in Virata kingdom during the incognito year. Renowned as the most handsome man in the Kuru lineage.",
+      "death_details": "Fell during the final journey (Mahaprasthanika Parva) in the Himalayas due to his vanity and pride in his handsome looks.",
+      "relationships": "Fourth Pandava brother, twin brother of Sahadeva."
+    },
+    {
+      "id": "sahadeva",
+      "name": "Sahadeva",
+      "parents": "Pandu and Madri (spiritually begotten by Ashwini Kumaras)",
+      "children": "Suhotra, Shrutasena",
+      "spouse": "Draupadi, Vijaya",
+      "kingdom": "Indraprastha (ruled southern territories, later King of Madra)",
+      "teacher": "Dronacharya, Kripacharya",
+      "weapons": "Axe, swordsmanship, astrology, wisdom",
+      "important_events": "Slew Shakuni and his son Kalikey on the 18th day of the Kurukshetra war. Served as cowherd Tantripala in Virata kingdom. Knew the future but was cursed that his head would split if he revealed it on his own accord.",
+      "death_details": "Fell during the final journey (Mahaprasthanika Parva) in the Himalayas due to his pride in his wisdom and intelligence.",
+      "relationships": "Youngest Pandava brother, twin brother of Nakula."
+    },
+    {
+      "id": "dhritarashtra",
+      "name": "Dhritarashtra",
+      "parents": "Sage Vyasa and Ambika",
+      "children": "Duryodhana, Duhshasana, Duhsala, and 98 other Kauravas (by Gandhari), Yuyutsu (by a maid)",
+      "spouse": "Gandhari",
+      "kingdom": "Hastinapur",
+      "teacher": "Bhishma",
+      "weapons": "Immense physical strength (strength of 10,000 elephants in mace combat)",
+      "important_events": "Born blind because his mother closed her eyes in fear of Vyasa. Ruled Hastinapur after Pandu's death. His blind love and indulgence towards Duryodhana and jealousy of the Pandavas led directly to the Kurukshetra war. Crushed an iron statue of Bhima in grief and rage after the war.",
+      "death_details": "Died in a forest fire in the Himalayas during his retirement (Vanaprastha) along with Gandhari and Kunti.",
+      "relationships": "Elder brother of Pandu and Vidura, uncle to Pandavas, father of Kauravas."
+    },
+    {
+      "id": "gandhari",
+      "name": "Gandhari",
+      "parents": "King Subala of Gandhara",
+      "children": "Duryodhana, Duhshasana, Duhsala, and 98 other Kaurava sons",
+      "spouse": "Dhritarashtra",
+      "kingdom": "Hastinapur",
+      "teacher": "None",
+      "weapons": "Ascetic spiritual powers derived from intense devotion",
+      "important_events": "Blindfolded herself for life upon marrying Dhritarashtra out of loyalty to her blind husband. Blessed Duryodhana to become iron-like (except thighs). Cursed Krishna that his Yadava clan would perish after seeing her sons slaughtered.",
+      "death_details": "Died in a forest fire in the Himalayas during her retirement along with Dhritarashtra and Kunti.",
+      "relationships": "Queen of Hastinapur, mother of Kauravas, sister of Shakuni."
+    },
+    {
+      "id": "kunti",
+      "name": "Kunti (Pritha)",
+      "parents": "King Shurasena (biological), King Kuntibhoja (adopted)",
+      "children": "Karna (by Surya), Yudhishthira (by Dharma), Bhima (by Vayu), Arjuna (by Indra)",
+      "spouse": "King Pandu",
+      "kingdom": "Hastinapur",
+      "teacher": "Sage Durvasa",
+      "weapons": "Durvasa's divine summon mantras",
+      "important_events": "Given a mantra by Sage Durvasa to summon any deity. Begot Karna in youth and abandoned him. Begot the elder three Pandava brothers. Guided the Pandavas, instructed them to share Draupadi, and revealed Karna's identity after his death.",
+      "death_details": "Died in a forest fire in the Himalayas during her retirement along with Dhritarashtra and Gandhari.",
+      "relationships": "Mother of the elder three Pandavas and Karna, sister of Vasudeva, aunt to Krishna."
+    },
+    {
+      "id": "shakuni",
+      "name": "Shakuni (Saubala)",
+      "parents": "King Subala of Gandhara",
+      "children": "Uluka, Vrika",
+      "spouse": "Arshi",
+      "kingdom": "Gandhara",
+      "teacher": "None",
+      "weapons": "Magical dice (crafted from his father's bones) that always obeyed his commands",
+      "important_events": "Vowed to destroy the Kuru Dynasty to avenge the insult of his sister Gandhari's marriage to the blind Dhritarashtra. Mastermind behind the Lakshagriha (House of Lac) and the Dice Game that humiliated Draupadi and exiled the Pandavas.",
+      "death_details": "Killed by Sahadeva on the 18th and final day of the Kurukshetra war.",
+      "relationships": "Maternal uncle (Mama) of the Kauravas, brother of Gandhari."
+    },
+    {
+      "id": "abhimanyu",
+      "name": "Abhimanyu",
+      "parents": "Arjuna and Subhadra",
+      "children": "Parikshit (born posthumously)",
+      "spouse": "Uttara",
+      "kingdom": "Indraprastha",
+      "teacher": "Arjuna, Shri Krishna, Balarama",
+      "weapons": "Bow and arrow, swordsmanship, chariot wheel (used defensively)",
+      "important_events": "Learned how to enter the Chakravyuha while in his mother's womb. Fought valiantly on the 13th day of the Kurukshetra war, defeating multiple veterans before being surrounded and unfairly killed by seven Kaurava Maharathis.",
+      "death_details": "Killed in the Chakravyuha on the 13th day of the Kurukshetra war.",
+      "relationships": "Son of Arjuna, nephew of Shri Krishna, husband of Uttara, father of King Parikshit."
+    },
+    {
+      "id": "vidura",
+      "name": "Vidura",
+      "parents": "Sage Vyasa and a palace maid",
+      "children": "None",
+      "spouse": "Sulabha",
+      "kingdom": "Hastinapur",
+      "teacher": "Bhishma",
+      "weapons": "Vidura Niti (ethics and statecraft), divine bow of Vishwakarma",
+      "important_events": "Reincarnation of Dharma/Yama. Served as the wise prime minister (Mahamantri) of Hastinapur. Warned the Pandavas about the Lakshagriha plot using a secret language, saving them. Broke his bow and resigned before the war began.",
+      "death_details": "Died in the forest using yogic powers, merging his soul into Yudhishthira (both being forms of Dharma).",
+      "relationships": "Half-brother of Dhritarashtra and Pandu, uncle and well-wisher of the Pandavas."
+    },
+    {
+      "id": "vyasa",
+      "name": "Sage Vyasa (Krishna Dvaipayana)",
+      "parents": "Sage Parashara and Satyavati",
+      "children": "Dhritarashtra, Pandu, Vidura, Sage Shuka",
+      "spouse": "Pinjala",
+      "kingdom": "None (ascetic sage)",
+      "teacher": "Sage Narada",
+      "weapons": "Absolute spiritual powers, compiler of the Vedas, author of Mahabharata",
+      "important_events": "Born on an island. Divided the Vedas. Fathered Dhritarashtra, Pandu, and Vidura through Niyoga. Dictated the entire Mahabharata epic to Shri Ganesha. Granted Sanjay his divine vision (Divya Drishti) to narrate the war.",
+      "death_details": "Chanjeevi (immortal, according to Hindu belief he still exists).",
+      "relationships": "Grandfather of both the Pandavas and Kauravas, author of the epic."
+    },
+    {
+      "id": "vishnu",
+      "name": "Shri Vishnu",
+      "parents": "None (supreme self-manifested cosmic deity)",
+      "children": "Kamadeva (God of Desire)",
+      "spouse": "Goddess Lakshmi (Goddess of Wealth)",
+      "kingdom": "Vaikuntha (cosmic realm of preservation)",
+      "teacher": "None",
+      "weapons": "Sudarshan Chakra, Kaumodaki Gada, Sharanga Bow, Nandaka Sword",
+      "important_events": "Incarnated as Shri Krishna in the Mahabharata to restore Dharma, protect his devotees, and purge the earth of demonic kings. Revealed his cosmic form (Vishwarupa) to Arjuna on the battlefield of Kurukshetra.",
+      "death_details": "Eternal, deathless (beyond the cycle of Samsara).",
+      "relationships": "Preserver of the Hindu Trinity (Trimurti), original form of Shri Krishna."
+    },
+    {
+      "id": "shiva",
+      "name": "Shri Shiva (Mahadeva)",
+      "parents": "None (eternal self-manifested Adi-Yogi)",
+      "children": "Shri Ganesha, Shri Kartikeya, Ashokasundari",
+      "spouse": "Goddess Parvati / Sati (Shakti)",
+      "kingdom": "Mount Kailash (abode in the Himalayas)",
+      "teacher": "None (the primal source of yoga and knowledge)",
+      "weapons": "Trishul (Trident), Pinaka Bow, Parashu (Axe), Pashupatastra",
+      "important_events": "Tested Arjuna disguised as a forest hunter (Kirata) and gifted him the supreme weapon Pashupatastra. Worshiped by both Krishna and Arjuna. Blessed Ashwatthama with a divine sword of power before the night raid.",
+      "death_details": "Eternal, deathless (Destroyer of time/death - Mahakaleshwar).",
+      "relationships": "Destroyer in the Trimurti, husband of Parvati, guru of Sage Parashurama."
+    },
+    {
+      "id": "brahma_god",
+      "name": "Shri Brahma",
+      "parents": "Born from the lotus growing out of Shri Vishnu's navel",
+      "children": "Sages Narada, Daksha, and the Manasaputras (mind-born sons)",
+      "spouse": "Goddess Saraswati (Goddess of Knowledge)",
+      "kingdom": "Brahmaloka / Satyaloka",
+      "teacher": "Shri Vishnu",
+      "weapons": "Brahmastra, Brahmashira, Brahmanda Astra",
+      "important_events": "Created the universe, cosmic laws, and living beings. Created the indestructible bow Gandiva and presented it to the Moon God (Soma). Creator of the ultimate weapon Brahmastra.",
+      "death_details": "Lives for 100 Brahma years (equal to 311.04 trillion human years), after which the universe dissolves.",
+      "relationships": "Creator in the Trimurti, grandfather of all creation."
+    },
+    {
+      "id": "ganesha_god",
+      "name": "Shri Ganesha (Vinayaka)",
+      "parents": "Shri Shiva and Goddess Parvati",
+      "children": "Kshema (Safety), Labha (Profit)",
+      "spouse": "Riddhi (Prosperity) and Siddhi (Attainment)",
+      "kingdom": "Ganaloka",
+      "teacher": "Shri Shiva",
+      "weapons": "Parashu (Axe), Pasha (Noose), Ankusha (Goad)",
+      "important_events": "Acted as the scribe who physically wrote the Mahabharata. He agreed to write the epic dictated by Vyasa under the vow that he would understand every verse before writing, allowing Vyasa to compose and Ganesha to absorb the knowledge. Broke his own tusk to write when his pen failed.",
+      "death_details": "Eternal, deathless (Shri of Obstacles and Beginnings).",
+      "relationships": "Son of Shiva and Parvati, brother of Kartikeya."
+    },
+    {
+      "id": "durga_goddess",
+      "name": "Goddess Durga (Shakti)",
+      "parents": "King Himavan and Queen Mena (as Parvati)",
+      "children": "Ganesha, Kartikeya, Lakshmi, Saraswati",
+      "spouse": "Shri Shiva",
+      "kingdom": "Manidvipa / Kailash",
+      "teacher": "Sage Narada",
+      "weapons": "Trishul, Sudarshan Chakra, Bow & Arrow, Sword, Mace, Spear",
+      "important_events": "The supreme power (Shakti). Worshipped by Yudhishthira before the incognito year and by Arjuna before the Kurukshetra war on Krishna's advice, granting them blessings of victory. Divinely intervened to protect Draupadi's honor during her disrobing.",
+      "death_details": "Eternal, deathless.",
+      "relationships": "Consort of Shiva, sister of Vishnu (as Narayani), mother of Ganesha."
+    },
+    {
+      "id": "indra_god",
+      "name": "Shri Indra",
+      "parents": "Sage Kashyapa and Goddess Aditi",
+      "children": "Arjuna (spiritual son), Vali, Jayanta",
+      "spouse": "Shachi (Indrani)",
+      "kingdom": "Swarga / Heaven (capital Amaravati)",
+      "teacher": "Sage Brihaspati",
+      "weapons": "Vajra (Lightning Bolt), Airavata Elephant, Uchchaihshravas Horse",
+      "important_events": "Spiritual father of Arjuna. Begged Karna for his divine invulnerable armor and earrings (Kavach and Kundal) in the guise of an ascetic to protect Arjuna, gifting Karna the single-use Vasavi Shakti in return.",
+      "death_details": "Temporary post; exists for one Manvantara (cosmic cycle) before a new soul becomes Indra.",
+      "relationships": "King of the Devas, father of Arjuna, brother of Surya and Vamana."
+    },
+    {
+      "id": "yama_god",
+      "name": "Shri Yama (Dharmaraja)",
+      "parents": "Surya (Sun God) and Saranyu",
+      "children": "Yudhishthira (spiritual son)",
+      "spouse": "Shyamala",
+      "kingdom": "Yamaloka (Underworld / Realm of Judgment)",
+      "teacher": "None",
+      "weapons": "Yamadanda (Staff of Judgment), Pasha (Noose)",
+      "important_events": "Spiritual father of Yudhishthira. Tested Yudhishthira's wisdom and righteousness as a Yaksha (Yaksha Prashna) at the enchanted pool, and later as a dog who accompanied Yudhishthira to the gates of Heaven.",
+      "death_details": "Lives for the lifespan of the universe.",
+      "relationships": "God of Justice, Death, and Truth; brother of Shani and Yamuna; father of Yudhishthira."
+    },
+    {
+      "id": "surya_god",
+      "name": "Shri Surya",
+      "parents": "Sage Kashyapa and Goddess Aditi",
+      "children": "Karna (spiritual son), Sugriva, Shani, Yama",
+      "spouse": "Sanjna, Chhaya",
+      "kingdom": "Suryaloka",
+      "teacher": "Shri Vishnu",
+      "weapons": "Golden Solar Rays, Chariot of Seven Horses",
+      "important_events": "Invoked by Kunti in her youth, resulting in the birth of Karna with natural armor and earrings. Warned Karna in a dream about Indra's plot to take his armor, showing his deep paternal affection.",
+      "death_details": "Exists until the end of the current Kalpa.",
+      "relationships": "Sun God, father of Karna and Yama."
+    },
+    {
+      "id": "vayu_god",
+      "name": "Shri Vayu",
+      "parents": "Sage Kashyapa and Goddess Aditi",
+      "children": "Bhima (spiritual son), Hanuman",
+      "spouse": "Goddess Bharati",
+      "kingdom": "Vayuloka",
+      "teacher": "None",
+      "weapons": "Wind and atmospheric forces",
+      "important_events": "Invoked by Kunti to begot Bhima, blessing him with his incredible strength, heavy mace affinity, and wind-like speed.",
+      "death_details": "Exists for the lifetime of the universe.",
+      "relationships": "God of Wind, father of Bhima and Shri Hanuman."
+    }
+  ],
+  "events": [
+    {
+      "id": "birth_of_kuru_princes",
+      "title": "Birth of the Kuru Princes",
+      "description": "Due to a sage's curse, King Pandu retired to the forest with Kunti and Madri, and Dhritarashtra ruled Hastinapur. Kunti used Sage Durvasa's mantra to summon gods, giving birth to Yudhishthira, Bhima, and Arjuna. Madri used the mantra to summon the Ashwini Kumaras, giving birth to Nakula and Sahadeva. Gandhari, after a long pregnancy, gave birth to a mass of flesh which was divided into 101 pots by Sage Vyasa, producing the 100 Kauravas and their sister Duhsala.",
+      "significance": "Established the lineage of both the Pandavas (devotees of Dharma) and Kauravas, setting the stage for the succession conflict."
+    },
+    {
+      "id": "lakshagriha",
+      "title": "The Lakshagriha (House of Lac) Conspiracy",
+      "description": "Duryodhana, jealous of Yudhishthira's popularity as crown prince, plotted with Shakuni and Purochana to build a beautiful palace out of highly inflammable materials (lac, wax, fat, and ghee) in Varanavata. The Pandavas were sent there on holiday. Warned by Vidura, the Pandavas dug a secret tunnel underneath the palace. On the planned night, the Pandavas set fire to the palace and escaped safely through the tunnel, leaving the Kauravas to believe they had perished.",
+      "significance": "Forced the Pandavas into hiding in the forest, during which they married Draupadi and built alliances."
+    },
+    {
+      "id": "draupadi_swayamvar",
+      "title": "Swayamvar of Draupadi",
+      "description": "King Drupada arranged a swayamvar for Draupadi with a severe challenge: string a heavy divine bow and shoot the eye of a rotating wooden fish on the ceiling by looking only at its reflection in a pool of water below. Arjuna, disguised as a Brahmin, successfully completed the challenge. When they returned, Kunti, without looking, ordered her sons to share whatever they had brought, leading to Draupadi marrying all five brothers.",
+      "significance": "Forged a powerful alliance between the Pandavas and the kingdom of Panchala, and brought the Pandavas out of hiding."
+    },
+    {
+      "id": "dice_game",
+      "title": "The Dice Game and Draupadi Cheer Haran",
+      "description": "Duryodhana and his uncle Shakuni invited Yudhishthira to a game of dice in Hastinapur. Yudhishthira, addicted to gambling, staked and lost his kingdom, wealth, brothers, himself, and finally their wife Draupadi. Following the loss, Duhshasana dragged Draupadi by her hair into the assembly and attempted to strip her. Draupadi prayed to Krishna, who miraculously extended her sari infinitely, preventing her disrobing. Dhritarashtra, fearing curses, returned the Pandavas' freedom, but a second game resulted in their 13-year exile (12 years in forest, 1 year incognito).",
+      "significance": "This ultimate humiliation of Draupadi sealed the fate of the Kauravas and made the Kurukshetra war inevitable, as Bhima took vows to kill Duryodhana and Duhshasana."
+    },
+    {
+      "id": "bhagavad_gita",
+      "title": "The Discourse of Bhagavad Gita",
+      "description": "On the first day of the Kurukshetra war, Arjuna stood between the two armies and was overcome with grief, moral dilemma, and anxiety upon seeing his grandfathers, teachers, and cousins ready to fight and kill each other. He laid down his Gandiva bow. Krishna, acting as his charioteer (Parthasarthy), delivered a 700-verse discourse to guide him, explaining the concepts of Dharma, Karma (selfless action), Bhakti (devotion), Jnana (knowledge), the immortality of the soul, and his cosmic form (Vishwarupa).",
+      "significance": "Re-established Arjuna's resolve to fight for righteousness (Dharma) and stands as one of the most revered philosophical texts of Hinduism."
+    },
+    {
+      "id": "abhimanyu_vadh",
+      "title": "The Killing of Abhimanyu",
+      "description": "On the 13th day of the war, Dronacharya formed the near-impenetrable Chakravyuha (labyrinth formation). Arjuna was drawn away to the southern front. Abhimanyu, Arjuna's 16-year-old son, knew how to enter the formation (having heard it in his mother's womb) but not how to exit. He entered and fought valiantly, defeating several veteran warriors. Jayadratha blocked the remaining Pandavas from entering. Out of desperation, seven Kaurava Maharathis (including Drona, Karna, Duryodhana, and Kripacharya) surrounded the unarmed Abhimanyu, broke war codes, and brutally killed him.",
+      "significance": "Led to Arjuna's oath to kill Jayadratha by sunset the next day, which he fulfilled with Krishna's assistance."
+    },
+    {
+      "id": "bhishmas_fall",
+      "title": "The Fall of Bhishma Pitamah",
+      "description": "On the 10th day of the war, Arjuna placed Shikhandi (a transgender warrior who was Shikhandini in a past birth) in front of his chariot. Bhishma laid down his weapons, refusing to fight Shikhandi. Arjuna then pierced Bhishma's entire body with arrows, creating a bed of arrows (Sharashayya). Bhishma chose to remain alive until the auspicious northern solar transit (pass of Uttarayana) using his Ichcha-Mrityu boon.",
+      "significance": "Removed the grand commander and greatest shield of the Kaurava army, marking a major turning point in the war."
+    },
+    {
+      "id": "karna_vadh",
+      "title": "The Fall of Karna",
+      "description": "On the 17th day of the war, Karna and Arjuna engaged in a climactic duel. Due to curses from Parashurama and a Brahmin, Karna forgot the spells to summon the Brahmastra, and his chariot wheel sank into the mud. When Karna dismounted to lift the wheel, unarmed, Krishna urged Arjuna to shoot him, citing Karna's role in the unfair killing of Abhimanyu and humiliation of Draupadi. Arjuna shot the Anjalika astra, decapitating Karna.",
+      "significance": "Marked the defeat of Duryodhana's chief warrior, ensuring the Pandavas' victory."
+    },
+    {
+      "id": "duryodhana_vadh",
+      "title": "The Fall of Duryodhana",
+      "description": "On the 18th day, Duryodhana hid in Vyasa Sarovar. The Pandavas challenged him. He chose a mace duel with Bhima. Duryodhana's body was invulnerable due to Gandhari's sight, except his thighs. As Duryodhana dominated, Krishna signaled Bhima by patting his own thigh. Bhima struck Duryodhana's thighs, breaking them and mortally wounding him, violating mace-fighting rules to fulfill his vow.",
+      "significance": "Ended the war and succession conflict, establishing Yudhishthira as the Emperor."
+    },
+    {
+      "id": "ashwatthama_incident",
+      "title": "The Night Raid and Curse of Ashwatthama",
+      "description": "Enraged by Duryodhana's fall, Ashwatthama, Kripacharya, and Kritavarma launched a night raid on the sleeping Pandava camp on the 18th night. Ashwatthama slaughtered the Upapandavas, Dhrishtadyumna, and Shikhandi. When chased by Pandavas, Ashwatthama released the Brahmashira astra to destroy the lineage (aiming it at Uttara's womb). Krishna neutralized it and cursed Ashwatthama to leprosy and eternal wandering.",
+      "significance": "Resulted in the death of all of Draupadi's children, and Parikshit's miraculous revival by Krishna, continuing the Kuru lineage."
+    },
+    {
+      "id": "kurukshetra_war",
+      "title": "The Kurukshetra War",
+      "description": "An epic war fought for 18 days on the plains of Kurukshetra between the Pandavas (supported by a 7-Akshauhini army and Krishna) and the Kauravas (supported by an 11-Akshauhini army led by Bhishma, Drona, Karna, and Shalya). The war saw massive loss of life, the violation of code-of-conducts by both sides out of desperation, and culminated in the total defeat of the Kauravas, leaving only a handful of survivors (Pandavas, Krishna, Satyaki, Yuyutsu, Ashwatthama, Kripacharya, and Kritavarma).",
+      "significance": "Marked the end of the Dvapara Yuga and ushered in the Kali Yuga, cleansing the earth of corrupt rulers."
+    },
+    {
+      "id": "bhagavad_gita_teachings",
+      "title": "Teachings of the Bhagavad Gita",
+      "description": "The spiritual message delivered by Krishna to Arjuna on the battlefield of Kurukshetra. It covers three main paths to spiritual liberation: Karma Yoga (Selfless Action without attachment to fruits), Bhakti Yoga (surrender and devotion to God), and Jnana Yoga (spiritual knowledge and self-realization of the Atman/soul). It emphasizes individual duty (Svadharma) and teaches the immortality of the soul.",
+      "significance": "Universal spiritual guide to overcoming moral dilemmas, attachment, fear of death, and achieving mental equilibrium."
+    },
+    {
+      "id": "concept_of_dharma",
+      "title": "The Concept of Dharma",
+      "description": "Dharma is the moral, ethical, and cosmic order that sustains the universe. In the Mahabharata, the conflict is a Dharma-Yudh (a righteous war). Dharma comprises universal duties (Sadharana Dharma: truth, non-violence) and individual duties (Svadharma: based on social stage, responsibilities). Yudhishthira is the personification of Dharma.",
+      "significance": "Righteousness (Dharma) protects those who protect it; it is the ultimate moral criteria of Hinduism."
+    },
+    {
+      "id": "concept_of_karma",
+      "title": "The Concept of Karma (Cause and Effect)",
+      "description": "The law of cause and effect where actions (karma) determine subsequent reactions in this life or future rebirths. Positive deeds bring good results; negative choices invite suffering. It is emphasized that one has a right to action, never to the fruits/results of the action.",
+      "significance": "Affirms ethical responsibility, explaining human destiny and free will."
+    },
+    {
+      "id": "concept_of_moksha",
+      "title": "The Concept of Moksha and Samsara",
+      "description": "Samsara is the continuous cycle of birth, death, and rebirth. Moksha is the ultimate liberation from this cycle, where the individual soul (Atman) achieves union with the supreme absolute consciousness (Brahman).",
+      "significance": "The supreme goal (Paramartha) of human existence in Hindu philosophy."
+    },
+    {
+      "id": "purusharthas",
+      "title": "The Four Purusharthas (Goals of Life)",
+      "description": "The four spiritual and material goals of human existence: 1. Dharma (Righteousness), 2. Artha (Wealth/Security), 3. Kama (Pleasure/Love), and 4. Moksha (Spiritual Liberation). Hinduism teaches that material success (Artha) and desires (Kama) should always be pursued within the bounds of Dharma.",
+      "significance": "Provides a comprehensive and balanced framework for human life."
+    },
+    {
+      "id": "concept_of_atman",
+      "title": "The Concept of Atman (The Eternal Soul)",
+      "description": "The eternal, indestructible, and deathless self (soul) that resides inside every living being. Krishna states in the Gita that the soul cannot be pierced by weapons, burned by fire, dried by wind, or wet by water; it simply moves from one body to another, similar to changing clothes.",
+      "significance": "Underpins spiritual fearlessness and the realization of the absolute self beyond the mortal physical shell."
+    }
+  ],
+  "weapons": [
+    {
+      "id": "gandiva",
+      "name": "Gandiva Bow",
+      "owner": "Arjuna",
+      "power": "Double-curved bow created by Brahma, completely indestructible. It could fire celestial arrows that multiplied in the air and had two inexhaustible quivers (Akshaya Tunira) given by Agni (the Fire God).",
+      "history": "Given to Arjuna by Varuna, the Shri of Oceans, at the request of Agni during the burning of the Khandava forest."
+    },
+    {
+      "id": "sudarshan_chakra",
+      "name": "Sudarshan Chakra",
+      "owner": "Shri Krishna / Shri Vishnu",
+      "power": "A spinning, disc-like weapon with 108 serrated edges. Once released, it executes the target and returns to the wielder. It possesses immense occult and physical power, capable of blocking sun rays or slicing through celestial armaments.",
+      "history": "Presented to Krishna by Agni or obtained from Shri Shiva. Used to behead Shishupala, block the sun to trick Jayadratha, and destroy demonic forces."
+    },
+    {
+      "id": "brahmastra",
+      "name": "Brahmastra",
+      "owner": "Drona, Arjuna, Karna, Ashwatthama, Bhishma",
+      "power": "An absolute weapon created by Shri Brahma. It is invoked with specific mantras focused on a blade of grass or arrow. It never misses and is highly destructive, destroying environmental ecosystems for generations, causing severe droughts.",
+      "history": "Acquired through severe penance. Wielders were instructed never to use it against ordinary soldiers or unless absolutely necessary."
+    },
+    {
+      "id": "pashupatastra",
+      "name": "Pashupatastra",
+      "owner": "Shri Shiva and Arjuna",
+      "power": "One of the most destructive personal weapons of Shiva. It can be discharged by mind, eyes, words, or a bow. Wielded only to destroy absolute evil, it is capable of destroying all creation.",
+      "history": "Acquired by Arjuna through severe penance to Shri Shiva in the Himalayas during their exile."
+    },
+    {
+      "id": "narayanastra",
+      "name": "Narayanastra",
+      "owner": "Shri Vishnu, Dronacharya, Ashwatthama",
+      "power": "Fires millions of deadly missiles simultaneously. The only way to survive it is to submit completely, lay down weapons, and dismount from chariots; any opposition increases its power.",
+      "history": "Gifted by Shri Vishnu to Sage Drona, who passed it down to his son Ashwatthama. Used by Ashwatthama on the 14th day of the war."
+    },
+    {
+      "id": "vasavi_shakti",
+      "name": "Vasavi Shakti",
+      "owner": "Indra, Karna",
+      "power": "A divine dart that never misses and kills any target. It could only be used once.",
+      "history": "Given to Karna by Shri Indra in exchange for his divine Kavach and Kundal. Used by Karna to kill the giant Ghatotkacha on the 14th night of the war."
+    },
+    {
+      "id": "vijaya_bow",
+      "name": "Vijaya Bow",
+      "owner": "Sage Parashurama, Karna",
+      "power": "A divine bow created by Vishwakarma for Shri Shiva. It guarantees victory to its wielder and cannot be broken or damaged by any weapon.",
+      "history": "Sage Parashurama gifted this legendary bow to his disciple Karna. Karna used it on the 17th day of the Kurukshetra war."
+    }
+  ],
+  "kingdoms": [
+    {
+      "id": "hastinapur",
+      "name": "Hastinapur",
+      "rulers": "Shantanu, Dhritarashtra, Pandu, Yudhishthira, Parikshit",
+      "history": "The capital of the Kuru Dynasty. It is situated on the banks of the Ganges. The core conflict of Mahabharata revolves around the succession of the Hastinapur throne between the Pandavas (sons of Pandu) and Kauravas (sons of Dhritarashtra).",
+      "importance": "The political epicenter of the epic."
+    },
+    {
+      "id": "indraprastha",
+      "name": "Indraprastha",
+      "rulers": "Yudhishthira (Pandavas)",
+      "history": "Built on the barren land of Khandavaprastha. Reclaimed and built by the Pandavas with the help of the divine architect Vishwakarma and Maya Danava (who built the illusionary palace). Its grandeur and optical illusions induced jealousy in Duryodhana, sparking the dice game plot.",
+      "importance": "The magnificent kingdom of the Pandavas, situated near modern-day Delhi."
+    },
+    {
+      "id": "dwaraka",
+      "name": "Dwaraka",
+      "rulers": "King Ugrasena, Balarama, Shri Krishna",
+      "history": "An island city built on the western coast of India by Vishwakarma. Built to protect the Yadavas from Jarasandha's repetitive invasions of Mathura.",
+      "importance": "Submerged into the ocean after Krishna's departure and Yadava clan's self-destruction."
+    },
+    {
+      "id": "panchala",
+      "name": "Panchala",
+      "rulers": "King Drupada",
+      "history": "Divided into Northern and Southern Panchala after Dronacharya defeated King Drupada with the help of Kuru princes.",
+      "importance": "Birthplace of Draupadi, Dhrishtadyumna, and Shikhandi."
+    },
+    {
+      "id": "matsya",
+      "name": "Matsya",
+      "rulers": "King Virata",
+      "history": "A prosperous kingdom where the Pandavas spent their 13th year of exile incognito.",
+      "importance": "Helped the Pandavas gather an army for the Kurukshetra war."
+    },
+    {
+      "id": "gandhara",
+      "name": "Gandhara",
+      "rulers": "King Subala, Shakuni",
+      "history": "Located in modern-day Afghanistan/Pakistan. Known for its rich culture and trade.",
+      "importance": "Gandhari, princess of Gandhara, blindfolded herself after marrying the Kuru King of Hastinapur."
+    },
+    {
+      "id": "anga",
+      "name": "Anga",
+      "rulers": "Karna",
+      "history": "Gifted to Karna by Duryodhana during the tournament of Kuru princes to qualify Karna to duel Arjuna.",
+      "importance": "Established Karna's absolute loyalty and friendship to Duryodhana."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "category": "genealogy",
+  "subcategory": "family_trees",
+  "entries": [
+    {
+      "id": "gen_001",
+      "title": "Kuru Dynasty Family Tree",
+      "type": "genealogy",
+      "tags": ["kuru dynasty", "family tree", "pandavas", "kauravas", "hastinapur", "lineage"],
+      "content": "The Kuru Dynasty (Kuru Vamsha) is the central dynasty of the Mahabharata. The lineage: Shantanu (king of Hastinapur) married Ganga → son Devavrata (later Bhishma). Shantanu then married Satyavati → sons Chitrangada (died young) and Vichitravirya. Vichitravirya married Ambika and Ambalika but died childless. Sage Vyasa (Satyavati's son from Parashara) fathered through Niyoga: Dhritarashtra (from Ambika, born blind), Pandu (from Ambalika, born pale). Dhritarashtra + Gandhari = 100 Kauravas (Duryodhana eldest) + Dushala (daughter). Pandu + Kunti = Yudhishthira (son of Dharma), Bhima (son of Vayu), Arjuna (son of Indra). Pandu + Madri = Nakula and Sahadeva (sons of Ashwin twins). Vidura (son of Vyasa and maidservant) — half-brother.",
+      "crossRefs": ["mbh_013", "mbh_019", "mbh_024"]
+    },
+    {
+      "id": "gen_002",
+      "title": "Raghu Dynasty — Solar Dynasty (Suryavansha)",
+      "type": "genealogy",
+      "tags": ["raghu dynasty", "solar dynasty", "suryavansha", "ayodhya", "rama", "dashavatar lineage"],
+      "content": "The Solar Dynasty (Suryavansha/Ikshvaku Vamsha) begins with the Sun God Surya → Vaivasvata Manu (first man) → Ikshvaku (founder of the dynasty) → many kings → Raghu (the great king from whom the dynasty gets the name Raghu Vamsha) → Dasharatha → Rama (the 7th Avatar of Vishnu). Rama's sons: Lava and Kusha. Lava founded Lavapuri (Lahore) and Kusha founded Kushavati. The Solar Dynasty is also called Ikshvaku Vamsha and is considered the noblest royal line in Hindu tradition. The Raghu Vamsha poem by Kalidasa describes this lineage poetically.",
+      "crossRefs": ["ram_003", "ram_024"]
+    },
+    {
+      "id": "gen_003",
+      "title": "Lunar Dynasty (Chandravansha) — Pandava Lineage",
+      "type": "genealogy",
+      "tags": ["chandravansha", "lunar dynasty", "chandra", "budha", "pururavas", "yadu", "kuru"],
+      "content": "The Lunar Dynasty (Chandravansha) begins with Chandra (Moon God) → Budha (Mercury, son of Chandra) → Pururavas (married Apsara Urvashi) → Ayu → Nahusha → Yayati → two main branches: Yadu (ancestor of Krishna's Yadava clan — Yadu Vamsha) and Puru (ancestor of Kuru dynasty). The Kuru line: Puru → ... → Kuru → Shantanu → Bhishma line and Satyavati line → Pandavas and Kauravas.",
+      "crossRefs": ["gen_001", "mbh_013"]
+    },
+    {
+      "id": "gen_004",
+      "title": "Yadava Dynasty — Krishna's Family",
+      "type": "genealogy",
+      "tags": ["yadava", "krishna family", "vasudeva", "devaki", "yadu", "mathura", "dwarka"],
+      "content": "The Yadava Dynasty descends from Yadu (son of Yayati). Key lineage: Yadu → Yadavas → ... → Shurasena (Krishna's grandfather) → Vasudeva (Krishna's father, married Devaki and Rohini). Vasudeva + Devaki = Krishna (8th child) and Balarama (technically son of Rohini via embryo transfer). Kamsa was Devaki's cousin-brother (maternal uncle to Krishna). Krishna's principal wife: Rukmini (from Vidarbha). Krishna's son: Pradyumna (from Rukmini). Krishna's grandson: Aniruddha. The entire Yadava clan destroyed itself 36 years after the Kurukshetra War due to Gandhari's curse.",
+      "crossRefs": ["mbh_010", "gen_003"]
+    },
+    {
+      "id": "gen_005",
+      "title": "Shiva's Family",
+      "type": "genealogy",
+      "tags": ["shiva family", "parvati", "ganesha", "kartikeya", "kailash family"],
+      "content": "Shri Shiva's divine family: Shiva + Sati (previous birth of Parvati) = no children (Sati immolated herself). Shiva + Parvati = Ganesha (created from Parvati's sandalwood paste, given an elephant head by Shiva) and Kartikeya/Skanda/Murugan (born from Shiva's seed through Agni and Ganga, raised by the 6 Krittikas). Ganesha's consorts: Riddhi (prosperity) and Siddhi (achievement). Ganesha's sons: Shubha and Labha. Nandi (the sacred bull) is Shiva's chief devotee and gatekeeper, often considered his 'son' in some traditions.",
+      "crossRefs": ["god_003", "god_004", "god_009"]
+    },
+    {
+      "id": "gen_006",
+      "title": "Brahma's Children and Creation",
+      "type": "genealogy",
+      "tags": ["brahma children", "prajapatis", "saptarishis", "manas putras", "creation"],
+      "content": "Brahma created the universe's beings through his mind (Manas Putras — mind-born sons): The Saptarishis (seven great sages): Marichi, Atri, Angiras, Pulaha, Pulastya, Kratu, Vasishtha. Also born from Brahma: Narada (from his lap), Daksha (from his thumb), Dharma (from his breast). From Daksha and his wives were born: the Devas (from Aditi), Asuras (from Diti — Daityas), Danavas (from Danu), Nagas (from Kadru), birds (from Vinata — including Garuda), and many more categories of beings. Thus Brahma is the ultimate progenitor of all creation.",
+      "crossRefs": ["god_005", "rsh_001", "rsh_004"]
+    },
+    {
+      "id": "gen_007",
+      "title": "Vishnu's Avatars — Genealogy",
+      "type": "genealogy",
+      "tags": ["vishnu avatars", "dashavatara", "family", "lineage of avatars"],
+      "content": "Shri Vishnu's Avatar lineage: Matsya (no earthly parents — manifested directly), Kurma (manifested directly), Varaha (manifested directly), Narasimha (manifested directly), Vamana (son of Sage Kashyapa and Aditi — making him a brother to the Devas), Parashurama (son of Sage Jamadagni and Renuka), Rama (son of King Dasharatha and Kaushalya, Solar Dynasty), Krishna (son of Vasudeva and Devaki, Lunar Dynasty/Yadavas), Balarama (son of Vasudeva and Rohini), Kalki (prophesied to be born to Vishnuyasha in Sambhala).",
+      "crossRefs": ["ava_001", "gen_002"]
+    }
+  ]
+}

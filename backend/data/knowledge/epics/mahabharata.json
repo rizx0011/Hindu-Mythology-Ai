@@ -1,0 +1,286 @@
+{
+  "category": "epics",
+  "subcategory": "mahabharata",
+  "entries": [
+    {
+      "id": "mbh_001",
+      "title": "Mahabharata",
+      "type": "scripture",
+      "tags": ["mahabharata", "epic", "itihasa", "vyasa", "kurukshetra", "pandavas", "kauravas"],
+      "content": "The Mahabharata is one of the two major Sanskrit epics of ancient India, the other being the Ramayana. It narrates the Kurukshetra War between the Pandavas and Kauravas, and the fates of their cousins and allies. It was composed by Maharishi Veda Vyasa (also known as Krishna Dvaipayana Vyasa). The Mahabharata contains approximately 100,000 shlokas (verses) divided into 18 Parvas (books), making it the longest epic poem in the world. It also contains the Bhagavad Gita, one of the most important philosophical texts of Hinduism.",
+      "crossRefs": ["mbh_002", "mbh_010", "gita_001"]
+    },
+    {
+      "id": "mbh_002",
+      "title": "Veda Vyasa",
+      "type": "character",
+      "tags": ["vyasa", "veda vyasa", "krishna dvaipayana", "author", "mahabharata", "sage", "maharishi"],
+      "content": "Maharishi Veda Vyasa (also called Krishna Dvaipayana Vyasa) is the author of the Mahabharata. He was born to Sage Parashara and Satyavati (a fisherwoman), and is considered a Chiranjivi (immortal). Vyasa is also credited with compiling the four Vedas, composing the 18 Puranas, and the Brahma Sutras. He dictated the Mahabharata to Lord Ganesha, who wrote it down. His son Shuka narrated the Bhagavata Purana. Vyasa appears within the Mahabharata itself as a major figure.",
+      "crossRefs": ["mbh_001", "mbh_003"]
+    },
+    {
+      "id": "mbh_003",
+      "title": "Kurukshetra War",
+      "type": "event",
+      "tags": ["kurukshetra", "war", "battle", "pandavas", "kauravas", "18 days", "dharma yuddha"],
+      "content": "The Kurukshetra War was fought between the Pandavas and the Kauravas on the holy plains of Kurukshetra for 18 days. It involved virtually all the kingdoms of ancient India on one side or the other. The Pandavas — Yudhishthira, Bhima, Arjuna, Nakula, and Sahadeva — fought on the side of dharma, guided by Shri Krishna. The Kauravas — 100 sons of Dhritarashtra led by Duryodhana — fought on the other side. The war resulted in the near-complete destruction of the Kuru clan. The Pandavas ultimately won but at a terrible cost.",
+      "crossRefs": ["mbh_004", "mbh_005", "mbh_010"]
+    },
+    {
+      "id": "mbh_004",
+      "title": "Yudhishthira",
+      "type": "character",
+      "tags": ["yudhishthira", "dharmaraja", "pandava", "eldest pandava", "dharma", "king"],
+      "content": "Yudhishthira (also called Dharmaraja or Ajatashatru) was the eldest of the Pandavas. He was the son of King Pandu and Kunti, born through the boon of Yamadeva (God of Dharma). He was known for his unparalleled commitment to truth and dharma. He became the Emperor of Hastinapur after the Kurukshetra War. His greatest weakness was his love for gambling, which led to the Pandavas losing their kingdom and Draupadi in a dice game. He led the Ashvamedha Yajna after the war. At the end of his life, he walked to Swarga with a dog (who was actually Yamadeva).",
+      "parents": "King Pandu (nominal), Yamadeva (spiritual), Kunti (mother)",
+      "spouse": "Draupadi (shared with brothers), Devika",
+      "children": "Prativindhya (from Draupadi), Yaudheya (from Devika)",
+      "crossRefs": ["mbh_005", "mbh_006", "mbh_015"]
+    },
+    {
+      "id": "mbh_005",
+      "title": "Arjuna",
+      "type": "character",
+      "tags": ["arjuna", "partha", "dhananjaya", "pandava", "archer", "gandiva", "kiriti", "savyasachi"],
+      "content": "Arjuna was the third Pandava and the greatest archer of his time. He was the son of King Pandu and Kunti, born through the grace of Indra. He is also called Partha (son of Pritha/Kunti), Dhananjaya (winner of wealth), Kiriti (wearer of a crown), and Savyasachi (ambidextrous archer). His bow was Gandiva, gifted by Agni. He was the disciple of Dronacharya and later received the Bhagavad Gita from Shri Krishna on the battlefield of Kurukshetra. He defeated all the divine beings during the Swargaarohana Parva. He killed Karna on the 17th day of the Kurukshetra War.",
+      "parents": "King Pandu (nominal), Indra (spiritual), Kunti (mother)",
+      "spouse": "Draupadi, Subhadra, Ulupi, Chitrangada",
+      "children": "Shrutakarma (from Draupadi), Abhimanyu (from Subhadra), Iravan (from Ulupi), Babhruvahana (from Chitrangada)",
+      "teacher": "Dronacharya, Shri Krishna (Bhagavad Gita)",
+      "weapons": "Gandiva (bow), Brahmastra, Pashupatastra, Vajra, Agneyastra, Varuna astra",
+      "kingdom": "Indraprastha (with brothers)",
+      "crossRefs": ["mbh_006", "mbh_011", "gita_001"]
+    },
+    {
+      "id": "mbh_006",
+      "title": "Bhima",
+      "type": "character",
+      "tags": ["bhima", "bheem", "vrikodara", "pandava", "second pandava", "strength", "mace", "gada"],
+      "content": "Bhima (also called Vrikodara, meaning 'wolf-bellied') was the second Pandava, son of King Pandu and Kunti, born through the boon of Vayudeva (God of Wind). He was known for his immense physical strength — said to have the strength of 10,000 elephants. He killed Hidimba, Bakasura, Kichaka, Jarasandha (with Krishna's guidance), and all 100 Kauravas during the Kurukshetra War. He killed Duryodhana by striking his thigh with a mace (gada), violating the rules of mace combat as revenge for the insult to Draupadi.",
+      "parents": "King Pandu (nominal), Vayudeva (spiritual), Kunti (mother)",
+      "spouse": "Draupadi, Hidimbi (Hidimba)",
+      "children": "Sutasoma (from Draupadi), Ghatotkacha (from Hidimbi)",
+      "weapons": "Gada (mace)",
+      "crossRefs": ["mbh_004", "mbh_007"]
+    },
+    {
+      "id": "mbh_007",
+      "title": "Nakula and Sahadeva",
+      "type": "character",
+      "tags": ["nakula", "sahadeva", "twins", "pandava", "ashvins", "madri"],
+      "content": "Nakula and Sahadeva were the twin Pandavas, the youngest of the five brothers. They were born to Madri (Pandu's second wife) through the grace of the Ashvin twins (divine physicians). Nakula was renowned for his beauty and horse-handling skills. Sahadeva was renowned for his knowledge and wisdom in astrology and cow-herding. Both fought valiantly in the Kurukshetra War. Sahadeva is said to have known the outcome of the war in advance (due to his astrological knowledge) but was bound by a vow not to reveal it unless asked.",
+      "parents": "King Pandu (nominal), Ashvin twins (spiritual), Madri (mother)",
+      "spouse": "Draupadi (shared), Karenumati (Nakula), Vijaya (Sahadeva)",
+      "crossRefs": ["mbh_004", "mbh_006"]
+    },
+    {
+      "id": "mbh_008",
+      "title": "Karna",
+      "type": "character",
+      "tags": ["karna", "radheya", "vasusena", "suryaputra", "danveer", "anga", "tragic hero", "friend of duryodhana"],
+      "content": "Karna (also called Radheya, Vasusena, Suryaputra, and Angaraj) is one of the most complex and tragic characters in the Mahabharata. He was the firstborn son of Kunti, born before her marriage through the grace of Surya (the Sun God). Ashamed, Kunti set him afloat in the Ganga river. He was raised by Adhiratha and Radha (a charioteer couple) in the Anga kingdom. Karna was the greatest rival of Arjuna and the loyal friend of Duryodhana. He possessed the divine Kavach (armor) and Kundala (earrings) from birth, making him nearly invincible. He gave them away to Indra in charity. He was killed by Arjuna on the 17th day of Kurukshetra War when his chariot wheel sank into the earth due to a curse.",
+      "parents": "Kunti (biological mother), Surya (spiritual father), Adhiratha (adoptive father), Radha (adoptive mother)",
+      "spouse": "Vrushali, Supriya",
+      "children": "Vrishasena, Chitrasena, Satyasena, Sushena, Shatrunjaya, Dvipata",
+      "teacher": "Parashurama (obtained by deception), Dronacharya (rejected)",
+      "weapons": "Vasavi Shakti (divine spear), Nagastra (serpent missile)",
+      "kingdom": "Anga (gifted by Duryodhana)",
+      "crossRefs": ["mbh_005", "mbh_009"]
+    },
+    {
+      "id": "mbh_009",
+      "title": "Duryodhana",
+      "type": "character",
+      "tags": ["duryodhana", "suyodhana", "kaurava", "eldest kaurava", "antagonist", "hastinapur"],
+      "content": "Duryodhana (also called Suyodhana) was the eldest of the 100 Kauravas, son of blind King Dhritarashtra and Gandhari. He was the primary antagonist of the Mahabharata. His intense jealousy and hatred toward the Pandavas drove the events of the epic. He was gifted with a body made partially of diamond (due to Gandhari's gaze before the war) but his thighs were vulnerable. He was killed by Bhima on the 18th day, who struck his thigh with a mace. Duryodhana had many virtues — loyalty, generosity toward Karna, and warrior's courage — which makes him a complex villain.",
+      "parents": "Dhritarashtra (father), Gandhari (mother)",
+      "spouse": "Bhanumati",
+      "crossRefs": ["mbh_008", "mbh_010"]
+    },
+    {
+      "id": "mbh_010",
+      "title": "Shri Krishna",
+      "type": "character",
+      "tags": ["krishna", "kanha", "govinda", "vasudeva", "avatar", "vishnu", "dwarka", "gita", "charioteer"],
+      "content": "Shri Krishna was the 8th Avatar of Shri Vishnu and the divine guide of the Pandavas. He was born in Mathura prison to Vasudeva and Devaki as the 8th child, to end the tyranny of his uncle Kamsa. He was raised in Gokul/Vrindavan by Nanda and Yashoda. He killed Kamsa, founded Dwarka, and became the king of Yadavas. In the Mahabharata, he acted as Arjuna's charioteer (Sarathi) and delivered the Bhagavad Gita. He was the supreme diplomat — he first tried peace talks (Shanti Doot) before war. He guided the Pandavas to victory without himself fighting (he took a vow). He departed from the world after being hit by a hunter's arrow in his heel.",
+      "parents": "Vasudeva (father), Devaki (biological mother), Nanda (foster father), Yashoda (foster mother)",
+      "spouse": "Rukmini (primary), Satyabhama, Jambavati, and 8 principal queens; 16,108 wives total",
+      "children": "Pradyumna (with Rukmini), Samba (with Jambavati), and many others",
+      "kingdom": "Dwarka",
+      "crossRefs": ["mbh_005", "gita_001", "ava_001"]
+    },
+    {
+      "id": "mbh_011",
+      "title": "Dronacharya",
+      "type": "character",
+      "tags": ["drona", "dronacharya", "teacher", "guru", "brahmin warrior", "pandavas teacher", "ashwatthama"],
+      "content": "Dronacharya was the royal teacher (Guru) of both the Pandavas and Kauravas in archery and warfare. He was born to Sage Bharadvaja from a pot (drona), hence his name. He was a Brahmin who mastered Kshatriya arts. His son was Ashwatthama. He became the supreme commander (Senapati) of the Kaurava army from the 11th to 15th day of the war. He was killed by Dhrishtadyumna on the 15th day, after he laid down arms due to the false news that Ashwatthama had died. He possessed the Brahmastra.",
+      "parents": "Sage Bharadvaja",
+      "spouse": "Kripi",
+      "children": "Ashwatthama",
+      "teacher": "Sage Agnivesha, Parashurama",
+      "crossRefs": ["mbh_005", "mbh_012"]
+    },
+    {
+      "id": "mbh_012",
+      "title": "Ashwatthama",
+      "type": "character",
+      "tags": ["ashwatthama", "immortal", "chiranjivi", "brahmastra", "cursed", "drona son"],
+      "content": "Ashwatthama was the son of Dronacharya and Kripi. He was born with a jewel (mani) on his forehead that gave him power over all living beings. He is one of the seven Chiranjivi (immortals) in Hinduism. After the Kurukshetra War, in anger over his father's death, he attacked the Pandava camp at night, killing the Upapandavas (sons of Pandavas and Draupadi). He also released the Brahmastra against Uttara's womb to prevent the Pandava lineage from continuing. Shri Krishna neutralized it but cursed Ashwatthama — his jewel was removed, and he was condemned to wander the earth forever in pain.",
+      "crossRefs": ["mbh_011", "wep_001"]
+    },
+    {
+      "id": "mbh_013",
+      "title": "Bhishma",
+      "type": "character",
+      "tags": ["bhishma", "devavrata", "pitamah", "grandsire", "shantanu", "ganga putra", "iccha mrityu"],
+      "content": "Bhishma (born Devavrata) was the grand-uncle (Pitamah) of both Pandavas and Kauravas. He was the son of King Shantanu and the goddess Ganga. He took a terrible oath (Bhishma Pratigya) — to never marry and to serve whoever sat on the Hastinapur throne — so that his father Shantanu could marry Satyavati. For this great sacrifice, Indra gave him the boon of choosing his death (Iccha Mrityu). He was the commander of the Kaurava army for the first 10 days of the war. He was felled by Arjuna's arrows (with Shikhandi as a shield) on the 10th day. He lay on a bed of arrows until the auspicious moment of Uttarayana to depart, and delivered the Vishnu Sahasranama and Shanti Parva teachings.",
+      "parents": "King Shantanu (father), Ganga (mother)",
+      "spouse": "Never married (his great vow)",
+      "kingdom": "Hastinapur (served as regent/commander, never king)",
+      "crossRefs": ["mbh_003", "mbh_004"]
+    },
+    {
+      "id": "mbh_014",
+      "title": "Draupadi",
+      "type": "character",
+      "tags": ["draupadi", "panchali", "krishna", "yajnaseni", "fire born", "five husbands"],
+      "content": "Draupadi (also called Panchali, Yajnaseni, and Krishna) was the wife of all five Pandavas. She was born from the sacred fire of King Drupada's yajna (fire sacrifice) as a fully-grown woman, along with her brother Dhrishtadyumna. She had fiery eyes, dark complexion, and a divine lotus-like fragrance. Her swayamvara (self-choice ceremony) required piercing the eye of a rotating fish by looking only at its reflection — Arjuna won. She is considered a partial incarnation of Goddess Shachi (Indra's wife). The most pivotal moment of the epic was the attempt to disrobe her in the Kaurava court, when Shri Krishna protected her honor by extending her saree infinitely.",
+      "parents": "King Drupada (born from fire)",
+      "spouse": "All five Pandavas (Yudhishthira, Bhima, Arjuna, Nakula, Sahadeva)",
+      "children": "One son from each Pandava — collectively called Upapandavas",
+      "crossRefs": ["mbh_004", "mbh_005", "mbh_006"]
+    },
+    {
+      "id": "mbh_015",
+      "title": "Shakuni",
+      "type": "character",
+      "tags": ["shakuni", "mama", "gandhari brother", "dice game", "villain", "gandhara"],
+      "content": "Shakuni was the prince of Gandhara and the maternal uncle of Duryodhana. He was Gandhari's brother and a master of dice. He is considered the mastermind behind many of the plots against the Pandavas. His dice were made from the bones of his father, which gave them magical powers. The infamous dice game where the Pandavas lost their kingdom and Draupadi was engineered by Shakuni. He was killed by Sahadeva on the 18th day of the Kurukshetra War.",
+      "crossRefs": ["mbh_009", "mbh_016"]
+    },
+    {
+      "id": "mbh_016",
+      "title": "Dice Game (Dyuta Parva)",
+      "type": "event",
+      "tags": ["dice game", "dyuta", "draupadi vastraharan", "cheating", "exile", "pandavas"],
+      "content": "The Dice Game (Dyuta) was the pivotal event in the Mahabharata that led to the 13-year exile of the Pandavas. Yudhishthira was challenged by Duryodhana (through Shakuni) to a game of dice. Shakuni, with his loaded dice, defeated Yudhishthira at every throw. Yudhishthira staked and lost his kingdom, his brothers, himself, and finally Draupadi. Draupadi was dragged into the court, and Dushasana tried to disrobe her, while Draupadi prayed to Shri Krishna for protection. Her saree extended infinitely due to Krishna's divine intervention. This humiliation became the driving force for the Pandavas to seek revenge in the Kurukshetra War.",
+      "crossRefs": ["mbh_014", "mbh_015"]
+    },
+    {
+      "id": "mbh_017",
+      "title": "Abhimanyu",
+      "type": "character",
+      "tags": ["abhimanyu", "arjuna son", "chakravyuha", "brave warrior", "subhadra son"],
+      "content": "Abhimanyu was the heroic son of Arjuna and Subhadra (sister of Shri Krishna). He learned the art of entering the Chakravyuha (circular military formation) while still in his mother's womb, but could not learn the exit strategy because Subhadra fell asleep. On the 13th day of the Kurukshetra War, he entered the Chakravyuha alone after the other Pandavas were prevented from entering. Inside, he fought heroically against multiple great warriors simultaneously (Karna, Drona, Kripa, Duryodhana, Dushasana's son) who attacked him in violation of war rules. He was killed when Karna broke his bow from behind. He was 16 years old.",
+      "parents": "Arjuna (father), Subhadra (mother)",
+      "spouse": "Uttara (daughter of King Virata)",
+      "children": "Parikshit (born posthumously — the only Pandava heir who survived)",
+      "crossRefs": ["mbh_005", "mbh_003"]
+    },
+    {
+      "id": "mbh_018",
+      "title": "Kunti",
+      "type": "character",
+      "tags": ["kunti", "pritha", "mother of pandavas", "pandu wife"],
+      "content": "Kunti (born Pritha) was the wife of King Pandu and the mother of the three elder Pandavas. She was the daughter of King Shurasena and was adopted by her childless uncle Kuntibhoja. As a young woman, she served the sage Durvasa who gave her a mantra to invoke any deity. She used it to invoke Surya (Sun God) and bore Karna, whom she abandoned. After Pandu was cursed to not beget children physically, she used the mantra for Dharmadeva (Yudhishthira), Vayudeva (Bhima), and Indra (Arjuna). She shared the mantra with Madri for Nakula and Sahadeva. She was known for her wisdom and unshakeable faith in righteousness.",
+      "crossRefs": ["mbh_004", "mbh_008"]
+    },
+    {
+      "id": "mbh_019",
+      "title": "Dhritarashtra",
+      "type": "character",
+      "tags": ["dhritarashtra", "blind king", "hastinapur", "kaurava father", "pandu brother"],
+      "content": "Dhritarashtra was the blind king of Hastinapur and father of the 100 Kauravas. He was born blind (due to his mother Ambika closing her eyes in fear when Vyasa visited). He married Gandhari, who blindfolded herself for life out of devotion. Though a good man at heart, his excessive love and blind favoritism for his son Duryodhana was a primary cause of the Mahabharata war. He was devastated by the deaths of his sons in the war. He lived out his final years in the forest with Gandhari and Kunti, where he eventually died in a forest fire.",
+      "crossRefs": ["mbh_009", "mbh_013"]
+    },
+    {
+      "id": "mbh_020",
+      "title": "Gandhari",
+      "type": "character",
+      "tags": ["gandhari", "gandhar rajkumari", "blindfolded", "100 sons", "curse on krishna"],
+      "content": "Gandhari was the princess of Gandhara and queen of Hastinapur. She was the wife of blind King Dhritarashtra. Out of complete devotion, she tied a blindfold over her eyes for life so she would experience the same darkness as her husband. She was blessed by Vyasa and conceived 100 sons (Kauravas) and one daughter (Dushala). She was a devout woman and repeatedly warned Duryodhana about his unjust actions. After the Kurukshetra War ended, she cursed Shri Krishna that his Yadava clan would destroy itself in 36 years — and it did.",
+      "crossRefs": ["mbh_019", "mbh_015"]
+    },
+    {
+      "id": "mbh_021",
+      "title": "Parashurama",
+      "type": "character",
+      "tags": ["parashurama", "parshuram", "avatar", "sixth avatar", "vishnu", "brahmin warrior", "axe"],
+      "content": "Parashurama (Rama with the axe) is the sixth Avatar of Shri Vishnu and a Chiranjivi (immortal). He was the son of Sage Jamadagni and Renuka. He exterminated the Kshatriya race 21 times from the earth to avenge the killing of his father. He was the Guru of Bhishma, Drona, and Karna (though Karna obtained his teachings through deception). He gifted his legendary Parashu (divine axe) powers and various divine weapons. He lives on the Mahendra mountain, awaiting the arrival of Kalki Avatar.",
+      "crossRefs": ["mbh_013", "mbh_008", "ava_006"]
+    },
+    {
+      "id": "mbh_022",
+      "title": "Vidura",
+      "type": "character",
+      "tags": ["vidura", "mahatma vidura", "half brother", "dharma", "minister", "wise"],
+      "content": "Vidura was the half-brother of Dhritarashtra and Pandu, born to Vyasa and the maidservant of Ambika. He was considered a partial incarnation of Yamadeva (God of Dharma). He was the wisest minister in Hastinapur and consistently advised against the unjust actions of Dhritarashtra and Duryodhana. His teachings are collected in 'Vidura Niti,' one of the most celebrated texts on statecraft and ethics. He was the only one in the Kaurava court who openly opposed the dice game and the disrobing of Draupadi.",
+      "crossRefs": ["mbh_019", "mbh_016"]
+    },
+    {
+      "id": "mbh_023",
+      "title": "18 Parvas of Mahabharata",
+      "type": "reference",
+      "tags": ["parvas", "books", "mahabharata structure", "adi parva", "bhishma parva", "karna parva"],
+      "content": "The Mahabharata is divided into 18 Parvas (books): 1. Adi Parva (Origin), 2. Sabha Parva (Assembly Hall), 3. Vana Parva (Forest, the longest Parva), 4. Virata Parva (King Virata), 5. Udyoga Parva (Effort/Preparation for war), 6. Bhishma Parva (Bhishma as commander — contains Bhagavad Gita), 7. Drona Parva (Drona as commander), 8. Karna Parva (Karna as commander), 9. Shalya Parva (Shalya as commander), 10. Sauptika Parva (Night raid), 11. Stri Parva (Lament of women), 12. Shanti Parva (Peace teachings — longest Parva), 13. Anushasana Parva (Teachings of Bhishma), 14. Ashvamedha Parva (Horse sacrifice), 15. Ashramavasika Parva (Forest retirement), 16. Mausala Parva (Fall of Yadavas), 17. Mahaprasthanika Parva (Great Journey), 18. Svargarohana Parva (Ascent to Heaven). Plus the Harivamsa as an appendix.",
+      "crossRefs": ["mbh_001", "mbh_003"]
+    },
+    {
+      "id": "mbh_024",
+      "title": "Pandu",
+      "type": "character",
+      "tags": ["pandu", "king pandu", "hastinapur", "pandavas father", "curse"],
+      "content": "Pandu was the king of Hastinapur and the nominal father of the Pandavas. He was the son of Vichitravirya (through Niyoga with Vyasa) and Ambalika. He was a great archer and warrior. He was cursed by Sage Kindama (who he accidentally shot while they were in the form of deer) that he would die the moment he approached his wife with desire. He went to the forest with his two wives, Kunti and Madri. He died when he approached Madri in a moment of weakness, overcome by the curse. He is regarded as a righteous king.",
+      "crossRefs": ["mbh_004", "mbh_018"]
+    },
+    {
+      "id": "mbh_025",
+      "title": "Hastinapur",
+      "type": "location",
+      "tags": ["hastinapur", "kingdom", "kuru", "capital", "elephant city"],
+      "content": "Hastinapur was the capital of the Kuru kingdom and the seat of the Kaurava dynasty. Its name means 'City of Elephants.' It was located near present-day Meerut in Uttar Pradesh, India, on the banks of the Ganga river. It was the ancestral home of both Pandavas and Kauravas. After the Kurukshetra War, Yudhishthira ruled from Hastinapur before later shifting to Indraprastha. Archaeological excavations at Hastinapur (Meerut region) have found evidence of ancient occupation dating to around 900 BCE.",
+      "crossRefs": ["mbh_026", "mbh_003"]
+    },
+    {
+      "id": "mbh_026",
+      "title": "Indraprastha",
+      "type": "location",
+      "tags": ["indraprastha", "pandava capital", "maya sabha", "delhi", "khandavaprastha"],
+      "content": "Indraprastha was the magnificent capital city built for the Pandavas by the divine architect Maya (Mayasura) on the barren land of Khandavaprastha, gifted to them by Dhritarashtra. The palace (Maya Sabha) was so beautifully constructed that it had floors that appeared to be water, and pools that appeared to be floors — causing Duryodhana to stumble and fall, which further fueled his jealousy. Indraprastha is associated with present-day Delhi. Yudhishthira performed the Rajasuya Yajna here, becoming Emperor.",
+      "crossRefs": ["mbh_025", "mbh_004"]
+    },
+    {
+      "id": "mbh_027",
+      "title": "Ekalavya",
+      "type": "character",
+      "tags": ["ekalavya", "nishada", "archery", "dronacharya", "thumb sacrifice", "guruksha"],
+      "content": "Ekalavya was the son of a Nishada (hunter) chief. He wished to learn archery from Dronacharya but was rejected because he was not of the royal/Brahmin class. Undeterred, he created a clay idol of Drona and trained himself in archery through devoted practice, surpassing even Arjuna. When Drona found out, he demanded Ekalavya's right thumb as Guru Dakshina (teacher's fee), to preserve Arjuna's status as the greatest archer. Ekalavya cut off his thumb without hesitation, demonstrating supreme devotion. He is celebrated as an example of dedication and the tragic costs of caste discrimination.",
+      "crossRefs": ["mbh_011", "mbh_005"]
+    },
+    {
+      "id": "mbh_028",
+      "title": "Ghatotkacha",
+      "type": "character",
+      "tags": ["ghatotkacha", "bhima son", "rakshasa", "hidimbi", "vasavi shakti", "kurukshetra"],
+      "content": "Ghatotkacha was the son of Bhima and the Rakshasi Hidimbi. He was a mighty warrior with Rakshasa (demon) powers, including the ability to fly, change size, and use magical weapons. He could grow enormous in size and fought spectacularly on the Pandava side in the Kurukshetra War. He was killed by Karna using the Vasavi Shakti — a one-time divine weapon given to Karna by Indra. This was significant because Karna had been saving it to kill Arjuna; using it on Ghatotkacha saved Arjuna's life.",
+      "crossRefs": ["mbh_006", "mbh_008"]
+    },
+    {
+      "id": "mbh_029",
+      "title": "Shikhandi",
+      "type": "character",
+      "tags": ["shikhandi", "amba", "reborn", "bhishma", "transgender", "instrument"],
+      "content": "Shikhandi was originally Amba, a princess of Kashi who was humiliated by Bhishma. After failing to get revenge, Amba undertook severe penance and was reborn as Shikhandi to kill Bhishma. Since Bhishma had sworn never to fight a woman or one born as a woman, he lowered his weapons when Shikhandi stood before him in the Kurukshetra War, allowing Arjuna (who stood behind Shikhandi) to shower Bhishma with arrows, bringing him down.",
+      "crossRefs": ["mbh_013", "mbh_005"]
+    },
+    {
+      "id": "mbh_030",
+      "title": "Vishnu Sahasranama",
+      "type": "scripture",
+      "tags": ["vishnu sahasranama", "1000 names", "bhishma", "vishnu", "anushasana parva", "stotra"],
+      "content": "The Vishnu Sahasranama (1000 Names of Vishnu) is one of the most sacred texts in Hinduism, found in the Anushasana Parva of the Mahabharata. It was revealed by the dying Bhishma, as he lay on his bed of arrows, in response to Yudhishthira's question about the highest dharma. The thousand names praise and describe Shri Vishnu in all his aspects. Reciting the Vishnu Sahasranama is believed to bring liberation, peace, prosperity, and protection from all evils.",
+      "crossRefs": ["mbh_013", "god_001"]
+    }
+  ]
+}

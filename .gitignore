@@ -4,12 +4,11 @@ node_modules/
 
 # ── Environment variables (NEVER push to GitHub) ──
 .env
-.env.*
 backend/.env
 backend/.env.*
 frontend/.env
 frontend/.env.local
-frontend/.env.production
+# .env.production is OK to push (no secrets, only public URL)
 
 # ── Database files (sensitive user data) ────
 backend/data/users.json
